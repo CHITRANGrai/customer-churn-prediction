@@ -1,0 +1,5001 @@
+tenure,contract,monthly_charges,support_tickets,internet,churn
+68,One year,77.73,2,Fiber,0
+45,One year,46.65,3,None,1
+49,One year,45.11,1,Fiber,0
+64,Month-to-month,75.73,3,None,1
+42,Month-to-month,29.37,0,None,0
+56,Two year,46.92,1,Fiber,0
+60,Two year,83.21,2,DSL,1
+16,Month-to-month,52.51,2,DSL,0
+4,Month-to-month,45.84,2,DSL,1
+22,Two year,40.48,4,Fiber,0
+21,Two year,71.13,0,DSL,1
+63,One year,58.65,1,DSL,0
+65,Two year,71.2,4,Fiber,0
+1,One year,62.95,2,Fiber,1
+36,Two year,112.72,2,Fiber,1
+59,Month-to-month,56.89,3,Fiber,0
+10,Month-to-month,20.0,2,Fiber,1
+57,One year,70.38,0,DSL,0
+9,Month-to-month,67.6,1,DSL,1
+34,One year,71.36,1,DSL,0
+58,Month-to-month,28.38,1,Fiber,0
+22,One year,95.16,1,DSL,1
+25,Two year,66.78,2,Fiber,0
+20,Month-to-month,66.5,1,Fiber,1
+52,Two year,28.95,1,Fiber,0
+19,One year,79.09,1,Fiber,0
+71,One year,65.95,1,DSL,0
+32,Month-to-month,100.48,1,DSL,0
+34,Month-to-month,57.42,1,DSL,0
+36,One year,37.44,3,DSL,0
+42,Two year,70.68,0,Fiber,0
+40,One year,45.3,2,Fiber,0
+37,Two year,77.67,3,Fiber,0
+71,Month-to-month,41.18,0,DSL,0
+58,Two year,64.41,0,None,0
+57,Two year,62.03,0,None,0
+50,One year,66.72,2,DSL,1
+45,Month-to-month,55.03,4,DSL,1
+25,One year,47.82,2,None,1
+71,Month-to-month,66.11,2,Fiber,0
+34,One year,53.45,1,Fiber,0
+16,One year,71.27,0,None,1
+61,Month-to-month,60.94,2,DSL,0
+12,Month-to-month,20.0,1,None,1
+61,Month-to-month,66.05,1,DSL,0
+44,Month-to-month,101.31,3,Fiber,1
+9,Two year,74.92,1,DSL,0
+4,Month-to-month,82.1,2,Fiber,1
+32,Month-to-month,78.61,1,Fiber,0
+3,Month-to-month,56.16,3,DSL,1
+11,Month-to-month,35.19,2,DSL,1
+37,One year,87.19,3,DSL,0
+69,Two year,93.13,3,DSL,0
+34,Two year,81.29,1,Fiber,0
+58,Two year,77.84,1,Fiber,0
+66,Two year,77.12,3,DSL,0
+59,Month-to-month,66.88,1,Fiber,0
+45,Month-to-month,74.19,2,DSL,1
+32,Two year,67.85,1,Fiber,0
+37,Month-to-month,75.45,1,Fiber,0
+19,One year,44.69,2,Fiber,0
+36,Month-to-month,52.33,1,DSL,0
+27,Two year,81.31,2,Fiber,0
+18,Month-to-month,59.37,2,Fiber,0
+71,Month-to-month,20.0,1,Fiber,0
+1,Month-to-month,70.58,1,DSL,0
+7,Two year,20.0,3,Fiber,0
+14,One year,113.72,3,DSL,1
+69,One year,84.95,1,DSL,0
+50,Month-to-month,83.8,2,Fiber,1
+63,Month-to-month,51.58,4,Fiber,0
+15,Two year,40.41,2,None,0
+52,One year,62.5,0,None,0
+27,One year,68.1,2,Fiber,0
+35,Two year,49.07,3,None,0
+1,One year,71.44,2,Fiber,1
+44,Month-to-month,84.18,1,DSL,0
+59,One year,82.08,3,Fiber,1
+48,Month-to-month,42.66,1,DSL,0
+11,Month-to-month,20.0,2,DSL,1
+38,Month-to-month,67.75,5,Fiber,1
+19,One year,51.84,2,Fiber,0
+69,Two year,78.42,0,DSL,0
+63,Two year,107.12,2,Fiber,0
+14,Month-to-month,107.1,2,Fiber,0
+37,Two year,74.59,1,DSL,0
+67,Two year,94.34,1,None,0
+61,One year,107.18,2,DSL,1
+51,One year,68.86,1,Fiber,0
+46,Two year,74.29,0,None,0
+3,Month-to-month,88.21,0,Fiber,1
+53,Month-to-month,66.93,0,DSL,0
+34,Month-to-month,55.83,4,Fiber,0
+7,One year,49.84,0,Fiber,1
+18,Month-to-month,67.98,0,DSL,1
+39,Month-to-month,52.96,3,Fiber,1
+52,Month-to-month,86.95,0,None,1
+37,Month-to-month,59.89,1,DSL,0
+44,Month-to-month,102.91,0,None,0
+62,Month-to-month,96.87,0,DSL,0
+49,One year,38.27,2,Fiber,0
+26,Month-to-month,93.77,0,DSL,1
+46,Month-to-month,58.31,1,Fiber,0
+43,Two year,100.72,3,DSL,0
+8,One year,80.24,2,DSL,1
+5,Two year,66.9,1,Fiber,0
+47,One year,84.07,0,DSL,0
+28,Two year,54.72,1,DSL,0
+43,Month-to-month,75.9,0,DSL,0
+23,Month-to-month,77.25,4,DSL,1
+17,Two year,64.56,0,Fiber,0
+11,Month-to-month,77.33,1,DSL,0
+28,Two year,44.26,1,DSL,1
+58,Month-to-month,81.42,2,DSL,0
+29,Month-to-month,39.26,2,None,0
+27,Two year,83.01,2,None,0
+41,Month-to-month,79.43,4,Fiber,1
+70,Month-to-month,85.09,0,None,0
+28,Two year,54.93,2,Fiber,1
+42,Month-to-month,140.0,2,DSL,1
+32,Two year,62.87,3,None,1
+43,Month-to-month,71.9,2,Fiber,1
+32,Month-to-month,50.35,0,Fiber,0
+46,Month-to-month,102.39,3,DSL,1
+39,Month-to-month,57.16,0,DSL,1
+49,Month-to-month,92.03,2,None,0
+68,Two year,45.93,0,None,0
+11,Month-to-month,75.81,1,DSL,1
+40,Month-to-month,59.63,0,DSL,0
+32,Month-to-month,90.61,1,DSL,0
+26,One year,61.58,1,Fiber,0
+18,One year,48.0,4,DSL,0
+4,Month-to-month,79.27,2,DSL,1
+29,One year,40.21,2,Fiber,0
+59,One year,45.84,4,Fiber,0
+7,Month-to-month,86.83,0,Fiber,0
+29,Month-to-month,24.18,1,Fiber,0
+69,Two year,86.66,1,DSL,0
+68,Month-to-month,59.14,1,Fiber,0
+16,Two year,46.95,3,Fiber,1
+1,Month-to-month,74.48,2,Fiber,1
+48,Month-to-month,83.69,1,None,0
+2,Month-to-month,54.87,3,Fiber,1
+22,Month-to-month,64.57,2,Fiber,0
+36,Month-to-month,87.74,3,Fiber,1
+63,Month-to-month,86.64,1,Fiber,0
+7,Month-to-month,67.6,1,DSL,1
+48,Month-to-month,50.59,0,Fiber,1
+38,Month-to-month,46.45,4,Fiber,0
+10,Month-to-month,54.76,2,Fiber,1
+61,Month-to-month,84.97,0,DSL,1
+61,Two year,82.58,2,Fiber,0
+35,Month-to-month,76.13,2,DSL,0
+68,One year,101.88,1,DSL,0
+44,Month-to-month,61.89,1,None,0
+65,One year,60.02,2,Fiber,0
+69,Month-to-month,59.91,0,DSL,0
+41,Month-to-month,114.21,2,DSL,0
+20,Month-to-month,20.44,2,DSL,0
+11,Two year,75.95,3,DSL,1
+40,Month-to-month,79.64,1,Fiber,0
+14,Month-to-month,70.59,0,DSL,0
+54,Month-to-month,124.29,0,DSL,1
+66,Two year,96.82,0,None,0
+18,Month-to-month,87.39,1,None,1
+40,Month-to-month,48.01,4,DSL,0
+4,One year,80.98,0,Fiber,1
+13,Two year,60.48,2,None,0
+27,One year,70.32,1,Fiber,0
+63,Month-to-month,74.03,2,DSL,0
+69,Month-to-month,57.95,3,Fiber,0
+46,Month-to-month,84.25,2,Fiber,1
+42,Month-to-month,107.78,1,None,0
+41,Two year,93.79,2,None,1
+5,Month-to-month,74.49,0,Fiber,1
+27,Month-to-month,23.88,0,DSL,1
+70,Two year,95.04,2,Fiber,0
+30,Two year,94.84,2,Fiber,0
+16,Two year,64.93,0,Fiber,0
+18,Month-to-month,58.25,2,None,0
+51,Month-to-month,85.02,0,Fiber,1
+3,Month-to-month,50.48,3,Fiber,1
+69,One year,88.3,1,DSL,0
+63,Two year,44.15,2,Fiber,0
+41,Two year,47.92,1,None,0
+34,Two year,69.98,1,DSL,0
+55,Month-to-month,35.35,1,DSL,0
+39,One year,69.68,2,Fiber,0
+34,Month-to-month,82.16,1,DSL,0
+23,Month-to-month,38.72,1,DSL,0
+32,Month-to-month,91.44,0,Fiber,1
+54,Month-to-month,56.48,0,DSL,0
+4,Month-to-month,82.59,1,None,1
+2,Month-to-month,74.72,2,Fiber,1
+52,Month-to-month,58.99,0,None,0
+27,One year,57.43,1,Fiber,0
+58,Month-to-month,29.64,1,Fiber,0
+3,Month-to-month,53.39,1,Fiber,1
+65,One year,51.65,3,DSL,0
+9,One year,108.34,2,Fiber,0
+30,One year,93.67,0,Fiber,0
+69,One year,37.62,3,Fiber,0
+8,One year,88.59,1,Fiber,1
+47,One year,75.01,2,Fiber,1
+52,One year,60.88,2,Fiber,0
+31,Month-to-month,80.65,0,DSL,1
+6,Month-to-month,88.38,3,DSL,1
+38,One year,56.47,2,None,0
+31,Month-to-month,63.39,2,Fiber,0
+62,Month-to-month,73.72,2,DSL,0
+49,Month-to-month,46.75,1,None,0
+25,Month-to-month,74.18,0,DSL,0
+5,Two year,67.96,1,Fiber,1
+42,One year,53.93,2,DSL,1
+20,Month-to-month,50.15,0,Fiber,1
+49,Month-to-month,77.03,1,DSL,0
+62,Two year,90.4,1,Fiber,0
+26,One year,77.63,4,Fiber,1
+65,Month-to-month,49.86,2,Fiber,0
+37,Two year,87.43,0,DSL,1
+38,One year,73.88,3,Fiber,0
+55,Two year,83.77,1,Fiber,0
+57,One year,97.15,2,None,0
+65,Two year,48.77,3,Fiber,0
+71,One year,66.64,1,Fiber,0
+11,One year,55.93,1,DSL,0
+30,Two year,49.46,2,DSL,0
+67,Month-to-month,116.82,2,Fiber,0
+22,Month-to-month,91.89,2,Fiber,0
+1,One year,28.6,1,Fiber,1
+41,Month-to-month,79.9,0,DSL,1
+54,One year,56.93,3,DSL,0
+53,One year,96.79,1,None,0
+58,Two year,71.9,0,Fiber,0
+46,Month-to-month,65.87,2,Fiber,0
+10,Month-to-month,73.28,1,None,1
+61,Two year,78.92,1,Fiber,0
+30,Month-to-month,70.66,1,DSL,0
+61,Two year,64.82,1,Fiber,0
+58,Month-to-month,66.73,2,DSL,0
+69,Month-to-month,81.91,1,Fiber,0
+2,Month-to-month,43.58,1,Fiber,1
+62,Month-to-month,69.92,2,Fiber,0
+45,Month-to-month,67.16,2,None,0
+35,Month-to-month,58.61,0,DSL,1
+57,Two year,87.18,1,DSL,0
+68,Two year,39.82,3,Fiber,0
+37,Month-to-month,61.43,2,None,1
+7,Month-to-month,50.06,1,None,1
+52,Month-to-month,82.71,1,Fiber,0
+17,Two year,59.04,2,DSL,0
+17,Month-to-month,71.12,2,None,1
+14,One year,78.97,1,DSL,1
+15,Month-to-month,32.67,1,DSL,0
+65,Month-to-month,80.54,0,DSL,0
+26,Month-to-month,52.51,1,Fiber,1
+8,One year,64.04,0,Fiber,0
+13,Month-to-month,67.35,1,DSL,1
+29,Two year,88.87,0,Fiber,0
+25,One year,87.22,1,Fiber,1
+23,Month-to-month,111.22,1,DSL,1
+68,Month-to-month,74.12,1,DSL,0
+62,One year,58.86,0,Fiber,0
+41,One year,58.25,2,None,0
+71,Month-to-month,85.25,3,Fiber,0
+25,Month-to-month,107.41,2,None,1
+10,Month-to-month,77.95,2,DSL,1
+20,Two year,56.54,1,Fiber,0
+7,Month-to-month,76.4,2,DSL,1
+68,Two year,75.97,3,DSL,0
+16,One year,70.76,2,DSL,0
+32,One year,52.65,2,Fiber,0
+15,Month-to-month,20.0,1,Fiber,0
+70,One year,57.47,0,DSL,0
+12,Month-to-month,94.58,0,DSL,1
+37,One year,74.96,2,DSL,0
+68,Month-to-month,20.0,0,DSL,0
+38,Month-to-month,70.12,2,DSL,0
+64,Two year,26.87,2,DSL,0
+64,Month-to-month,116.45,2,DSL,1
+55,Two year,74.45,4,DSL,0
+53,Two year,41.91,2,None,1
+41,One year,88.63,1,Fiber,0
+42,Month-to-month,51.73,2,DSL,0
+60,One year,83.11,3,Fiber,1
+31,One year,70.51,3,Fiber,0
+68,Month-to-month,42.45,0,DSL,0
+63,Two year,85.53,2,DSL,0
+27,Month-to-month,38.73,0,None,0
+30,Month-to-month,101.3,1,DSL,0
+51,Month-to-month,71.41,0,DSL,0
+66,Month-to-month,45.98,1,DSL,0
+7,One year,27.67,1,Fiber,0
+5,Two year,107.73,2,DSL,0
+18,Month-to-month,103.88,2,None,1
+31,Month-to-month,40.65,3,Fiber,0
+12,One year,108.44,2,Fiber,1
+37,Month-to-month,73.9,2,Fiber,0
+39,Month-to-month,64.83,0,Fiber,0
+68,Two year,67.97,0,None,0
+53,Two year,63.73,0,DSL,0
+18,Two year,103.41,1,DSL,0
+56,One year,73.51,1,None,0
+58,Month-to-month,26.98,2,None,0
+49,Month-to-month,118.87,1,Fiber,1
+49,One year,90.59,1,Fiber,0
+23,Two year,44.58,2,DSL,0
+51,Month-to-month,61.68,3,None,0
+10,Month-to-month,48.88,1,Fiber,1
+45,Month-to-month,71.09,1,None,0
+66,Month-to-month,79.2,1,Fiber,0
+69,Month-to-month,75.56,4,Fiber,1
+22,Month-to-month,56.03,3,None,1
+24,Month-to-month,51.32,1,Fiber,0
+44,Month-to-month,89.77,3,Fiber,1
+29,One year,67.65,2,None,1
+52,Month-to-month,122.54,3,Fiber,1
+15,One year,51.16,2,DSL,0
+12,One year,88.41,3,None,1
+4,Two year,71.14,1,Fiber,1
+34,Month-to-month,52.26,2,Fiber,1
+16,Two year,101.81,4,DSL,0
+22,Month-to-month,72.88,0,Fiber,0
+65,One year,49.13,4,None,1
+58,Two year,62.55,0,None,0
+60,Month-to-month,93.76,3,Fiber,0
+43,Month-to-month,41.4,0,DSL,0
+8,One year,102.19,4,Fiber,1
+54,Month-to-month,86.0,0,Fiber,0
+43,Month-to-month,63.5,0,Fiber,0
+65,Month-to-month,101.69,3,DSL,0
+35,Month-to-month,110.85,0,DSL,0
+13,One year,83.99,1,DSL,1
+43,Two year,73.99,0,DSL,0
+33,Two year,113.16,0,Fiber,0
+47,Month-to-month,104.94,0,None,0
+27,Month-to-month,48.33,1,Fiber,0
+22,Month-to-month,65.16,1,DSL,0
+9,Month-to-month,64.97,2,DSL,1
+69,Month-to-month,60.39,1,DSL,0
+54,One year,34.97,1,DSL,0
+34,One year,91.11,1,DSL,0
+17,One year,71.96,0,Fiber,0
+45,One year,72.31,4,DSL,0
+30,One year,102.97,2,Fiber,1
+46,One year,56.77,3,None,0
+7,Two year,68.67,1,None,0
+14,Two year,76.42,2,Fiber,1
+53,Two year,59.87,2,Fiber,0
+5,Two year,67.4,0,Fiber,1
+49,Month-to-month,87.96,0,DSL,0
+30,Month-to-month,69.8,4,None,1
+1,One year,101.21,0,None,0
+55,Month-to-month,52.39,3,Fiber,0
+50,One year,74.73,1,Fiber,0
+58,Month-to-month,36.53,2,None,0
+64,Month-to-month,67.23,0,DSL,0
+52,Month-to-month,53.52,2,DSL,0
+60,Month-to-month,101.97,2,DSL,0
+9,Month-to-month,87.48,2,DSL,0
+66,Month-to-month,81.95,2,Fiber,1
+65,Two year,113.33,3,DSL,0
+50,Month-to-month,103.91,3,Fiber,1
+57,Month-to-month,86.88,0,DSL,0
+53,Two year,53.78,0,Fiber,0
+63,One year,36.01,4,Fiber,0
+64,Month-to-month,69.3,2,Fiber,0
+38,Month-to-month,61.64,1,Fiber,1
+58,One year,54.79,3,Fiber,0
+66,Month-to-month,63.17,2,DSL,0
+22,Month-to-month,31.08,2,Fiber,0
+4,One year,105.08,3,None,0
+13,Month-to-month,43.16,1,None,1
+3,Month-to-month,54.18,1,None,0
+31,One year,83.42,5,DSL,1
+2,One year,31.66,3,DSL,1
+19,Month-to-month,91.7,2,Fiber,0
+18,Month-to-month,92.1,0,Fiber,1
+51,Month-to-month,62.63,0,DSL,1
+18,Two year,44.59,0,DSL,0
+68,Month-to-month,58.83,2,Fiber,0
+14,Month-to-month,26.37,0,DSL,0
+69,Month-to-month,102.74,0,None,0
+41,One year,71.28,3,Fiber,0
+18,Two year,52.63,1,Fiber,0
+3,Month-to-month,48.59,0,Fiber,0
+22,Two year,83.54,1,Fiber,1
+42,One year,105.48,1,None,1
+8,Month-to-month,39.93,3,None,1
+12,Two year,56.43,1,Fiber,1
+9,Month-to-month,28.47,2,Fiber,0
+49,One year,85.96,1,DSL,0
+7,Month-to-month,73.7,0,DSL,0
+2,Month-to-month,123.38,1,None,1
+33,Month-to-month,67.11,1,None,0
+23,Two year,59.7,1,Fiber,0
+41,Two year,53.23,2,None,0
+67,Month-to-month,90.17,2,Fiber,0
+61,Month-to-month,31.49,1,Fiber,0
+39,Month-to-month,87.75,1,DSL,1
+46,Month-to-month,75.84,3,DSL,1
+58,Two year,58.04,2,Fiber,0
+32,One year,48.64,1,None,0
+47,Month-to-month,94.96,1,DSL,0
+16,Month-to-month,114.07,0,DSL,1
+44,One year,59.45,1,Fiber,0
+17,Month-to-month,82.54,0,None,1
+14,Two year,111.27,0,DSL,0
+55,One year,55.31,2,Fiber,0
+41,Month-to-month,64.03,3,DSL,0
+27,One year,41.09,2,Fiber,0
+3,Month-to-month,66.5,1,None,1
+17,Month-to-month,68.07,0,Fiber,0
+57,Month-to-month,60.08,2,DSL,0
+34,Month-to-month,52.47,2,Fiber,1
+69,Month-to-month,32.45,1,DSL,0
+64,Month-to-month,38.09,1,None,1
+61,Two year,46.82,1,Fiber,0
+2,Month-to-month,85.22,3,Fiber,1
+4,Month-to-month,57.92,0,Fiber,0
+42,Two year,49.78,0,DSL,0
+25,Two year,85.58,1,Fiber,0
+60,Two year,83.36,0,Fiber,0
+23,One year,52.08,0,Fiber,0
+11,One year,55.12,3,Fiber,0
+9,One year,85.7,2,Fiber,0
+22,One year,78.67,3,DSL,1
+45,Month-to-month,50.13,3,DSL,0
+9,Month-to-month,75.72,0,Fiber,1
+57,Month-to-month,69.3,1,Fiber,0
+22,Month-to-month,96.49,4,DSL,1
+23,Month-to-month,49.36,3,None,1
+48,One year,91.01,1,DSL,0
+62,One year,80.28,3,None,0
+31,Month-to-month,45.99,0,DSL,0
+57,Two year,95.1,2,Fiber,0
+22,Month-to-month,91.65,1,None,0
+10,Two year,38.59,1,Fiber,0
+59,One year,117.22,3,None,0
+55,One year,42.68,2,None,0
+54,Month-to-month,48.1,2,Fiber,0
+63,Two year,62.31,3,Fiber,0
+36,Month-to-month,88.37,2,None,0
+15,Month-to-month,83.9,3,DSL,0
+42,Month-to-month,67.74,0,Fiber,0
+41,Month-to-month,102.61,2,DSL,1
+28,Month-to-month,79.67,1,None,0
+46,Month-to-month,103.33,3,DSL,0
+19,Month-to-month,137.33,2,DSL,1
+44,Two year,74.62,0,DSL,0
+57,One year,20.0,1,DSL,0
+7,Month-to-month,59.17,0,Fiber,1
+33,One year,44.25,1,None,0
+47,Month-to-month,72.21,0,DSL,1
+4,One year,72.34,0,DSL,0
+45,One year,40.6,2,Fiber,0
+65,Two year,42.35,5,DSL,0
+59,Month-to-month,63.67,2,None,0
+49,Two year,65.28,2,Fiber,0
+58,Month-to-month,20.0,5,DSL,1
+26,Month-to-month,93.38,0,None,1
+24,Month-to-month,70.74,2,DSL,1
+6,Month-to-month,69.76,1,Fiber,1
+52,Two year,77.14,3,Fiber,0
+23,Month-to-month,45.35,1,Fiber,1
+62,Month-to-month,68.78,1,Fiber,0
+34,One year,95.01,0,Fiber,0
+64,Month-to-month,95.96,2,Fiber,1
+10,Two year,81.14,2,Fiber,0
+12,Month-to-month,63.26,2,Fiber,0
+25,Two year,50.17,1,DSL,0
+2,Two year,101.89,0,DSL,0
+35,Month-to-month,82.67,2,DSL,0
+47,Month-to-month,59.77,0,Fiber,0
+47,Month-to-month,20.0,2,None,0
+16,Month-to-month,48.93,1,Fiber,1
+12,Month-to-month,23.25,0,Fiber,1
+41,Two year,100.22,1,DSL,0
+45,Month-to-month,74.57,2,DSL,1
+68,One year,51.91,0,DSL,0
+64,One year,63.27,3,DSL,0
+27,Month-to-month,133.14,1,Fiber,1
+12,Month-to-month,99.58,1,Fiber,0
+18,Two year,37.28,1,Fiber,0
+63,Month-to-month,66.81,3,Fiber,1
+33,Month-to-month,40.0,0,DSL,0
+71,Month-to-month,27.96,3,DSL,0
+47,One year,74.25,2,DSL,0
+43,Month-to-month,128.96,1,Fiber,1
+8,Month-to-month,108.13,0,DSL,0
+42,One year,71.07,1,None,0
+28,One year,60.8,2,DSL,0
+60,One year,74.93,1,Fiber,0
+10,Month-to-month,95.31,1,DSL,1
+14,Month-to-month,34.22,1,Fiber,0
+48,Month-to-month,24.21,4,None,0
+49,Month-to-month,116.1,2,DSL,0
+59,One year,76.87,0,Fiber,0
+38,Month-to-month,109.41,3,Fiber,1
+27,Two year,75.83,1,Fiber,0
+22,Month-to-month,106.28,2,None,1
+27,Two year,54.98,4,None,0
+48,One year,82.23,1,DSL,0
+39,Two year,108.16,1,Fiber,0
+22,Two year,95.12,2,DSL,1
+16,Month-to-month,58.67,0,None,1
+51,Two year,92.03,2,DSL,0
+18,Month-to-month,53.62,1,Fiber,1
+15,One year,34.85,0,DSL,0
+24,Two year,82.91,2,None,0
+61,One year,104.52,5,Fiber,1
+33,One year,90.97,0,Fiber,0
+43,Month-to-month,38.94,0,DSL,0
+6,One year,91.47,1,DSL,1
+25,Month-to-month,86.78,1,None,0
+54,Month-to-month,58.63,2,Fiber,1
+55,Month-to-month,20.0,4,DSL,1
+42,Two year,95.11,0,DSL,0
+63,One year,91.93,0,DSL,0
+22,One year,82.31,1,Fiber,0
+12,Month-to-month,27.14,2,DSL,0
+6,Month-to-month,33.11,0,None,0
+15,Two year,95.07,0,Fiber,1
+55,Month-to-month,89.89,0,None,0
+65,Two year,82.25,2,DSL,0
+10,Month-to-month,63.88,3,DSL,1
+36,Month-to-month,79.77,0,DSL,0
+10,Month-to-month,56.56,1,DSL,1
+60,Month-to-month,62.25,2,None,0
+10,Month-to-month,48.48,0,DSL,1
+46,Month-to-month,76.4,1,Fiber,0
+6,One year,59.61,3,Fiber,1
+53,Month-to-month,93.65,0,Fiber,0
+65,Month-to-month,87.89,0,Fiber,0
+52,Month-to-month,49.81,2,None,0
+20,Month-to-month,115.66,1,DSL,1
+60,Month-to-month,42.09,2,Fiber,0
+22,Month-to-month,81.2,1,Fiber,1
+54,One year,96.95,1,Fiber,0
+60,Month-to-month,101.88,1,None,1
+35,Month-to-month,20.0,0,None,1
+45,One year,94.92,3,Fiber,1
+61,Month-to-month,100.37,0,None,0
+14,Two year,105.83,2,Fiber,1
+2,One year,20.0,1,DSL,0
+31,Month-to-month,53.14,3,Fiber,1
+13,Month-to-month,67.54,1,None,0
+63,One year,58.88,1,Fiber,1
+62,Month-to-month,103.43,0,Fiber,0
+27,One year,53.07,2,DSL,0
+22,Two year,100.64,1,Fiber,0
+51,One year,84.0,2,DSL,0
+33,Month-to-month,33.72,2,DSL,0
+7,Two year,45.25,0,None,0
+48,Month-to-month,58.29,0,None,0
+52,Month-to-month,72.42,2,Fiber,0
+5,Month-to-month,94.8,0,Fiber,1
+56,One year,65.44,1,Fiber,0
+38,Two year,92.71,0,DSL,0
+59,One year,30.67,0,DSL,0
+61,Month-to-month,20.0,1,None,0
+48,Two year,61.58,1,None,0
+24,Month-to-month,81.46,2,Fiber,1
+27,Month-to-month,60.97,2,DSL,1
+52,One year,44.76,2,None,0
+5,Month-to-month,80.56,0,DSL,0
+17,Month-to-month,118.32,0,DSL,1
+37,One year,67.41,2,DSL,1
+67,One year,51.85,2,Fiber,0
+54,Two year,48.86,1,DSL,0
+58,Month-to-month,119.15,3,Fiber,0
+14,Two year,68.99,2,DSL,0
+20,One year,85.3,5,None,1
+19,Month-to-month,100.5,6,Fiber,1
+54,Month-to-month,96.93,0,None,0
+39,One year,46.95,3,DSL,0
+15,Month-to-month,93.9,4,Fiber,1
+54,Month-to-month,91.1,2,Fiber,0
+46,Two year,82.23,1,DSL,0
+64,Month-to-month,95.24,3,DSL,0
+40,Month-to-month,55.97,4,None,0
+9,Month-to-month,68.14,1,Fiber,1
+64,Two year,56.88,2,Fiber,0
+14,One year,88.96,1,None,0
+4,Month-to-month,53.67,1,Fiber,1
+57,Two year,79.83,4,DSL,0
+32,Month-to-month,42.65,2,DSL,0
+46,One year,66.95,1,Fiber,0
+10,Month-to-month,60.95,1,None,0
+52,One year,67.14,4,DSL,1
+29,One year,73.32,0,Fiber,0
+71,Two year,65.4,2,DSL,0
+46,Month-to-month,64.51,2,DSL,0
+67,Month-to-month,20.0,1,Fiber,0
+57,One year,97.63,2,Fiber,0
+60,Two year,54.42,0,Fiber,0
+7,Month-to-month,63.88,6,Fiber,1
+56,Month-to-month,49.32,2,DSL,0
+43,Month-to-month,94.98,4,Fiber,1
+29,Two year,47.39,0,Fiber,1
+23,Month-to-month,82.61,1,DSL,1
+46,Month-to-month,99.46,1,Fiber,0
+15,Month-to-month,111.14,0,Fiber,1
+14,Two year,99.71,0,DSL,1
+63,Month-to-month,85.49,4,Fiber,0
+54,One year,40.07,0,Fiber,0
+42,One year,102.27,2,Fiber,1
+54,Month-to-month,99.72,2,DSL,0
+23,One year,90.98,2,DSL,1
+52,Month-to-month,90.11,0,DSL,0
+15,Month-to-month,71.98,4,DSL,1
+32,Month-to-month,57.22,0,Fiber,0
+11,Month-to-month,97.09,4,None,1
+27,One year,101.9,1,Fiber,0
+25,Month-to-month,44.2,2,Fiber,0
+30,Month-to-month,92.95,5,Fiber,1
+34,Two year,76.3,0,DSL,0
+3,Month-to-month,92.3,0,DSL,0
+25,Month-to-month,77.04,1,DSL,0
+60,One year,97.93,2,DSL,1
+31,Month-to-month,95.79,2,DSL,1
+39,Month-to-month,92.37,3,None,1
+8,Month-to-month,35.9,2,DSL,0
+28,One year,90.81,2,None,0
+69,Month-to-month,71.54,0,DSL,0
+39,Two year,42.26,3,Fiber,0
+2,One year,87.94,0,Fiber,0
+52,Month-to-month,36.29,3,DSL,0
+55,Two year,92.63,2,Fiber,0
+28,Month-to-month,112.53,6,None,1
+3,Month-to-month,57.88,1,DSL,1
+59,Two year,93.28,1,DSL,0
+18,Month-to-month,81.64,0,Fiber,0
+66,Month-to-month,86.61,5,DSL,1
+26,One year,36.85,1,None,0
+28,One year,85.61,4,DSL,1
+57,One year,73.81,3,Fiber,0
+10,Month-to-month,88.87,1,None,1
+3,Month-to-month,70.73,1,DSL,1
+54,Month-to-month,97.73,0,DSL,0
+66,Month-to-month,77.35,3,DSL,0
+71,Month-to-month,87.42,3,None,0
+10,One year,104.54,2,Fiber,0
+11,Month-to-month,75.12,1,Fiber,1
+25,Month-to-month,95.26,4,None,1
+51,Two year,76.26,2,DSL,0
+65,Month-to-month,83.58,1,Fiber,1
+59,Two year,57.61,1,Fiber,0
+27,One year,89.87,2,DSL,1
+66,One year,101.04,0,None,0
+19,Month-to-month,68.67,0,Fiber,1
+9,One year,90.35,2,None,0
+31,Month-to-month,81.32,2,Fiber,1
+7,Month-to-month,43.41,3,None,1
+49,Two year,79.46,1,Fiber,0
+71,Month-to-month,103.34,0,DSL,0
+8,Month-to-month,58.77,1,DSL,0
+9,One year,26.79,1,None,0
+13,Month-to-month,75.83,1,None,0
+13,Month-to-month,54.92,0,DSL,0
+38,Two year,117.6,2,DSL,0
+41,Month-to-month,69.8,3,Fiber,0
+68,Month-to-month,70.7,2,Fiber,0
+32,Two year,55.33,0,DSL,0
+66,Month-to-month,76.98,0,Fiber,0
+54,Month-to-month,56.94,2,Fiber,0
+61,Two year,48.63,1,DSL,0
+14,Month-to-month,69.31,0,Fiber,0
+33,Two year,50.91,6,Fiber,0
+65,Two year,103.29,2,DSL,0
+54,Two year,42.17,1,DSL,0
+16,Month-to-month,69.06,1,Fiber,1
+61,Month-to-month,53.94,2,DSL,0
+55,One year,36.95,3,DSL,1
+11,Two year,111.72,2,DSL,1
+5,Month-to-month,20.0,4,Fiber,1
+19,Month-to-month,106.58,2,Fiber,1
+34,Month-to-month,36.21,1,DSL,0
+11,Month-to-month,73.09,1,Fiber,1
+3,Month-to-month,126.42,2,None,1
+8,Month-to-month,20.0,0,None,0
+23,One year,37.21,4,Fiber,0
+28,Month-to-month,103.06,1,Fiber,1
+23,Month-to-month,75.13,1,None,0
+32,Month-to-month,57.48,2,None,0
+52,Month-to-month,70.1,1,None,0
+18,Month-to-month,47.23,0,DSL,1
+33,Two year,73.88,2,DSL,0
+52,Month-to-month,107.52,2,Fiber,1
+5,Month-to-month,61.5,2,Fiber,1
+67,One year,74.29,0,DSL,0
+71,Two year,100.38,0,DSL,0
+21,One year,119.6,0,DSL,0
+64,One year,56.47,1,Fiber,0
+18,Month-to-month,78.25,0,DSL,0
+66,Month-to-month,57.09,1,DSL,0
+47,Month-to-month,55.09,1,Fiber,0
+18,Two year,61.08,1,Fiber,0
+5,Two year,55.39,2,None,1
+28,Month-to-month,28.48,0,DSL,0
+53,Two year,22.12,1,DSL,0
+17,One year,52.98,3,Fiber,0
+37,One year,74.12,1,DSL,0
+9,Month-to-month,100.64,0,DSL,1
+31,Month-to-month,57.89,0,Fiber,1
+3,Month-to-month,66.79,5,DSL,1
+71,Two year,87.07,1,None,0
+36,Two year,89.02,1,None,0
+60,Two year,68.08,3,Fiber,0
+9,Two year,69.58,2,Fiber,0
+12,Two year,116.76,1,Fiber,1
+13,Month-to-month,62.69,2,DSL,1
+41,One year,58.89,0,Fiber,0
+62,Month-to-month,31.06,2,Fiber,0
+44,One year,81.49,0,Fiber,0
+35,Month-to-month,64.43,2,DSL,0
+67,Two year,117.64,2,None,0
+14,Two year,62.68,1,DSL,1
+12,Month-to-month,90.76,1,DSL,0
+48,One year,93.73,1,DSL,0
+61,Two year,111.22,1,DSL,0
+19,Month-to-month,38.81,0,DSL,0
+19,One year,109.2,1,DSL,0
+38,Month-to-month,71.21,1,DSL,0
+56,One year,68.33,0,DSL,0
+21,Two year,63.29,2,Fiber,0
+59,One year,61.22,7,Fiber,0
+37,Month-to-month,62.46,0,Fiber,0
+51,One year,20.0,2,Fiber,0
+45,One year,83.36,1,DSL,0
+35,Month-to-month,72.41,0,None,0
+39,Month-to-month,47.62,2,Fiber,1
+71,Month-to-month,69.32,2,DSL,0
+29,Month-to-month,127.08,1,DSL,1
+68,Month-to-month,80.18,0,DSL,0
+57,One year,61.4,3,DSL,0
+13,Two year,112.69,2,Fiber,0
+63,Month-to-month,51.42,3,Fiber,0
+28,One year,67.12,1,None,0
+13,One year,57.36,1,DSL,0
+18,One year,65.09,2,Fiber,1
+10,One year,88.74,1,DSL,0
+25,Month-to-month,85.04,3,None,0
+9,Two year,53.01,1,None,0
+39,Month-to-month,67.7,1,None,0
+70,Month-to-month,72.94,2,DSL,1
+69,Month-to-month,60.88,2,Fiber,0
+67,One year,69.96,1,None,0
+18,One year,53.25,2,None,1
+17,Month-to-month,52.9,4,Fiber,1
+49,Two year,71.92,0,Fiber,0
+69,One year,45.65,3,Fiber,0
+59,Two year,81.02,4,Fiber,0
+15,Month-to-month,66.1,0,None,1
+53,Month-to-month,48.35,3,Fiber,0
+36,Month-to-month,55.88,4,Fiber,1
+32,One year,59.15,2,DSL,1
+36,Month-to-month,66.9,4,DSL,1
+39,Month-to-month,73.57,3,DSL,1
+65,Month-to-month,65.71,0,DSL,0
+57,Month-to-month,49.65,0,None,0
+3,Month-to-month,105.64,2,DSL,1
+55,Month-to-month,92.8,5,DSL,1
+23,Two year,73.47,0,None,0
+24,Month-to-month,93.92,1,Fiber,0
+43,Two year,78.73,4,Fiber,1
+70,Two year,64.48,0,None,0
+5,Month-to-month,72.84,1,None,0
+37,One year,135.54,1,DSL,0
+17,One year,94.88,4,DSL,1
+65,Month-to-month,96.08,2,DSL,0
+34,Two year,61.17,1,None,0
+61,Two year,85.34,2,DSL,0
+63,Month-to-month,125.6,1,DSL,1
+8,Two year,81.11,2,DSL,0
+55,Month-to-month,96.81,0,Fiber,0
+57,Month-to-month,101.28,0,Fiber,0
+59,Month-to-month,86.37,2,DSL,1
+71,Month-to-month,108.98,2,Fiber,0
+55,Month-to-month,76.33,5,None,0
+60,Month-to-month,82.8,2,Fiber,0
+51,Month-to-month,55.51,1,DSL,0
+21,Two year,134.76,2,Fiber,0
+61,Two year,78.11,1,DSL,0
+50,Month-to-month,73.42,3,DSL,1
+49,Month-to-month,104.41,0,Fiber,1
+70,One year,58.91,3,DSL,0
+53,Month-to-month,70.59,3,DSL,0
+25,Month-to-month,51.77,3,DSL,1
+22,One year,71.25,2,Fiber,1
+24,Month-to-month,61.3,0,DSL,1
+12,One year,83.86,2,DSL,1
+6,One year,67.64,2,DSL,0
+54,Month-to-month,56.21,4,Fiber,1
+56,Month-to-month,63.58,0,DSL,1
+12,Month-to-month,67.82,3,DSL,1
+28,Month-to-month,58.3,2,Fiber,0
+66,Two year,93.39,2,Fiber,0
+60,One year,86.97,0,None,1
+43,Month-to-month,74.21,0,Fiber,0
+69,Two year,41.91,0,DSL,0
+24,One year,83.2,2,Fiber,1
+60,Month-to-month,39.77,2,DSL,0
+67,Month-to-month,75.17,4,Fiber,0
+43,Month-to-month,71.83,1,None,1
+12,Two year,56.43,0,Fiber,0
+21,Month-to-month,50.62,1,Fiber,1
+37,Month-to-month,53.87,0,None,1
+20,Two year,120.31,0,DSL,1
+7,Month-to-month,64.26,1,DSL,0
+13,Two year,65.68,2,DSL,1
+69,Month-to-month,93.85,1,Fiber,1
+28,Month-to-month,80.8,1,Fiber,1
+41,Month-to-month,96.22,2,DSL,1
+32,Two year,41.04,3,None,0
+58,One year,44.38,1,DSL,0
+8,Month-to-month,140.0,0,DSL,1
+21,Month-to-month,69.66,4,Fiber,1
+42,Month-to-month,63.68,1,DSL,0
+57,Month-to-month,74.56,1,Fiber,0
+33,Month-to-month,94.6,3,Fiber,1
+50,One year,41.96,0,DSL,0
+57,Month-to-month,77.5,0,DSL,0
+46,Month-to-month,69.98,1,DSL,0
+59,Month-to-month,86.91,1,Fiber,0
+68,Month-to-month,74.85,3,Fiber,0
+16,Two year,57.85,2,Fiber,0
+31,Month-to-month,49.77,2,Fiber,0
+17,One year,20.0,2,Fiber,0
+30,Month-to-month,94.27,3,None,1
+1,One year,35.25,1,DSL,1
+50,One year,60.94,0,DSL,0
+17,Month-to-month,110.73,1,Fiber,1
+60,One year,60.58,2,DSL,0
+52,Two year,85.4,1,Fiber,0
+24,One year,65.58,0,Fiber,1
+33,One year,87.49,3,None,0
+48,Month-to-month,71.36,0,DSL,0
+30,Month-to-month,58.4,0,None,0
+15,One year,103.17,1,DSL,0
+4,Two year,64.25,2,DSL,0
+40,Month-to-month,38.44,0,None,0
+38,Month-to-month,62.74,2,DSL,0
+55,Month-to-month,83.62,3,Fiber,1
+10,One year,43.86,6,Fiber,1
+5,Month-to-month,89.57,0,None,0
+53,Two year,89.07,4,Fiber,1
+52,One year,121.69,2,Fiber,0
+57,Two year,55.22,2,DSL,1
+2,One year,86.55,0,Fiber,0
+47,One year,30.51,0,DSL,0
+69,Two year,60.59,0,Fiber,0
+55,Month-to-month,73.17,1,Fiber,0
+34,One year,80.44,0,DSL,0
+34,Month-to-month,69.32,1,Fiber,0
+30,One year,68.46,3,None,1
+4,Month-to-month,55.92,1,DSL,1
+52,One year,59.94,1,DSL,0
+39,Month-to-month,77.99,3,Fiber,0
+38,One year,84.07,0,Fiber,0
+67,One year,86.01,3,Fiber,0
+52,Two year,94.55,2,Fiber,0
+69,Two year,99.18,2,Fiber,0
+7,Month-to-month,27.38,2,Fiber,1
+68,One year,58.11,1,DSL,0
+40,Month-to-month,66.76,5,DSL,1
+29,Month-to-month,55.19,3,DSL,1
+40,One year,95.76,1,DSL,0
+3,Two year,88.6,3,Fiber,1
+67,One year,68.06,5,None,0
+45,Month-to-month,73.54,0,Fiber,1
+3,One year,100.96,2,Fiber,0
+65,One year,62.31,0,Fiber,0
+33,One year,63.1,2,Fiber,0
+9,Month-to-month,92.38,3,Fiber,1
+45,Two year,81.91,1,Fiber,0
+5,Month-to-month,104.68,2,None,1
+40,Two year,79.51,0,Fiber,0
+55,One year,88.59,1,None,0
+6,One year,57.58,2,None,0
+57,Two year,48.12,0,None,0
+43,Two year,70.42,1,Fiber,0
+24,Two year,20.0,2,Fiber,0
+16,Month-to-month,80.43,2,DSL,1
+1,Month-to-month,93.91,3,DSL,1
+14,One year,72.47,1,None,0
+21,Two year,65.36,2,DSL,0
+63,One year,96.7,2,None,0
+37,Month-to-month,69.63,1,Fiber,1
+15,Month-to-month,94.13,1,Fiber,1
+53,Month-to-month,123.17,4,Fiber,1
+33,One year,87.98,1,None,0
+60,Two year,93.12,1,DSL,0
+54,Month-to-month,82.47,0,Fiber,0
+67,Month-to-month,76.67,0,Fiber,0
+51,Month-to-month,77.26,1,DSL,0
+8,Month-to-month,72.27,0,None,0
+40,Month-to-month,96.6,1,DSL,0
+31,Month-to-month,32.05,1,Fiber,1
+58,Month-to-month,64.26,2,Fiber,0
+11,Two year,86.38,0,None,0
+34,Month-to-month,50.48,1,DSL,0
+59,Two year,68.14,1,DSL,0
+45,Month-to-month,54.06,4,Fiber,1
+3,Month-to-month,81.2,0,None,0
+59,One year,91.32,0,Fiber,0
+27,Month-to-month,105.42,5,Fiber,1
+49,Two year,82.67,4,None,0
+47,Two year,53.48,1,Fiber,0
+46,Two year,76.68,4,Fiber,1
+30,Month-to-month,84.27,1,DSL,1
+29,One year,104.39,3,DSL,1
+8,One year,20.0,1,None,0
+40,Two year,79.53,5,DSL,1
+21,Month-to-month,26.99,3,DSL,1
+29,Month-to-month,87.75,2,DSL,0
+12,Two year,81.3,1,DSL,1
+53,Month-to-month,82.59,0,Fiber,0
+66,Month-to-month,91.81,0,Fiber,0
+28,Month-to-month,79.87,0,DSL,1
+31,One year,55.21,3,DSL,0
+34,Month-to-month,79.06,5,DSL,1
+6,One year,99.34,0,Fiber,1
+54,Two year,67.89,1,Fiber,0
+63,Month-to-month,71.33,2,Fiber,0
+36,Two year,41.7,0,Fiber,0
+5,Two year,98.37,1,Fiber,0
+25,Two year,58.61,2,Fiber,1
+12,One year,52.93,4,Fiber,1
+59,Month-to-month,59.98,2,DSL,0
+57,Month-to-month,50.1,0,DSL,0
+28,Two year,64.66,4,Fiber,0
+27,Month-to-month,101.12,0,Fiber,1
+60,Month-to-month,89.6,0,None,0
+7,One year,104.68,1,None,0
+56,One year,106.15,2,Fiber,0
+69,One year,49.28,2,DSL,0
+32,One year,82.13,1,Fiber,0
+54,Month-to-month,106.45,0,DSL,0
+51,One year,125.48,2,Fiber,0
+64,Month-to-month,36.89,1,DSL,0
+3,Month-to-month,36.65,1,None,0
+51,Two year,81.83,0,DSL,0
+28,Two year,62.65,1,Fiber,0
+62,One year,46.92,0,None,0
+62,Month-to-month,79.73,1,Fiber,1
+21,Month-to-month,51.83,2,DSL,1
+42,Two year,20.0,1,Fiber,0
+36,Two year,70.07,0,None,0
+40,Month-to-month,73.61,2,Fiber,0
+60,One year,85.82,2,Fiber,0
+48,Month-to-month,93.05,4,DSL,1
+54,Month-to-month,74.96,0,Fiber,1
+49,One year,64.96,1,DSL,0
+18,Month-to-month,54.7,1,Fiber,1
+42,Two year,31.28,1,DSL,0
+27,Two year,60.13,1,Fiber,1
+30,Month-to-month,94.38,2,DSL,0
+8,One year,86.12,3,DSL,1
+14,Month-to-month,119.54,2,DSL,0
+25,Month-to-month,66.93,2,Fiber,1
+21,Month-to-month,27.98,0,Fiber,1
+46,Month-to-month,90.3,1,None,0
+21,Two year,95.31,3,Fiber,0
+18,One year,42.67,0,None,0
+31,Month-to-month,32.04,2,Fiber,0
+41,Month-to-month,74.18,1,Fiber,0
+71,Two year,87.52,2,Fiber,0
+37,One year,43.8,2,DSL,0
+26,One year,62.42,3,Fiber,1
+23,Month-to-month,51.99,0,DSL,0
+32,Two year,42.3,0,DSL,0
+66,One year,39.09,0,DSL,0
+27,One year,73.84,1,DSL,0
+18,Month-to-month,61.6,1,Fiber,0
+42,One year,54.47,2,DSL,0
+55,Month-to-month,20.0,2,DSL,0
+68,Month-to-month,112.19,1,Fiber,0
+20,One year,47.93,2,Fiber,0
+64,Two year,67.19,3,None,0
+61,Month-to-month,43.29,3,DSL,0
+27,Month-to-month,79.48,2,None,1
+24,Month-to-month,34.42,1,DSL,1
+19,One year,72.66,1,Fiber,1
+23,One year,65.92,1,DSL,0
+63,Month-to-month,92.32,0,None,0
+23,Month-to-month,44.24,1,Fiber,1
+36,Month-to-month,54.9,0,None,1
+67,Month-to-month,64.77,2,Fiber,0
+49,Month-to-month,120.36,2,DSL,0
+10,Month-to-month,35.19,2,DSL,1
+6,Month-to-month,77.3,2,Fiber,1
+16,Two year,54.72,5,Fiber,1
+62,Month-to-month,77.77,1,Fiber,0
+17,Month-to-month,85.93,2,Fiber,1
+23,One year,73.69,1,Fiber,0
+39,Month-to-month,76.59,2,DSL,1
+36,Month-to-month,76.98,0,None,1
+6,Two year,56.28,4,Fiber,1
+15,Month-to-month,65.14,1,Fiber,0
+71,Month-to-month,30.74,3,DSL,0
+30,Two year,61.81,3,DSL,0
+20,Two year,51.93,3,Fiber,1
+59,Two year,64.19,3,None,0
+34,Month-to-month,87.83,3,DSL,1
+59,One year,79.37,2,DSL,0
+12,Two year,81.48,2,Fiber,1
+34,Month-to-month,96.57,2,Fiber,0
+58,Two year,20.0,1,DSL,0
+55,Month-to-month,80.49,2,Fiber,1
+49,One year,69.64,0,DSL,1
+33,Month-to-month,67.87,0,None,1
+59,Month-to-month,39.02,2,DSL,0
+27,Month-to-month,83.31,3,Fiber,0
+47,Two year,97.59,0,Fiber,0
+39,Month-to-month,94.71,2,DSL,0
+22,Two year,68.13,1,Fiber,0
+15,Month-to-month,85.41,3,DSL,0
+38,Month-to-month,92.17,2,DSL,1
+23,Month-to-month,113.66,0,Fiber,1
+37,Two year,99.43,1,DSL,1
+51,Month-to-month,73.54,1,DSL,0
+57,Two year,72.41,0,DSL,0
+55,Month-to-month,74.13,2,Fiber,1
+37,Two year,75.56,1,DSL,0
+5,One year,58.29,4,Fiber,1
+13,Month-to-month,88.55,0,Fiber,1
+53,Month-to-month,53.62,0,None,0
+43,Month-to-month,51.01,1,DSL,1
+59,Month-to-month,78.59,1,Fiber,0
+35,Month-to-month,56.43,2,None,1
+32,One year,64.29,1,Fiber,0
+18,One year,20.57,2,Fiber,0
+5,Month-to-month,89.06,0,DSL,1
+11,Month-to-month,69.96,4,Fiber,1
+49,Two year,67.06,1,DSL,0
+42,Month-to-month,81.14,0,Fiber,1
+18,Month-to-month,75.11,0,Fiber,0
+26,Month-to-month,53.4,0,DSL,1
+46,Month-to-month,117.92,4,Fiber,0
+28,Month-to-month,59.33,3,DSL,1
+27,Month-to-month,93.33,0,DSL,0
+20,Month-to-month,113.75,1,None,0
+46,Month-to-month,55.28,4,Fiber,1
+64,One year,72.32,2,Fiber,0
+19,Month-to-month,50.56,2,DSL,0
+21,Month-to-month,95.13,3,Fiber,1
+34,Month-to-month,62.09,1,None,1
+14,Month-to-month,43.83,1,DSL,1
+38,One year,101.48,1,Fiber,0
+63,Month-to-month,91.96,3,DSL,0
+45,Month-to-month,48.87,2,Fiber,0
+12,Month-to-month,98.29,1,DSL,1
+15,Month-to-month,74.73,0,Fiber,0
+6,Two year,134.84,1,Fiber,1
+69,Month-to-month,110.98,2,Fiber,0
+25,Month-to-month,56.82,1,DSL,1
+21,Month-to-month,63.63,0,Fiber,0
+61,Two year,49.13,2,DSL,0
+22,Month-to-month,73.23,1,None,1
+17,Two year,71.18,3,Fiber,1
+19,Two year,87.6,1,DSL,0
+29,Month-to-month,72.1,0,Fiber,0
+5,Month-to-month,34.94,1,DSL,0
+46,One year,50.68,1,None,0
+31,Month-to-month,103.77,2,DSL,1
+69,Month-to-month,97.59,3,DSL,0
+55,Month-to-month,66.17,0,Fiber,0
+28,One year,66.78,2,DSL,0
+51,Two year,66.0,2,None,0
+58,Two year,70.56,1,None,0
+14,One year,29.97,2,DSL,0
+12,Month-to-month,91.37,2,DSL,1
+10,Two year,54.32,1,DSL,0
+4,One year,73.52,2,None,0
+23,Two year,20.0,0,DSL,0
+57,One year,75.6,0,Fiber,0
+55,One year,101.94,2,Fiber,0
+27,One year,20.0,1,Fiber,0
+35,Month-to-month,106.26,1,None,0
+55,Month-to-month,81.28,0,Fiber,1
+66,Month-to-month,52.51,2,DSL,0
+20,Two year,32.17,2,DSL,0
+47,Two year,97.76,1,Fiber,0
+43,One year,76.23,1,None,0
+45,Month-to-month,84.16,3,Fiber,0
+57,Month-to-month,63.52,3,Fiber,1
+55,Month-to-month,50.98,4,Fiber,1
+29,Month-to-month,90.78,2,None,1
+54,Month-to-month,47.21,3,DSL,0
+4,Month-to-month,91.52,2,DSL,1
+25,One year,30.11,0,DSL,0
+16,One year,47.91,2,Fiber,1
+19,Month-to-month,35.33,0,Fiber,0
+65,Month-to-month,101.28,0,DSL,0
+32,Month-to-month,28.19,4,None,1
+6,Month-to-month,42.79,0,Fiber,1
+35,One year,85.77,3,DSL,0
+5,Month-to-month,75.47,1,DSL,0
+11,Two year,122.37,5,Fiber,1
+28,Month-to-month,113.99,3,DSL,1
+32,Month-to-month,84.75,1,DSL,0
+17,One year,86.49,0,DSL,0
+46,Two year,26.39,2,DSL,0
+36,Two year,48.93,4,Fiber,0
+10,Month-to-month,62.15,1,DSL,1
+59,Month-to-month,65.75,0,None,0
+10,Month-to-month,37.12,2,DSL,1
+26,Two year,47.74,1,DSL,0
+13,One year,49.75,3,Fiber,1
+67,One year,95.4,2,DSL,0
+21,Month-to-month,80.17,0,Fiber,0
+62,Two year,62.06,0,Fiber,0
+69,Month-to-month,63.4,3,None,0
+16,One year,76.96,3,Fiber,1
+2,One year,53.31,0,None,0
+1,Two year,63.7,1,Fiber,0
+14,Two year,28.83,1,Fiber,0
+29,Month-to-month,86.01,2,None,0
+12,Month-to-month,92.98,2,Fiber,1
+68,Two year,78.65,4,DSL,0
+34,One year,81.41,1,DSL,0
+61,Month-to-month,78.73,1,None,0
+2,Month-to-month,118.81,2,DSL,1
+10,Two year,74.86,1,DSL,0
+33,Two year,38.35,1,Fiber,0
+12,One year,44.91,2,Fiber,1
+12,Month-to-month,87.01,0,Fiber,1
+2,One year,95.5,1,DSL,0
+20,Two year,88.42,1,Fiber,0
+55,One year,90.07,2,DSL,1
+57,One year,74.44,1,None,0
+37,Two year,34.36,1,Fiber,0
+14,One year,53.0,0,DSL,0
+32,Month-to-month,26.65,1,None,0
+44,Month-to-month,60.69,1,DSL,0
+11,One year,37.32,2,DSL,0
+29,Two year,72.26,0,Fiber,0
+59,Two year,65.87,1,Fiber,0
+30,Month-to-month,23.27,4,Fiber,1
+34,Month-to-month,87.48,2,Fiber,0
+58,One year,88.15,1,Fiber,0
+48,Two year,36.6,2,DSL,0
+12,Month-to-month,73.37,2,DSL,0
+44,One year,87.09,2,Fiber,0
+66,Month-to-month,62.93,3,Fiber,1
+16,Two year,90.41,2,Fiber,0
+64,Month-to-month,74.4,0,DSL,1
+42,Month-to-month,95.61,4,DSL,1
+48,One year,74.31,1,Fiber,0
+24,Month-to-month,65.88,0,DSL,0
+4,Month-to-month,82.1,2,DSL,1
+2,Month-to-month,88.63,0,None,1
+48,Month-to-month,75.81,2,None,1
+70,Month-to-month,59.02,0,DSL,0
+43,Month-to-month,50.83,2,DSL,0
+26,One year,60.81,4,None,0
+55,Month-to-month,56.0,2,DSL,0
+68,One year,74.68,2,DSL,0
+16,Two year,73.82,0,Fiber,1
+8,One year,67.69,0,DSL,0
+68,Month-to-month,69.67,0,DSL,0
+4,Two year,73.85,2,DSL,0
+63,Month-to-month,107.36,1,Fiber,0
+11,Month-to-month,98.65,1,None,0
+9,Month-to-month,55.82,6,Fiber,1
+20,One year,79.83,1,Fiber,0
+23,Month-to-month,61.77,2,Fiber,0
+24,Month-to-month,67.33,0,Fiber,1
+3,One year,63.79,2,DSL,1
+61,Month-to-month,54.61,3,DSL,1
+59,Month-to-month,36.89,1,Fiber,0
+49,Month-to-month,20.0,1,Fiber,0
+65,Month-to-month,74.46,3,DSL,1
+67,Month-to-month,98.1,1,DSL,1
+71,One year,47.8,2,DSL,0
+27,Month-to-month,81.79,5,Fiber,1
+44,Month-to-month,60.3,1,DSL,1
+55,One year,76.32,1,DSL,0
+48,Two year,50.15,1,Fiber,0
+57,One year,64.0,0,DSL,0
+49,Month-to-month,66.91,2,DSL,0
+28,Two year,20.0,1,None,0
+41,Month-to-month,74.75,0,DSL,1
+15,Two year,66.23,3,DSL,1
+68,Month-to-month,20.0,2,Fiber,0
+64,Month-to-month,85.19,0,DSL,0
+44,Two year,68.71,1,Fiber,0
+55,One year,74.44,1,DSL,0
+24,Two year,78.21,2,Fiber,0
+28,Two year,59.45,5,DSL,0
+37,Month-to-month,43.53,1,DSL,0
+19,Month-to-month,58.74,1,Fiber,0
+2,One year,59.16,1,Fiber,1
+29,Month-to-month,123.06,0,Fiber,1
+52,Month-to-month,113.98,2,DSL,1
+19,Two year,57.67,0,Fiber,0
+50,Month-to-month,59.45,0,DSL,0
+43,Month-to-month,77.22,0,Fiber,0
+30,Month-to-month,83.07,1,DSL,1
+52,Month-to-month,52.68,2,Fiber,0
+61,Month-to-month,45.21,1,None,0
+68,Month-to-month,116.15,3,DSL,0
+54,Two year,94.93,2,Fiber,0
+7,Month-to-month,31.8,0,Fiber,0
+24,One year,26.66,0,Fiber,0
+38,Month-to-month,49.37,1,None,0
+6,Month-to-month,74.68,3,DSL,0
+30,Two year,82.6,3,Fiber,1
+10,Month-to-month,61.09,1,DSL,1
+40,Two year,30.21,0,DSL,0
+14,Month-to-month,74.64,2,Fiber,1
+20,One year,83.91,3,Fiber,1
+22,One year,69.28,1,Fiber,0
+70,Month-to-month,57.29,2,Fiber,0
+32,Month-to-month,83.24,1,Fiber,1
+40,Month-to-month,67.92,3,DSL,1
+66,Month-to-month,42.1,0,Fiber,0
+1,Month-to-month,71.57,2,DSL,0
+20,Month-to-month,37.86,0,DSL,1
+31,Month-to-month,92.66,3,Fiber,0
+64,Month-to-month,80.65,3,DSL,0
+52,Month-to-month,45.08,1,None,0
+49,Month-to-month,74.41,1,None,0
+27,Month-to-month,99.64,1,None,0
+61,One year,20.0,1,DSL,0
+14,Month-to-month,65.86,1,Fiber,0
+29,Two year,109.28,1,Fiber,0
+26,Month-to-month,31.52,1,DSL,0
+1,Two year,65.18,2,DSL,0
+7,Month-to-month,34.59,2,None,1
+56,Month-to-month,67.6,2,None,1
+68,Month-to-month,20.0,2,DSL,0
+18,Two year,29.73,3,DSL,0
+6,Month-to-month,56.15,1,DSL,1
+11,Two year,72.61,0,None,0
+5,One year,78.47,2,DSL,0
+57,Month-to-month,79.61,2,DSL,0
+4,Month-to-month,97.25,2,None,0
+49,Month-to-month,86.27,1,DSL,0
+57,Month-to-month,87.25,1,DSL,0
+16,One year,45.34,0,Fiber,0
+17,Month-to-month,65.43,1,Fiber,0
+19,Two year,140.0,0,None,0
+54,Month-to-month,124.63,0,Fiber,0
+67,Month-to-month,89.5,0,DSL,1
+54,One year,87.33,2,DSL,0
+20,Month-to-month,93.42,2,Fiber,1
+51,One year,59.38,1,Fiber,0
+50,Month-to-month,117.19,0,DSL,0
+31,Month-to-month,60.06,3,None,0
+10,Month-to-month,67.24,1,DSL,1
+23,Month-to-month,122.55,1,DSL,0
+58,Two year,20.0,2,Fiber,0
+37,One year,78.12,4,Fiber,1
+9,Month-to-month,27.03,0,DSL,0
+65,One year,53.24,1,DSL,0
+37,Two year,67.0,1,DSL,0
+25,Month-to-month,60.61,1,None,0
+3,Two year,73.51,3,None,0
+41,Month-to-month,50.41,1,Fiber,0
+40,One year,66.71,3,Fiber,0
+11,Month-to-month,40.1,0,DSL,1
+61,Month-to-month,59.73,2,DSL,0
+36,Month-to-month,35.15,0,Fiber,0
+6,One year,85.38,1,Fiber,1
+14,Month-to-month,37.42,1,Fiber,1
+20,One year,86.31,3,None,0
+54,Two year,59.07,2,Fiber,1
+55,Month-to-month,61.78,1,None,0
+59,Month-to-month,98.31,3,None,1
+44,One year,71.92,0,Fiber,0
+65,Month-to-month,22.58,0,DSL,0
+23,Month-to-month,81.56,1,DSL,1
+42,Month-to-month,20.0,1,None,0
+45,One year,75.83,0,Fiber,0
+27,Two year,59.37,3,DSL,0
+33,Two year,34.74,1,DSL,0
+51,Two year,71.2,1,None,0
+62,Month-to-month,61.65,1,None,0
+66,Two year,118.77,3,Fiber,0
+21,One year,58.43,3,DSL,0
+51,Month-to-month,117.22,1,DSL,0
+54,Two year,103.42,1,Fiber,0
+67,Month-to-month,54.16,4,DSL,0
+46,One year,49.08,1,Fiber,0
+15,One year,101.9,1,Fiber,0
+53,Two year,65.89,0,Fiber,0
+13,One year,73.21,0,Fiber,0
+27,Two year,62.95,1,Fiber,0
+35,Month-to-month,39.3,0,Fiber,0
+52,Month-to-month,60.03,6,Fiber,0
+12,Month-to-month,45.49,1,None,0
+50,One year,31.33,0,None,0
+11,Month-to-month,61.98,2,DSL,1
+28,Month-to-month,113.48,3,DSL,1
+9,Month-to-month,109.33,1,Fiber,1
+2,One year,67.72,2,DSL,1
+24,Month-to-month,72.62,1,Fiber,1
+69,One year,81.97,3,Fiber,1
+40,Month-to-month,102.99,3,Fiber,1
+51,Two year,77.15,2,DSL,0
+17,One year,57.4,3,None,0
+15,Month-to-month,59.54,2,Fiber,0
+65,Month-to-month,97.4,3,Fiber,0
+52,Month-to-month,133.91,1,Fiber,0
+35,Month-to-month,53.71,1,None,0
+20,Month-to-month,20.0,1,Fiber,0
+62,Month-to-month,89.39,1,Fiber,0
+34,Month-to-month,67.35,1,None,0
+4,Month-to-month,72.71,2,Fiber,1
+62,Month-to-month,100.01,1,DSL,0
+30,Two year,70.95,1,DSL,0
+32,One year,36.28,1,Fiber,0
+28,Month-to-month,20.44,1,DSL,0
+21,Month-to-month,68.09,0,None,0
+43,Month-to-month,40.46,2,Fiber,0
+22,Month-to-month,76.48,3,Fiber,1
+37,Month-to-month,37.56,2,DSL,0
+6,Month-to-month,60.5,3,DSL,1
+60,Month-to-month,32.66,0,DSL,0
+16,One year,60.24,2,None,1
+43,Month-to-month,58.16,0,None,0
+20,One year,84.09,1,DSL,0
+14,Month-to-month,102.73,2,DSL,1
+13,Month-to-month,64.71,0,DSL,1
+51,Month-to-month,47.81,2,Fiber,1
+5,Month-to-month,118.02,1,DSL,1
+57,Month-to-month,78.34,0,Fiber,0
+34,Month-to-month,84.53,1,DSL,0
+33,Two year,84.47,0,Fiber,0
+16,Month-to-month,105.56,2,Fiber,1
+26,Month-to-month,94.47,2,DSL,0
+53,Month-to-month,86.21,0,None,0
+64,One year,88.44,1,None,0
+66,Two year,47.92,0,DSL,0
+45,One year,54.16,4,DSL,0
+20,Month-to-month,66.68,1,DSL,1
+6,One year,71.66,1,Fiber,0
+41,Two year,69.8,0,DSL,0
+40,Month-to-month,77.04,1,None,1
+36,One year,70.01,3,DSL,0
+38,One year,58.68,1,DSL,0
+6,Month-to-month,28.86,2,Fiber,0
+28,Month-to-month,90.2,0,Fiber,0
+9,One year,84.01,2,Fiber,1
+61,Month-to-month,47.44,3,DSL,0
+63,Month-to-month,81.77,1,None,0
+59,Month-to-month,79.2,1,Fiber,0
+34,Two year,71.17,1,DSL,0
+57,Month-to-month,23.49,4,DSL,0
+58,Month-to-month,39.28,2,Fiber,0
+25,Month-to-month,54.37,0,DSL,0
+5,Two year,109.63,1,DSL,0
+60,Month-to-month,47.94,0,DSL,0
+43,One year,60.71,5,DSL,0
+32,Month-to-month,41.65,2,Fiber,1
+62,One year,57.08,1,Fiber,0
+68,Month-to-month,77.9,1,Fiber,0
+62,One year,20.0,0,DSL,0
+1,Month-to-month,20.0,1,DSL,1
+1,One year,85.88,1,DSL,0
+35,Month-to-month,70.23,1,DSL,0
+38,Month-to-month,54.26,1,None,0
+17,Month-to-month,93.54,2,Fiber,1
+27,Month-to-month,93.58,3,DSL,1
+41,Month-to-month,20.0,1,DSL,1
+54,Month-to-month,65.16,2,None,0
+54,Month-to-month,97.01,2,Fiber,0
+6,Month-to-month,52.65,1,Fiber,1
+28,Two year,61.52,2,DSL,0
+19,Month-to-month,93.16,1,Fiber,0
+21,Month-to-month,62.66,2,DSL,1
+58,One year,39.47,0,Fiber,1
+31,Two year,52.21,4,None,0
+34,One year,36.25,0,DSL,0
+70,Month-to-month,83.18,3,Fiber,1
+33,Month-to-month,26.29,2,Fiber,0
+54,Month-to-month,94.36,2,DSL,0
+69,One year,28.26,1,DSL,0
+70,Month-to-month,70.47,2,Fiber,0
+23,Month-to-month,32.71,2,DSL,0
+29,Month-to-month,61.45,1,DSL,0
+3,Two year,94.88,3,None,1
+54,Month-to-month,97.38,0,Fiber,1
+28,One year,101.94,1,Fiber,1
+1,One year,67.12,1,Fiber,1
+11,Month-to-month,72.02,3,DSL,0
+13,One year,75.15,2,DSL,0
+6,Month-to-month,84.73,2,DSL,1
+5,Month-to-month,59.37,2,Fiber,1
+41,Month-to-month,96.83,1,DSL,0
+17,Month-to-month,77.48,0,Fiber,1
+68,One year,97.93,1,None,0
+41,Month-to-month,81.28,3,DSL,0
+42,Month-to-month,86.28,1,Fiber,0
+38,Month-to-month,51.1,1,DSL,0
+46,Two year,58.94,1,Fiber,0
+56,Month-to-month,37.06,1,Fiber,0
+23,Month-to-month,61.95,0,DSL,1
+44,One year,64.94,1,DSL,0
+41,Two year,90.23,0,DSL,0
+49,One year,37.87,1,DSL,0
+54,Month-to-month,140.0,0,Fiber,1
+55,Month-to-month,66.29,3,Fiber,1
+42,Month-to-month,100.79,2,Fiber,1
+6,Two year,95.33,2,DSL,1
+57,One year,20.0,1,DSL,0
+69,Month-to-month,62.78,1,None,0
+40,Two year,106.17,0,DSL,0
+32,Month-to-month,20.0,3,DSL,0
+15,Month-to-month,88.56,1,DSL,1
+33,One year,46.44,0,Fiber,0
+42,Two year,57.67,2,Fiber,0
+56,Month-to-month,74.93,2,DSL,0
+35,Month-to-month,22.68,1,Fiber,0
+13,Month-to-month,74.22,1,DSL,0
+12,One year,53.17,1,Fiber,0
+38,Month-to-month,50.59,2,Fiber,0
+44,One year,86.86,0,Fiber,0
+63,One year,140.0,3,DSL,0
+59,Month-to-month,77.89,0,DSL,0
+42,Two year,83.15,3,DSL,0
+10,Month-to-month,68.04,3,DSL,0
+59,One year,51.23,0,DSL,0
+39,Month-to-month,75.77,1,DSL,1
+60,Month-to-month,107.26,3,DSL,0
+53,Month-to-month,74.03,2,Fiber,0
+23,Month-to-month,91.56,4,Fiber,1
+29,Month-to-month,63.62,2,None,0
+30,Month-to-month,132.29,3,Fiber,1
+20,Month-to-month,28.06,1,Fiber,1
+55,Month-to-month,83.9,1,Fiber,0
+27,Month-to-month,82.81,1,Fiber,0
+50,One year,75.92,1,Fiber,1
+39,Two year,41.34,1,DSL,0
+30,Month-to-month,40.79,6,Fiber,1
+49,Two year,63.35,2,Fiber,0
+13,One year,71.71,1,DSL,1
+40,Month-to-month,38.89,2,None,0
+11,Month-to-month,42.55,1,DSL,0
+8,Two year,83.2,1,DSL,0
+59,Month-to-month,95.0,2,DSL,0
+59,Month-to-month,55.15,2,Fiber,0
+48,One year,51.71,2,None,0
+66,One year,50.99,2,Fiber,0
+44,Two year,131.12,2,DSL,0
+8,Month-to-month,81.39,1,DSL,0
+28,Month-to-month,67.5,0,Fiber,0
+18,Month-to-month,94.3,3,Fiber,1
+52,Month-to-month,126.53,1,None,1
+13,One year,98.41,0,DSL,1
+43,Two year,33.41,0,DSL,0
+61,Month-to-month,66.97,2,DSL,1
+14,Month-to-month,58.99,1,Fiber,0
+65,Month-to-month,60.52,2,DSL,1
+50,Month-to-month,38.64,2,DSL,0
+4,One year,59.28,1,Fiber,1
+38,Two year,41.94,2,Fiber,0
+24,Month-to-month,77.55,0,None,1
+50,One year,70.18,2,Fiber,1
+14,Two year,33.65,6,None,1
+35,Month-to-month,26.3,2,None,1
+34,Two year,57.03,0,None,0
+36,One year,85.34,1,Fiber,1
+66,One year,81.42,2,DSL,1
+67,Month-to-month,67.37,4,DSL,0
+5,Month-to-month,20.0,1,Fiber,1
+56,Month-to-month,56.63,1,DSL,0
+13,Two year,50.47,1,None,0
+12,Two year,60.62,1,DSL,1
+35,Month-to-month,38.44,2,None,0
+70,Month-to-month,58.16,2,DSL,0
+38,Month-to-month,52.34,2,Fiber,0
+42,One year,137.04,1,DSL,0
+53,One year,86.64,0,Fiber,0
+34,Two year,64.16,1,DSL,0
+32,One year,67.8,2,DSL,0
+50,Month-to-month,66.02,4,DSL,1
+11,Month-to-month,73.72,0,None,0
+63,One year,58.85,2,DSL,0
+26,Two year,68.56,2,None,1
+42,Month-to-month,94.73,3,DSL,1
+70,Month-to-month,89.84,3,DSL,0
+55,Month-to-month,76.74,1,Fiber,1
+54,Month-to-month,102.39,0,DSL,0
+58,Month-to-month,74.62,1,DSL,0
+9,Month-to-month,44.39,2,Fiber,0
+32,Month-to-month,25.18,1,DSL,0
+58,Month-to-month,51.55,1,DSL,1
+19,Two year,67.42,1,Fiber,0
+23,Two year,78.98,2,Fiber,1
+63,Month-to-month,96.01,1,DSL,1
+56,One year,54.6,3,Fiber,0
+18,One year,48.8,1,DSL,0
+1,Month-to-month,88.33,0,DSL,1
+35,Month-to-month,98.52,0,DSL,1
+62,Month-to-month,57.02,1,Fiber,0
+39,Month-to-month,77.46,1,Fiber,0
+12,Month-to-month,103.49,7,DSL,0
+35,Two year,77.04,0,DSL,0
+33,Month-to-month,67.62,2,DSL,0
+43,Month-to-month,20.0,2,DSL,0
+47,One year,102.24,0,DSL,0
+18,Month-to-month,85.14,2,Fiber,1
+37,Two year,72.15,3,DSL,0
+35,Month-to-month,57.34,0,DSL,1
+12,Month-to-month,37.75,3,Fiber,1
+36,One year,66.5,2,Fiber,0
+10,Month-to-month,66.32,4,DSL,1
+14,One year,96.51,1,DSL,0
+21,Month-to-month,38.62,1,DSL,0
+69,Month-to-month,105.13,1,Fiber,0
+4,One year,69.88,0,DSL,0
+61,Month-to-month,98.75,0,Fiber,0
+16,Two year,44.68,2,None,0
+68,Month-to-month,77.69,2,Fiber,0
+10,Month-to-month,99.59,2,None,1
+44,Two year,71.87,0,Fiber,0
+34,Month-to-month,32.15,2,None,0
+17,Month-to-month,60.72,1,Fiber,1
+26,Month-to-month,82.42,0,Fiber,1
+29,One year,33.93,3,Fiber,0
+42,Month-to-month,32.8,2,DSL,0
+53,One year,74.89,2,DSL,0
+20,Two year,45.18,1,Fiber,0
+28,One year,86.06,4,Fiber,1
+3,One year,39.54,2,Fiber,1
+19,Two year,22.99,2,DSL,0
+24,Month-to-month,49.55,0,DSL,1
+58,Two year,106.4,2,None,0
+54,One year,47.37,3,DSL,0
+55,Month-to-month,68.86,2,DSL,0
+19,Month-to-month,75.18,2,None,0
+16,Month-to-month,45.21,3,Fiber,0
+29,Month-to-month,96.35,2,Fiber,1
+31,One year,73.45,2,Fiber,0
+54,One year,80.17,4,DSL,0
+62,Month-to-month,26.88,0,Fiber,1
+29,Two year,25.19,3,DSL,0
+16,One year,20.0,0,Fiber,0
+63,Month-to-month,64.28,2,Fiber,0
+39,Month-to-month,63.29,1,None,0
+66,Month-to-month,87.15,1,Fiber,0
+28,Two year,106.24,3,Fiber,0
+23,One year,62.69,1,DSL,0
+5,Month-to-month,62.32,1,DSL,1
+53,One year,80.33,1,DSL,0
+36,One year,107.34,1,Fiber,1
+18,One year,48.43,2,None,0
+32,Month-to-month,84.73,2,Fiber,1
+10,Month-to-month,62.88,0,DSL,0
+69,Month-to-month,60.69,0,Fiber,0
+32,Two year,89.47,3,Fiber,0
+22,Month-to-month,49.28,2,Fiber,0
+43,Month-to-month,42.32,1,Fiber,0
+57,One year,85.73,1,Fiber,0
+67,Month-to-month,68.44,2,DSL,1
+49,Two year,62.48,1,DSL,0
+11,Month-to-month,65.74,2,None,0
+30,Month-to-month,81.52,1,DSL,1
+51,Month-to-month,59.82,2,DSL,0
+59,Month-to-month,88.25,1,DSL,0
+34,Month-to-month,79.46,0,DSL,1
+61,Month-to-month,106.18,1,Fiber,0
+10,One year,100.77,3,Fiber,0
+25,Month-to-month,90.55,1,DSL,1
+70,One year,64.03,1,DSL,0
+14,Month-to-month,72.06,2,DSL,1
+50,Month-to-month,54.27,1,DSL,1
+15,Two year,140.0,1,Fiber,1
+10,Two year,63.57,3,None,0
+12,One year,83.03,2,None,0
+65,Two year,103.13,4,Fiber,1
+70,Month-to-month,35.03,2,Fiber,0
+8,Month-to-month,48.47,1,None,0
+51,Month-to-month,59.26,1,DSL,0
+7,Month-to-month,44.26,3,DSL,1
+59,Two year,37.42,1,None,0
+24,Month-to-month,56.22,0,Fiber,1
+4,Month-to-month,101.49,1,Fiber,0
+67,One year,87.28,1,DSL,0
+66,Month-to-month,70.04,2,Fiber,0
+3,Two year,69.88,1,Fiber,0
+28,Month-to-month,27.63,1,Fiber,0
+66,Month-to-month,86.6,2,Fiber,0
+25,Month-to-month,79.84,2,None,0
+44,Month-to-month,42.12,3,Fiber,0
+62,One year,74.37,4,Fiber,0
+5,Month-to-month,64.38,1,Fiber,1
+35,Month-to-month,56.24,1,Fiber,1
+41,One year,44.47,0,None,0
+66,One year,52.31,0,Fiber,0
+33,Month-to-month,45.63,0,Fiber,0
+60,Month-to-month,80.75,1,Fiber,0
+41,Month-to-month,78.35,3,Fiber,1
+31,Month-to-month,77.28,2,DSL,1
+53,Month-to-month,64.66,0,Fiber,0
+61,Month-to-month,59.03,0,DSL,0
+49,Two year,120.3,2,Fiber,0
+44,Month-to-month,22.67,2,Fiber,0
+71,One year,99.15,1,Fiber,0
+43,One year,78.08,0,DSL,0
+12,Month-to-month,70.97,1,None,1
+66,Month-to-month,56.51,2,None,0
+58,Month-to-month,63.77,2,DSL,0
+27,Month-to-month,39.59,2,DSL,1
+30,Month-to-month,34.55,2,Fiber,0
+48,Two year,66.46,1,None,0
+56,Month-to-month,27.84,4,DSL,1
+50,Month-to-month,90.24,4,Fiber,1
+64,One year,97.13,1,DSL,0
+6,Month-to-month,20.0,1,DSL,1
+71,Month-to-month,30.44,0,Fiber,0
+35,Month-to-month,76.07,3,DSL,0
+19,Month-to-month,74.57,0,None,0
+16,One year,72.06,2,Fiber,1
+33,Month-to-month,79.82,3,Fiber,1
+22,Month-to-month,87.95,0,DSL,1
+67,One year,90.94,0,DSL,0
+36,Month-to-month,114.04,2,Fiber,1
+68,Two year,69.97,1,Fiber,0
+48,Month-to-month,90.9,3,Fiber,0
+27,Month-to-month,28.74,0,Fiber,0
+29,Month-to-month,66.03,1,Fiber,1
+67,Month-to-month,38.83,2,Fiber,0
+47,One year,104.16,1,Fiber,0
+29,Month-to-month,127.71,3,None,1
+54,Month-to-month,82.88,2,DSL,0
+27,One year,36.83,2,None,0
+16,Month-to-month,66.53,4,DSL,1
+54,Month-to-month,70.08,2,DSL,0
+7,Month-to-month,74.32,2,Fiber,1
+34,Month-to-month,96.59,2,DSL,1
+30,Month-to-month,93.22,2,DSL,1
+32,One year,20.0,1,Fiber,0
+16,One year,103.54,4,Fiber,1
+28,Two year,56.97,2,DSL,0
+9,One year,55.41,0,DSL,0
+31,Two year,104.8,1,Fiber,1
+53,One year,62.72,0,Fiber,0
+10,Month-to-month,35.13,3,DSL,0
+11,Month-to-month,36.26,2,Fiber,0
+5,Month-to-month,70.84,1,DSL,0
+60,Month-to-month,92.09,3,Fiber,1
+54,Month-to-month,106.93,1,DSL,0
+4,One year,65.14,2,Fiber,1
+41,One year,57.7,3,DSL,0
+34,One year,109.99,3,DSL,1
+48,Month-to-month,57.97,1,None,0
+27,Month-to-month,105.87,1,DSL,0
+57,Month-to-month,75.28,1,DSL,0
+37,Two year,75.35,1,Fiber,0
+17,Month-to-month,63.54,1,None,1
+36,Month-to-month,76.84,1,Fiber,1
+17,One year,57.81,1,Fiber,1
+36,Month-to-month,52.45,0,None,0
+20,Two year,66.05,3,Fiber,1
+31,Month-to-month,53.17,0,None,0
+22,Month-to-month,77.03,1,DSL,1
+38,Month-to-month,71.56,1,Fiber,1
+55,Month-to-month,62.87,1,DSL,0
+49,One year,64.44,0,DSL,0
+27,Month-to-month,63.72,2,None,0
+36,Month-to-month,112.9,1,None,1
+23,One year,69.2,2,Fiber,0
+23,Month-to-month,54.58,3,None,1
+46,Two year,62.03,1,Fiber,0
+56,One year,85.99,4,DSL,0
+14,One year,64.41,3,Fiber,0
+19,Two year,65.66,1,None,0
+8,Two year,63.02,2,DSL,0
+71,Month-to-month,73.54,2,Fiber,0
+50,One year,79.18,0,None,1
+12,Month-to-month,80.51,1,Fiber,1
+54,Month-to-month,28.54,2,DSL,0
+22,Month-to-month,42.74,0,None,0
+22,Month-to-month,20.0,2,Fiber,0
+35,Month-to-month,89.44,2,DSL,1
+46,Month-to-month,97.1,1,Fiber,1
+47,One year,101.9,1,DSL,0
+3,Month-to-month,72.99,1,None,1
+53,Month-to-month,98.11,0,Fiber,0
+29,Month-to-month,68.47,2,DSL,1
+66,Month-to-month,66.38,1,None,0
+42,One year,30.9,1,Fiber,0
+67,Month-to-month,49.85,0,Fiber,0
+18,One year,54.61,1,DSL,0
+48,Month-to-month,92.34,1,DSL,0
+25,Month-to-month,110.84,0,Fiber,1
+61,Two year,57.69,1,Fiber,0
+44,Month-to-month,78.71,1,DSL,0
+54,Month-to-month,76.29,2,Fiber,0
+42,Month-to-month,50.07,4,Fiber,1
+55,Month-to-month,26.39,1,DSL,0
+11,Month-to-month,50.58,1,Fiber,1
+17,Two year,33.49,3,DSL,0
+51,Month-to-month,61.5,1,Fiber,0
+14,One year,65.84,2,DSL,0
+6,Month-to-month,64.86,1,Fiber,1
+40,Two year,65.17,0,DSL,0
+69,Month-to-month,81.44,3,Fiber,0
+23,Month-to-month,46.1,1,DSL,0
+15,Month-to-month,91.54,2,Fiber,1
+52,One year,27.61,0,DSL,0
+19,Month-to-month,70.91,2,Fiber,1
+56,Month-to-month,79.05,0,DSL,0
+15,Month-to-month,49.58,1,None,0
+14,One year,29.53,1,DSL,1
+71,Month-to-month,85.27,0,DSL,0
+43,Month-to-month,52.52,0,None,0
+21,One year,88.84,2,DSL,1
+33,One year,88.51,1,None,1
+43,Month-to-month,69.18,0,DSL,1
+4,Month-to-month,69.28,0,None,1
+71,Month-to-month,93.96,1,None,0
+34,Month-to-month,78.71,1,Fiber,1
+68,Month-to-month,46.03,3,None,0
+57,Two year,73.5,2,None,0
+4,Month-to-month,83.13,2,Fiber,1
+57,Two year,74.37,2,Fiber,0
+38,Month-to-month,74.04,1,DSL,0
+63,Month-to-month,65.64,0,None,0
+43,Month-to-month,66.36,0,Fiber,1
+20,Month-to-month,46.01,2,DSL,0
+50,Two year,33.66,2,Fiber,0
+21,Two year,97.37,1,DSL,1
+24,Two year,53.45,1,Fiber,0
+42,Month-to-month,74.85,2,DSL,0
+24,Month-to-month,31.93,1,Fiber,1
+67,One year,73.26,1,DSL,0
+1,Two year,48.71,3,Fiber,0
+28,Month-to-month,140.0,2,None,0
+3,Two year,43.96,1,None,0
+52,Month-to-month,45.28,1,Fiber,1
+40,One year,92.78,1,DSL,1
+11,Month-to-month,97.61,0,None,1
+6,Two year,20.0,1,DSL,0
+53,Two year,75.65,4,DSL,0
+15,Month-to-month,91.16,1,Fiber,1
+60,Month-to-month,38.86,4,Fiber,0
+24,Month-to-month,86.31,1,DSL,0
+39,Month-to-month,56.19,3,None,0
+6,Month-to-month,44.47,5,Fiber,1
+37,Month-to-month,60.57,0,DSL,0
+3,Month-to-month,57.82,2,Fiber,1
+16,Month-to-month,34.74,1,None,0
+66,Month-to-month,124.91,0,Fiber,0
+70,Two year,57.97,2,Fiber,0
+31,Month-to-month,50.73,3,DSL,0
+65,Two year,90.51,1,Fiber,0
+15,Month-to-month,67.48,3,DSL,1
+42,Month-to-month,102.43,1,None,0
+51,Two year,62.64,0,DSL,0
+64,Month-to-month,78.01,1,None,0
+1,Month-to-month,71.6,1,DSL,0
+43,Month-to-month,73.42,0,None,0
+18,Two year,64.11,3,None,0
+28,Month-to-month,66.69,1,Fiber,1
+69,Month-to-month,110.9,3,Fiber,0
+47,Month-to-month,52.38,2,Fiber,0
+64,Month-to-month,55.71,2,DSL,0
+14,Two year,60.74,1,None,0
+46,Month-to-month,83.44,3,None,1
+66,One year,79.23,2,Fiber,1
+7,Two year,92.49,1,None,0
+62,Month-to-month,36.02,0,None,0
+23,Month-to-month,75.71,1,Fiber,0
+30,Month-to-month,64.9,3,Fiber,1
+2,Month-to-month,62.17,1,Fiber,0
+60,Month-to-month,73.34,1,DSL,0
+16,Month-to-month,20.43,2,None,1
+71,Month-to-month,76.05,3,Fiber,1
+2,One year,72.86,3,None,0
+8,Month-to-month,33.85,4,Fiber,1
+9,Two year,66.92,3,DSL,0
+49,Month-to-month,107.7,1,DSL,0
+45,Month-to-month,59.66,1,Fiber,0
+15,Month-to-month,83.98,2,None,1
+8,Month-to-month,63.69,1,Fiber,1
+19,Month-to-month,49.16,0,None,0
+12,One year,46.46,2,Fiber,0
+51,Two year,59.43,2,Fiber,0
+65,Month-to-month,101.5,1,Fiber,1
+31,Two year,89.51,0,Fiber,0
+24,Month-to-month,51.79,0,DSL,0
+38,Month-to-month,94.02,1,Fiber,1
+24,Month-to-month,66.11,0,DSL,1
+13,Two year,52.16,2,None,0
+7,Month-to-month,79.94,1,Fiber,1
+47,One year,46.7,2,DSL,0
+57,Month-to-month,30.41,3,Fiber,0
+37,One year,101.33,3,None,0
+49,Month-to-month,24.05,5,Fiber,1
+9,Month-to-month,82.7,1,Fiber,1
+39,One year,31.55,1,Fiber,0
+48,Month-to-month,68.57,1,Fiber,1
+44,Month-to-month,64.4,0,None,0
+2,Two year,58.42,1,Fiber,0
+8,Month-to-month,20.0,2,Fiber,1
+70,Month-to-month,66.61,2,DSL,0
+19,Month-to-month,68.39,1,DSL,0
+17,Month-to-month,47.11,3,DSL,0
+42,Month-to-month,67.63,2,DSL,0
+53,Month-to-month,93.87,1,Fiber,0
+68,One year,51.56,0,DSL,1
+53,Two year,75.68,2,Fiber,0
+59,One year,40.9,0,DSL,0
+66,Month-to-month,78.77,3,DSL,0
+46,Month-to-month,85.13,1,DSL,0
+43,One year,130.62,1,DSL,0
+37,Two year,91.71,1,DSL,1
+15,One year,80.04,0,None,0
+2,Month-to-month,104.14,2,Fiber,1
+9,Month-to-month,44.81,0,DSL,0
+64,Two year,95.82,0,DSL,0
+22,Month-to-month,55.91,3,DSL,1
+5,Month-to-month,54.09,1,None,0
+10,Two year,96.41,1,None,1
+10,Month-to-month,75.16,1,DSL,1
+27,Two year,102.1,2,None,0
+50,Month-to-month,33.66,0,Fiber,0
+58,Month-to-month,76.12,1,DSL,0
+58,Month-to-month,56.45,4,Fiber,1
+69,One year,62.75,3,DSL,0
+56,Month-to-month,22.41,1,Fiber,1
+19,Two year,92.53,3,None,0
+33,Month-to-month,74.62,0,Fiber,0
+46,Two year,45.16,1,DSL,0
+13,Month-to-month,36.29,2,Fiber,1
+49,Month-to-month,48.05,0,DSL,0
+3,Month-to-month,103.9,1,Fiber,1
+16,One year,67.02,1,None,1
+61,Month-to-month,61.28,3,None,1
+23,One year,81.65,3,DSL,1
+70,Month-to-month,69.81,1,DSL,1
+60,One year,75.24,4,None,0
+18,Two year,87.84,0,DSL,0
+66,Month-to-month,77.71,0,DSL,0
+62,Month-to-month,91.18,2,Fiber,0
+70,Two year,40.26,4,None,0
+29,Two year,71.15,3,DSL,1
+65,Two year,60.9,1,Fiber,1
+23,Month-to-month,72.25,1,Fiber,0
+26,One year,68.66,1,Fiber,0
+36,Month-to-month,54.05,0,DSL,0
+26,Month-to-month,61.1,1,DSL,0
+1,One year,92.96,0,Fiber,1
+51,Month-to-month,56.14,1,None,0
+32,Month-to-month,39.16,2,Fiber,1
+59,Month-to-month,84.32,0,Fiber,0
+15,Month-to-month,93.61,0,Fiber,0
+17,Month-to-month,63.14,2,Fiber,1
+51,One year,72.91,3,Fiber,1
+50,Month-to-month,49.23,2,None,1
+36,Two year,64.83,1,Fiber,0
+43,Two year,96.96,0,DSL,0
+62,Two year,89.49,1,Fiber,0
+63,One year,73.47,0,Fiber,0
+64,Month-to-month,63.11,0,None,0
+71,Month-to-month,29.92,2,Fiber,0
+23,Month-to-month,77.6,2,Fiber,1
+57,Month-to-month,81.11,2,Fiber,0
+20,Month-to-month,95.73,0,None,1
+62,Two year,119.28,1,DSL,0
+67,Two year,79.14,1,DSL,0
+32,One year,93.37,2,Fiber,1
+36,Month-to-month,42.59,2,Fiber,1
+9,Two year,99.46,0,Fiber,0
+7,Two year,91.21,3,DSL,1
+15,Month-to-month,103.34,0,Fiber,1
+4,Month-to-month,86.5,0,DSL,1
+29,Month-to-month,81.06,0,Fiber,1
+71,Month-to-month,106.17,0,Fiber,0
+51,Two year,53.76,4,Fiber,0
+42,Month-to-month,85.78,1,DSL,0
+52,Month-to-month,96.52,1,DSL,0
+4,Month-to-month,50.85,3,DSL,0
+47,Two year,41.9,2,DSL,0
+37,Month-to-month,80.68,2,DSL,0
+9,One year,73.13,3,DSL,1
+36,Month-to-month,84.98,0,DSL,1
+48,One year,85.86,1,DSL,0
+31,Two year,51.43,1,Fiber,0
+66,Two year,78.41,0,Fiber,0
+68,Two year,97.7,2,DSL,1
+26,Month-to-month,61.53,1,DSL,1
+68,Month-to-month,63.26,1,DSL,0
+18,Month-to-month,42.72,0,Fiber,0
+9,Month-to-month,90.15,1,DSL,0
+47,Month-to-month,117.84,0,DSL,1
+11,One year,36.87,2,None,0
+23,Month-to-month,88.85,1,Fiber,1
+29,Month-to-month,92.29,0,DSL,0
+49,One year,56.63,4,Fiber,0
+60,One year,61.22,4,DSL,0
+64,Two year,44.83,2,Fiber,0
+45,Month-to-month,51.22,3,DSL,1
+69,Month-to-month,74.37,2,Fiber,0
+52,Two year,86.24,0,DSL,0
+63,Month-to-month,73.2,1,DSL,0
+41,One year,91.2,1,DSL,0
+9,Month-to-month,75.36,6,Fiber,1
+15,Month-to-month,41.89,0,DSL,0
+30,One year,105.76,1,Fiber,0
+59,One year,99.27,3,DSL,0
+30,One year,53.1,0,Fiber,0
+1,Month-to-month,113.61,2,Fiber,1
+31,One year,81.87,1,DSL,0
+50,Month-to-month,73.67,1,Fiber,0
+71,Month-to-month,117.19,3,Fiber,0
+14,Month-to-month,20.0,0,DSL,0
+23,Month-to-month,31.35,7,Fiber,1
+34,Month-to-month,87.81,1,Fiber,1
+35,Month-to-month,64.52,3,DSL,1
+70,Month-to-month,47.45,2,Fiber,0
+29,Month-to-month,107.27,2,Fiber,1
+39,Month-to-month,82.42,3,DSL,0
+18,Two year,39.45,1,DSL,0
+5,Two year,54.47,0,Fiber,1
+28,Month-to-month,91.18,0,DSL,0
+31,Month-to-month,114.1,2,DSL,0
+13,Month-to-month,21.78,1,DSL,0
+47,Month-to-month,76.7,3,DSL,0
+24,Month-to-month,61.32,2,Fiber,1
+5,Month-to-month,28.05,2,Fiber,1
+39,Month-to-month,66.59,2,None,0
+18,Month-to-month,31.58,1,DSL,0
+52,One year,57.58,0,Fiber,0
+2,Month-to-month,110.12,0,DSL,1
+55,Two year,83.21,0,Fiber,0
+39,Two year,89.74,0,Fiber,0
+52,Month-to-month,85.32,3,DSL,1
+28,One year,79.36,2,DSL,0
+63,Two year,94.44,4,Fiber,0
+36,Month-to-month,42.32,1,None,1
+71,One year,61.98,0,Fiber,0
+22,Month-to-month,91.57,2,DSL,1
+61,Month-to-month,53.03,3,Fiber,0
+47,Month-to-month,60.12,1,Fiber,0
+66,Month-to-month,100.24,0,None,1
+13,One year,108.23,3,Fiber,0
+37,Month-to-month,56.06,3,Fiber,1
+65,Month-to-month,50.95,1,Fiber,0
+18,Two year,85.11,0,DSL,0
+69,Month-to-month,77.48,1,Fiber,0
+69,Month-to-month,54.47,1,Fiber,0
+36,Two year,85.45,0,Fiber,0
+52,One year,84.42,0,DSL,0
+34,One year,72.9,1,Fiber,0
+47,Month-to-month,140.0,4,Fiber,1
+62,One year,104.1,4,Fiber,0
+53,Month-to-month,90.83,1,DSL,0
+21,Month-to-month,95.94,0,Fiber,0
+42,Month-to-month,140.0,1,Fiber,1
+58,Month-to-month,97.76,3,Fiber,1
+42,Two year,53.44,2,Fiber,0
+21,One year,78.82,1,Fiber,0
+54,Two year,72.79,2,DSL,0
+52,Month-to-month,57.14,0,None,0
+46,Month-to-month,77.35,0,DSL,0
+24,Month-to-month,77.14,1,Fiber,0
+40,Month-to-month,69.65,1,DSL,0
+43,Month-to-month,59.14,0,DSL,0
+16,Month-to-month,91.26,1,Fiber,1
+66,Month-to-month,32.05,1,Fiber,0
+43,Month-to-month,91.16,1,Fiber,0
+4,Two year,71.27,1,None,0
+20,Month-to-month,77.75,2,None,0
+58,Two year,20.0,0,DSL,0
+50,Month-to-month,112.1,4,Fiber,1
+39,Month-to-month,28.76,0,None,0
+36,Two year,49.92,0,Fiber,1
+27,Month-to-month,86.78,0,DSL,0
+67,Month-to-month,56.24,2,Fiber,0
+25,Month-to-month,61.1,1,DSL,0
+60,Month-to-month,20.0,1,Fiber,0
+5,Month-to-month,60.39,5,DSL,1
+38,One year,76.25,6,DSL,1
+19,One year,87.67,3,None,1
+30,Month-to-month,64.05,2,DSL,0
+45,Month-to-month,76.43,2,Fiber,1
+5,Month-to-month,81.79,1,Fiber,0
+7,Two year,54.59,2,None,0
+42,Month-to-month,52.72,0,Fiber,0
+48,Month-to-month,119.06,3,DSL,1
+5,One year,50.28,1,Fiber,0
+69,Month-to-month,101.26,1,None,0
+32,Two year,72.84,3,Fiber,0
+70,Two year,107.15,0,DSL,0
+10,Month-to-month,55.47,1,DSL,1
+64,One year,83.78,2,Fiber,0
+46,Month-to-month,79.22,2,None,1
+58,Two year,65.56,1,Fiber,0
+58,Month-to-month,78.72,2,Fiber,0
+13,Month-to-month,52.31,0,Fiber,1
+12,Month-to-month,69.15,1,DSL,1
+69,Month-to-month,61.34,1,Fiber,0
+31,Month-to-month,89.76,1,None,1
+15,Two year,68.9,1,DSL,0
+45,One year,37.02,3,None,0
+62,One year,62.02,2,None,0
+20,One year,68.72,1,DSL,0
+63,Month-to-month,49.0,1,DSL,0
+5,Two year,103.73,3,DSL,1
+45,One year,81.04,2,DSL,0
+27,Month-to-month,91.77,1,Fiber,0
+38,Month-to-month,52.41,1,DSL,0
+44,Month-to-month,61.36,2,Fiber,0
+15,Month-to-month,95.84,1,DSL,1
+4,Month-to-month,36.03,1,Fiber,0
+37,Month-to-month,80.14,4,Fiber,0
+68,Two year,73.32,0,None,0
+21,Month-to-month,58.87,3,None,1
+40,Month-to-month,73.35,0,Fiber,1
+9,Month-to-month,44.75,2,Fiber,1
+25,One year,76.64,2,None,0
+10,One year,41.29,2,Fiber,0
+8,Month-to-month,39.83,0,Fiber,1
+57,Two year,105.43,1,Fiber,0
+65,Month-to-month,53.92,0,DSL,0
+66,Month-to-month,20.0,3,Fiber,0
+52,One year,95.03,0,Fiber,0
+11,Month-to-month,52.18,2,Fiber,1
+66,Two year,20.0,1,Fiber,0
+1,Month-to-month,69.72,2,Fiber,1
+20,Month-to-month,93.9,1,DSL,0
+19,One year,79.77,2,DSL,1
+53,Two year,113.36,0,None,0
+10,Two year,68.06,1,DSL,0
+69,Month-to-month,85.84,0,Fiber,0
+14,Month-to-month,46.4,1,Fiber,0
+62,Month-to-month,75.16,1,DSL,0
+42,One year,108.75,0,None,1
+18,Month-to-month,83.53,3,Fiber,1
+30,Two year,75.15,2,DSL,0
+9,One year,22.59,0,Fiber,0
+31,Month-to-month,61.89,3,DSL,1
+50,Month-to-month,39.49,1,DSL,1
+15,Month-to-month,90.25,1,DSL,1
+69,Two year,53.0,2,DSL,0
+48,Month-to-month,80.05,2,Fiber,1
+27,One year,46.54,2,Fiber,0
+21,Two year,117.54,0,Fiber,1
+56,Month-to-month,42.33,0,Fiber,0
+29,Two year,74.55,2,Fiber,0
+67,Month-to-month,135.82,2,Fiber,0
+33,Month-to-month,76.45,1,Fiber,0
+50,Month-to-month,49.7,1,Fiber,1
+65,One year,86.29,2,Fiber,0
+68,Month-to-month,95.57,1,DSL,0
+18,Two year,92.6,1,None,0
+31,Month-to-month,22.71,0,DSL,0
+52,One year,76.5,3,None,0
+30,Month-to-month,20.0,2,None,1
+22,One year,117.91,1,DSL,1
+45,One year,72.94,3,DSL,0
+64,Month-to-month,59.83,2,Fiber,0
+34,Month-to-month,87.76,2,Fiber,1
+28,Two year,83.2,1,DSL,1
+55,Two year,41.99,0,None,0
+36,Month-to-month,111.23,6,DSL,1
+23,Month-to-month,65.21,3,Fiber,1
+63,Two year,27.85,3,DSL,0
+44,Month-to-month,105.72,0,DSL,0
+48,Two year,109.02,1,Fiber,0
+58,One year,102.17,3,DSL,0
+7,Month-to-month,84.74,2,DSL,1
+61,Two year,49.2,3,DSL,0
+10,Month-to-month,94.35,1,DSL,1
+1,One year,117.12,1,DSL,1
+71,Two year,91.34,1,DSL,0
+20,One year,110.77,1,Fiber,0
+3,Two year,52.08,4,DSL,1
+50,Month-to-month,96.42,0,Fiber,0
+22,Month-to-month,94.39,0,Fiber,1
+30,One year,34.41,2,DSL,0
+69,Month-to-month,31.04,1,None,0
+41,One year,53.46,0,Fiber,0
+2,Month-to-month,73.27,0,None,1
+49,One year,82.47,3,Fiber,0
+12,Two year,65.69,0,None,1
+23,One year,69.66,2,DSL,1
+16,Two year,68.49,1,Fiber,0
+65,One year,73.46,1,DSL,0
+7,Two year,85.75,3,DSL,1
+39,Month-to-month,83.57,2,Fiber,1
+34,Month-to-month,69.94,2,None,0
+40,One year,77.71,1,Fiber,1
+43,Month-to-month,60.13,1,Fiber,1
+8,Two year,91.04,2,DSL,0
+23,Month-to-month,58.81,1,DSL,1
+41,One year,111.98,0,Fiber,0
+8,Month-to-month,70.72,2,Fiber,1
+58,One year,78.11,4,DSL,1
+58,Two year,52.47,1,Fiber,0
+38,Two year,62.77,0,None,0
+58,Month-to-month,75.4,1,DSL,0
+31,Month-to-month,71.79,3,Fiber,0
+40,Month-to-month,55.91,2,Fiber,1
+34,Month-to-month,42.53,0,DSL,0
+10,Month-to-month,72.32,3,Fiber,1
+13,Two year,75.15,1,DSL,0
+39,Two year,84.95,1,DSL,0
+6,Month-to-month,102.26,1,Fiber,0
+45,One year,63.58,1,DSL,1
+23,Two year,21.84,2,DSL,1
+31,Month-to-month,67.79,2,Fiber,1
+64,Two year,25.53,1,DSL,0
+62,One year,39.42,0,Fiber,0
+34,Two year,96.92,0,DSL,0
+28,Month-to-month,85.41,2,DSL,0
+58,Two year,55.35,2,DSL,0
+37,Two year,55.58,2,DSL,0
+53,Month-to-month,69.14,2,Fiber,1
+9,One year,27.76,3,Fiber,1
+51,Month-to-month,83.29,1,Fiber,1
+41,One year,62.69,3,DSL,0
+16,One year,117.08,1,Fiber,0
+55,One year,45.04,1,Fiber,0
+39,Two year,96.3,1,DSL,0
+52,Month-to-month,54.44,3,DSL,0
+59,Month-to-month,96.74,0,DSL,0
+19,Two year,47.04,1,DSL,0
+58,Month-to-month,89.63,2,Fiber,0
+71,Month-to-month,60.44,2,Fiber,0
+37,Month-to-month,50.87,1,Fiber,0
+52,One year,67.65,4,DSL,0
+55,Month-to-month,83.23,3,DSL,1
+31,Two year,81.45,2,DSL,0
+58,One year,110.66,2,Fiber,1
+30,Two year,91.83,1,None,0
+63,One year,20.0,0,None,0
+56,Two year,61.43,1,Fiber,0
+39,Month-to-month,21.82,0,Fiber,0
+13,Month-to-month,61.84,2,Fiber,1
+59,One year,86.92,0,DSL,0
+46,One year,38.12,1,Fiber,0
+41,One year,42.02,1,Fiber,0
+52,Two year,75.0,2,DSL,0
+71,Month-to-month,64.23,4,DSL,0
+37,Month-to-month,110.83,1,Fiber,0
+28,One year,79.44,1,Fiber,0
+62,One year,84.67,1,DSL,0
+47,Month-to-month,114.98,0,None,0
+34,Month-to-month,58.94,0,None,0
+13,Month-to-month,71.38,1,DSL,0
+34,Month-to-month,46.71,0,DSL,0
+67,Month-to-month,77.85,1,DSL,0
+21,Month-to-month,97.21,0,None,0
+69,Month-to-month,105.52,0,Fiber,0
+66,Month-to-month,70.53,2,None,0
+61,Month-to-month,53.73,3,None,0
+23,Month-to-month,52.36,0,None,1
+57,Month-to-month,36.7,1,None,0
+50,Month-to-month,74.48,2,DSL,1
+64,Two year,105.34,2,None,0
+30,Two year,20.0,0,Fiber,1
+44,Month-to-month,20.0,2,DSL,0
+67,Month-to-month,106.42,2,Fiber,0
+65,Month-to-month,31.34,2,DSL,0
+68,One year,79.74,4,DSL,0
+8,Month-to-month,40.1,1,None,1
+3,One year,91.01,0,None,0
+7,One year,91.03,1,Fiber,1
+71,One year,75.74,3,DSL,1
+30,Two year,92.12,3,Fiber,0
+43,Month-to-month,72.8,2,DSL,0
+30,Month-to-month,85.62,1,DSL,0
+6,Month-to-month,117.07,1,Fiber,1
+65,Month-to-month,98.97,1,Fiber,0
+36,One year,55.15,1,DSL,0
+22,Month-to-month,51.54,4,Fiber,1
+4,Month-to-month,65.64,0,Fiber,1
+9,Month-to-month,65.89,3,None,1
+39,Month-to-month,73.4,2,Fiber,0
+55,Month-to-month,56.54,3,DSL,1
+14,Month-to-month,87.92,2,DSL,1
+38,Two year,72.58,1,Fiber,0
+27,Month-to-month,80.68,0,Fiber,1
+47,One year,71.83,2,DSL,0
+22,Month-to-month,87.02,1,Fiber,0
+63,Month-to-month,41.8,0,None,0
+43,Month-to-month,111.16,1,DSL,0
+13,Month-to-month,80.35,1,Fiber,1
+59,One year,82.94,1,Fiber,0
+46,Month-to-month,86.99,0,DSL,1
+67,Month-to-month,98.76,2,DSL,0
+66,Two year,90.14,1,Fiber,0
+24,Two year,77.68,3,Fiber,0
+50,Month-to-month,67.24,0,Fiber,0
+41,Month-to-month,30.71,5,Fiber,1
+31,One year,77.14,1,Fiber,0
+1,Month-to-month,64.0,4,DSL,0
+58,Month-to-month,63.98,2,Fiber,0
+27,Month-to-month,131.89,1,Fiber,1
+5,Two year,25.37,2,Fiber,0
+69,Month-to-month,73.23,2,DSL,0
+29,Two year,102.14,1,Fiber,0
+9,Month-to-month,95.87,2,Fiber,1
+32,Month-to-month,102.85,3,Fiber,1
+62,Month-to-month,40.2,1,DSL,0
+54,Two year,47.87,1,Fiber,0
+47,Two year,87.36,3,None,0
+22,Month-to-month,64.51,1,Fiber,1
+21,Month-to-month,114.69,1,DSL,0
+19,Month-to-month,77.64,2,Fiber,1
+56,One year,76.84,1,DSL,0
+58,Month-to-month,82.97,4,DSL,1
+21,Two year,65.18,1,DSL,0
+22,Month-to-month,74.96,0,Fiber,1
+64,Two year,55.13,0,Fiber,0
+70,Month-to-month,71.08,1,DSL,0
+6,One year,59.94,0,DSL,1
+19,Month-to-month,78.43,4,Fiber,1
+9,Month-to-month,36.63,0,Fiber,1
+26,Month-to-month,34.76,2,Fiber,1
+54,One year,83.54,1,DSL,0
+42,Month-to-month,77.73,2,DSL,0
+32,Month-to-month,47.99,0,None,1
+15,Two year,66.42,2,DSL,0
+11,Month-to-month,45.88,1,Fiber,0
+54,Month-to-month,123.1,1,Fiber,1
+37,Month-to-month,33.05,3,Fiber,1
+2,One year,114.94,1,DSL,0
+22,Two year,51.55,2,Fiber,0
+49,Month-to-month,82.66,2,Fiber,1
+40,Month-to-month,65.58,0,DSL,1
+52,Month-to-month,62.63,2,Fiber,0
+53,Month-to-month,95.55,2,Fiber,1
+8,Month-to-month,92.55,4,None,1
+61,Month-to-month,64.93,1,DSL,0
+43,Month-to-month,49.45,1,None,1
+5,Two year,123.99,2,DSL,1
+68,Month-to-month,107.28,3,Fiber,0
+43,Month-to-month,75.72,0,DSL,0
+17,Month-to-month,64.77,0,DSL,0
+70,Month-to-month,79.52,1,Fiber,1
+3,Two year,74.26,2,DSL,0
+33,Month-to-month,102.11,1,Fiber,0
+3,Month-to-month,48.08,1,DSL,0
+55,Two year,72.74,4,DSL,0
+55,Month-to-month,52.62,2,Fiber,0
+7,Month-to-month,104.89,3,Fiber,1
+21,Two year,117.3,1,DSL,0
+63,Month-to-month,69.94,1,DSL,1
+19,Two year,85.72,2,DSL,1
+42,Month-to-month,107.39,2,Fiber,0
+39,One year,64.75,1,DSL,0
+64,Month-to-month,48.9,0,DSL,0
+53,Month-to-month,98.25,1,DSL,0
+56,Two year,84.91,0,DSL,0
+7,Two year,67.07,1,DSL,0
+62,Month-to-month,108.77,1,DSL,0
+33,One year,78.16,4,Fiber,0
+5,Month-to-month,27.76,0,None,1
+7,Month-to-month,80.92,1,DSL,0
+51,Month-to-month,70.78,4,DSL,0
+64,One year,119.28,0,Fiber,0
+14,One year,71.86,2,Fiber,0
+21,One year,67.12,1,Fiber,0
+19,One year,83.2,0,DSL,1
+64,Month-to-month,78.4,2,Fiber,0
+24,Month-to-month,37.08,2,Fiber,1
+47,Month-to-month,75.28,2,DSL,0
+42,Month-to-month,64.09,1,DSL,0
+30,Two year,107.4,0,None,0
+45,Month-to-month,132.29,4,Fiber,1
+15,One year,44.36,3,Fiber,1
+67,Two year,48.16,0,DSL,0
+66,Two year,51.24,1,DSL,0
+1,One year,55.88,0,DSL,0
+35,One year,55.04,0,Fiber,0
+14,Month-to-month,73.65,1,Fiber,1
+32,One year,99.53,2,None,1
+26,Month-to-month,39.78,0,DSL,0
+63,One year,33.85,5,Fiber,0
+59,Month-to-month,26.25,1,Fiber,1
+21,Two year,99.94,2,DSL,0
+40,Month-to-month,105.49,0,None,0
+28,One year,33.96,0,Fiber,0
+37,Two year,31.54,3,None,0
+65,Month-to-month,75.58,2,DSL,0
+54,Two year,99.65,1,DSL,0
+4,One year,97.7,2,Fiber,1
+47,One year,77.17,1,Fiber,1
+55,Month-to-month,89.39,1,DSL,1
+21,Month-to-month,80.52,3,None,1
+53,Month-to-month,58.48,2,Fiber,0
+7,Month-to-month,120.06,2,DSL,1
+7,One year,72.32,4,None,1
+33,One year,44.54,0,Fiber,0
+30,One year,60.65,2,DSL,0
+63,Month-to-month,33.8,3,Fiber,1
+59,Month-to-month,72.77,1,DSL,1
+43,One year,99.77,1,Fiber,0
+39,Two year,40.72,2,None,0
+4,Month-to-month,100.54,3,Fiber,1
+14,Month-to-month,124.71,0,Fiber,1
+32,Month-to-month,81.83,1,Fiber,1
+31,Two year,43.41,1,DSL,0
+28,Month-to-month,51.03,1,None,1
+36,Two year,64.0,0,None,0
+42,One year,40.31,2,DSL,0
+28,Month-to-month,41.11,1,Fiber,1
+42,One year,65.87,1,DSL,0
+8,Month-to-month,67.86,2,DSL,1
+68,One year,87.51,2,DSL,0
+37,Month-to-month,42.36,1,Fiber,1
+25,Two year,119.19,2,Fiber,0
+32,Month-to-month,98.92,3,DSL,0
+29,Two year,94.65,2,DSL,0
+21,One year,56.09,1,DSL,0
+44,Month-to-month,115.88,2,DSL,0
+63,Two year,63.79,3,Fiber,0
+63,Month-to-month,117.79,2,DSL,0
+12,Two year,99.17,4,None,1
+51,Two year,49.94,0,Fiber,0
+54,Two year,61.01,1,DSL,0
+34,One year,119.18,1,Fiber,0
+49,One year,97.43,1,DSL,0
+58,Two year,68.49,3,None,0
+8,Month-to-month,77.48,2,Fiber,1
+35,Two year,77.35,1,Fiber,0
+3,One year,53.05,3,Fiber,1
+69,Two year,67.37,4,None,0
+38,Month-to-month,55.87,0,Fiber,0
+21,One year,61.66,4,Fiber,0
+5,Month-to-month,84.06,2,DSL,1
+10,Month-to-month,48.43,1,Fiber,1
+21,Month-to-month,90.56,1,Fiber,1
+59,One year,75.13,1,Fiber,1
+70,Month-to-month,91.47,0,Fiber,0
+22,Two year,94.64,1,DSL,0
+25,Month-to-month,103.58,1,None,0
+61,Month-to-month,88.11,2,Fiber,0
+8,Two year,90.09,3,Fiber,0
+44,Month-to-month,67.88,2,DSL,1
+43,Month-to-month,86.63,2,Fiber,0
+37,One year,49.83,2,DSL,0
+60,Month-to-month,66.22,2,Fiber,0
+7,Two year,91.14,2,Fiber,1
+21,Month-to-month,71.08,1,DSL,0
+56,Two year,83.55,2,DSL,0
+22,Month-to-month,45.92,2,None,0
+5,Two year,106.64,3,DSL,1
+33,Month-to-month,57.93,0,DSL,0
+69,Two year,82.29,2,Fiber,0
+57,Month-to-month,71.81,3,DSL,1
+63,Month-to-month,95.74,3,DSL,0
+21,One year,62.79,2,Fiber,1
+22,One year,47.32,1,None,0
+11,One year,24.83,2,None,1
+10,One year,64.7,3,DSL,1
+20,Month-to-month,42.46,0,DSL,1
+63,Month-to-month,85.77,1,Fiber,0
+48,One year,108.49,4,Fiber,0
+35,One year,20.0,0,Fiber,0
+34,One year,40.06,0,DSL,0
+9,Month-to-month,80.12,1,Fiber,1
+35,Two year,103.31,0,None,0
+36,Month-to-month,80.03,6,None,1
+55,Two year,80.49,2,DSL,0
+18,Month-to-month,85.05,2,Fiber,1
+62,One year,86.79,2,None,1
+29,Two year,113.58,3,Fiber,0
+5,Month-to-month,87.73,1,DSL,1
+46,One year,41.26,1,None,0
+43,Month-to-month,60.52,1,Fiber,0
+65,Month-to-month,77.63,2,Fiber,0
+40,Month-to-month,52.01,1,None,0
+57,One year,65.82,1,DSL,0
+18,Month-to-month,59.18,2,Fiber,0
+12,Two year,54.78,1,Fiber,0
+46,Month-to-month,89.78,1,Fiber,0
+34,Month-to-month,62.59,1,Fiber,1
+57,Month-to-month,44.95,0,Fiber,0
+35,Month-to-month,54.4,2,DSL,1
+57,Month-to-month,73.31,0,Fiber,0
+71,Month-to-month,125.39,0,Fiber,0
+69,Month-to-month,78.85,1,None,0
+7,Month-to-month,109.63,2,Fiber,1
+69,One year,84.78,1,None,0
+37,Month-to-month,20.0,3,DSL,1
+27,One year,81.88,2,DSL,0
+65,Month-to-month,50.95,2,Fiber,0
+13,Month-to-month,38.33,3,DSL,1
+29,Month-to-month,45.28,3,Fiber,1
+60,Month-to-month,117.3,1,Fiber,0
+19,Two year,32.67,2,DSL,0
+67,Month-to-month,56.77,1,Fiber,0
+40,Month-to-month,101.47,2,Fiber,0
+37,Month-to-month,89.06,1,DSL,0
+23,Two year,29.33,0,DSL,0
+9,One year,69.55,4,Fiber,1
+66,One year,59.36,1,Fiber,0
+1,Two year,67.42,2,None,0
+7,Month-to-month,91.25,0,Fiber,0
+6,One year,57.83,1,Fiber,1
+15,Month-to-month,64.28,3,DSL,1
+53,One year,109.05,0,DSL,0
+6,Month-to-month,25.94,3,None,0
+11,One year,62.94,3,DSL,0
+51,Month-to-month,84.14,4,Fiber,0
+3,Month-to-month,40.95,4,Fiber,1
+21,One year,56.44,2,Fiber,0
+59,Two year,39.23,0,Fiber,0
+64,Month-to-month,76.22,1,None,0
+36,Month-to-month,56.61,3,None,0
+64,Month-to-month,92.11,2,DSL,0
+64,One year,98.0,3,Fiber,0
+67,Two year,73.46,2,DSL,0
+18,Month-to-month,62.73,3,Fiber,0
+19,Month-to-month,78.84,1,Fiber,1
+47,Month-to-month,73.74,1,None,1
+1,Two year,41.63,2,Fiber,0
+19,Month-to-month,99.26,3,DSL,1
+28,Month-to-month,77.96,2,Fiber,1
+64,One year,92.14,1,Fiber,0
+69,Two year,37.97,1,DSL,0
+25,One year,94.35,4,None,1
+55,Month-to-month,125.33,1,DSL,0
+39,Month-to-month,87.78,0,DSL,1
+5,Month-to-month,35.73,1,Fiber,1
+29,Two year,73.18,1,Fiber,0
+50,One year,70.76,1,DSL,0
+51,Month-to-month,77.74,3,Fiber,1
+66,Month-to-month,66.36,2,None,0
+45,One year,84.74,2,None,0
+69,Month-to-month,60.52,0,DSL,0
+33,One year,78.02,1,None,0
+51,Two year,54.87,3,DSL,0
+44,Two year,74.72,1,Fiber,0
+62,Two year,97.31,1,Fiber,0
+67,One year,59.85,3,DSL,0
+60,Month-to-month,89.03,1,Fiber,0
+68,Month-to-month,49.84,0,None,0
+26,Month-to-month,62.83,0,Fiber,1
+71,One year,66.24,0,Fiber,0
+8,One year,103.63,1,Fiber,1
+27,Two year,52.87,1,DSL,0
+52,Two year,102.92,3,None,0
+44,Month-to-month,35.23,2,None,0
+10,Month-to-month,68.19,2,DSL,1
+49,Month-to-month,95.2,3,DSL,1
+28,Month-to-month,89.71,1,DSL,1
+57,Two year,46.69,0,DSL,0
+71,One year,41.3,2,None,0
+15,Month-to-month,94.3,0,DSL,0
+40,Month-to-month,40.32,2,None,0
+2,Two year,86.79,0,DSL,0
+38,Two year,59.0,1,Fiber,0
+60,One year,71.86,0,Fiber,0
+68,Month-to-month,130.59,0,DSL,0
+57,Month-to-month,111.28,1,Fiber,1
+21,One year,93.34,3,DSL,0
+27,Two year,37.35,0,DSL,0
+71,Month-to-month,80.2,0,None,0
+57,Month-to-month,73.46,0,DSL,0
+65,Month-to-month,69.58,1,DSL,0
+18,Month-to-month,105.88,1,Fiber,1
+26,Month-to-month,28.69,1,None,0
+59,Two year,80.14,3,Fiber,0
+24,One year,75.29,1,DSL,0
+54,Month-to-month,53.12,1,DSL,1
+9,Month-to-month,115.72,3,DSL,1
+5,Month-to-month,40.06,0,Fiber,0
+66,One year,72.78,2,DSL,0
+22,Month-to-month,74.1,3,Fiber,1
+14,Month-to-month,20.0,0,None,0
+19,One year,35.91,0,DSL,0
+1,Two year,47.55,3,None,0
+54,Month-to-month,91.97,0,DSL,0
+64,Two year,95.96,2,Fiber,0
+2,Month-to-month,87.08,2,Fiber,1
+43,Month-to-month,78.12,0,None,0
+26,Two year,20.0,1,DSL,0
+48,Two year,77.5,2,Fiber,0
+50,Month-to-month,59.04,2,None,0
+53,One year,101.65,0,Fiber,0
+4,One year,106.07,1,Fiber,0
+4,Month-to-month,128.62,1,Fiber,1
+68,One year,89.95,0,DSL,0
+7,One year,92.64,1,None,0
+36,Month-to-month,45.91,2,Fiber,0
+36,Month-to-month,74.01,2,Fiber,0
+27,One year,40.73,3,None,0
+4,One year,94.69,0,None,0
+12,Month-to-month,41.76,1,Fiber,0
+36,One year,66.55,2,DSL,0
+8,Month-to-month,51.2,1,Fiber,1
+53,Month-to-month,60.09,1,Fiber,1
+62,Month-to-month,83.53,3,DSL,0
+47,One year,57.67,0,DSL,0
+59,Month-to-month,77.52,1,None,0
+44,Two year,46.53,2,Fiber,1
+50,Two year,107.31,0,None,0
+4,Month-to-month,55.61,5,DSL,0
+39,Month-to-month,97.57,2,None,0
+17,Month-to-month,126.09,1,None,1
+14,Month-to-month,20.0,4,None,0
+64,Two year,46.77,1,Fiber,0
+59,One year,66.68,2,None,0
+9,Month-to-month,101.56,1,None,1
+71,One year,59.61,3,Fiber,0
+38,Month-to-month,81.51,4,Fiber,1
+45,One year,53.38,4,Fiber,0
+4,Month-to-month,86.15,0,DSL,1
+63,One year,41.09,1,Fiber,0
+67,Month-to-month,93.1,0,Fiber,1
+55,One year,20.0,1,Fiber,0
+13,One year,23.87,1,Fiber,1
+38,One year,118.04,0,Fiber,0
+30,One year,76.23,1,None,0
+28,Month-to-month,49.1,0,Fiber,0
+39,One year,127.82,1,Fiber,0
+51,One year,98.53,2,Fiber,0
+52,One year,100.52,2,None,0
+18,Month-to-month,61.09,2,Fiber,0
+67,Month-to-month,87.63,1,Fiber,0
+32,Two year,84.71,1,Fiber,1
+53,Two year,29.65,4,DSL,0
+62,Two year,86.91,3,Fiber,0
+25,Month-to-month,67.11,0,DSL,0
+61,Two year,104.54,1,DSL,0
+6,Two year,105.05,1,Fiber,0
+22,Month-to-month,55.43,1,Fiber,1
+51,Two year,56.41,1,None,0
+54,Two year,76.66,3,Fiber,0
+70,Month-to-month,88.47,1,Fiber,0
+30,Month-to-month,61.3,0,DSL,0
+2,Month-to-month,68.86,3,None,1
+32,Month-to-month,87.34,0,Fiber,0
+56,One year,82.55,2,Fiber,0
+9,One year,101.41,1,None,1
+13,Two year,77.84,1,Fiber,1
+30,Two year,49.14,3,DSL,0
+33,Month-to-month,26.76,1,Fiber,0
+32,Month-to-month,92.44,2,None,1
+38,Two year,63.23,3,DSL,0
+44,One year,62.86,1,Fiber,0
+44,Month-to-month,64.33,4,DSL,0
+30,One year,31.58,4,DSL,0
+71,Month-to-month,61.74,2,None,1
+35,Month-to-month,20.0,2,Fiber,0
+49,Two year,61.43,2,DSL,0
+48,Month-to-month,48.83,3,DSL,0
+28,Two year,118.68,3,Fiber,0
+46,Month-to-month,83.13,1,DSL,0
+51,Two year,66.23,3,Fiber,0
+35,Two year,75.85,3,Fiber,1
+34,Month-to-month,90.34,3,Fiber,1
+43,One year,52.33,1,DSL,0
+30,Two year,65.8,1,Fiber,0
+54,Month-to-month,62.6,2,DSL,0
+26,One year,135.28,1,Fiber,0
+7,Month-to-month,73.53,1,DSL,1
+36,Month-to-month,21.32,1,Fiber,1
+65,Month-to-month,92.07,1,Fiber,1
+20,Month-to-month,137.92,5,DSL,0
+23,Two year,47.15,1,Fiber,0
+18,Month-to-month,140.0,2,DSL,1
+66,Month-to-month,70.04,0,DSL,0
+11,Month-to-month,97.3,0,None,1
+32,One year,57.18,1,Fiber,0
+32,Two year,64.72,2,None,0
+41,One year,40.04,1,None,0
+21,Two year,44.51,4,Fiber,1
+55,Month-to-month,20.0,1,Fiber,0
+60,One year,100.99,0,Fiber,0
+31,Month-to-month,42.12,5,DSL,1
+61,Two year,81.12,1,None,0
+9,One year,80.08,1,DSL,1
+25,Month-to-month,54.92,1,Fiber,0
+63,Two year,72.82,2,DSL,0
+44,Month-to-month,69.16,2,None,1
+13,Month-to-month,58.85,1,DSL,0
+65,Month-to-month,72.85,2,DSL,0
+63,Two year,72.88,0,Fiber,0
+26,Month-to-month,45.33,3,None,1
+14,Two year,38.22,1,DSL,1
+40,Month-to-month,49.72,0,Fiber,0
+42,One year,74.67,1,None,0
+32,Month-to-month,107.14,1,DSL,1
+51,Month-to-month,109.38,2,DSL,1
+47,One year,79.62,1,Fiber,0
+56,Two year,95.92,0,Fiber,0
+69,Two year,74.69,2,Fiber,0
+54,Month-to-month,99.98,0,DSL,0
+10,Two year,74.81,2,Fiber,1
+1,Month-to-month,81.63,1,Fiber,1
+69,Month-to-month,64.17,2,Fiber,0
+58,Month-to-month,71.35,1,Fiber,0
+48,Month-to-month,120.43,1,Fiber,1
+18,One year,40.58,0,Fiber,1
+57,One year,71.56,1,Fiber,0
+8,Month-to-month,56.22,4,DSL,1
+46,One year,96.24,2,Fiber,0
+27,Two year,118.31,0,Fiber,0
+62,One year,63.42,0,Fiber,0
+49,One year,20.0,1,None,0
+24,Two year,87.34,2,DSL,0
+57,Month-to-month,87.35,2,DSL,0
+51,Two year,27.94,2,Fiber,0
+18,Month-to-month,65.19,1,Fiber,1
+19,Month-to-month,69.7,1,None,1
+28,Two year,20.0,1,DSL,0
+37,Month-to-month,88.86,1,Fiber,1
+20,Month-to-month,82.78,1,DSL,0
+49,Month-to-month,77.59,2,Fiber,0
+38,Month-to-month,43.97,2,Fiber,0
+15,Month-to-month,52.98,0,DSL,0
+50,Month-to-month,55.0,3,DSL,0
+5,Month-to-month,83.77,2,DSL,1
+66,One year,45.91,2,None,0
+57,Month-to-month,109.25,0,Fiber,0
+7,Month-to-month,81.15,2,DSL,1
+58,One year,20.0,2,DSL,0
+24,Month-to-month,114.95,2,Fiber,1
+48,Month-to-month,75.44,2,DSL,0
+17,Two year,57.07,2,DSL,1
+23,Month-to-month,73.97,4,DSL,1
+2,Month-to-month,23.98,0,Fiber,1
+47,Month-to-month,76.23,0,None,0
+42,Month-to-month,20.0,4,None,0
+6,Month-to-month,44.75,0,Fiber,0
+20,Month-to-month,106.41,2,Fiber,0
+48,Month-to-month,104.01,0,None,1
+57,Month-to-month,62.4,1,DSL,0
+41,One year,46.16,2,DSL,0
+12,Month-to-month,95.45,1,None,1
+44,Month-to-month,69.93,3,DSL,1
+16,Month-to-month,76.73,3,DSL,0
+32,Month-to-month,87.49,0,None,1
+35,Month-to-month,43.26,0,None,0
+16,One year,91.81,2,None,1
+58,Two year,20.0,1,None,0
+52,Two year,109.2,2,DSL,0
+8,Month-to-month,30.37,2,Fiber,1
+33,One year,54.84,0,DSL,0
+9,One year,53.76,0,Fiber,0
+53,One year,90.08,4,None,0
+28,Two year,90.54,2,Fiber,0
+26,Month-to-month,80.47,0,Fiber,0
+18,One year,85.23,1,Fiber,0
+7,Month-to-month,83.29,1,Fiber,1
+10,One year,69.2,1,DSL,0
+39,One year,21.35,2,DSL,0
+52,Month-to-month,20.0,0,Fiber,0
+45,Two year,20.0,2,DSL,0
+17,Month-to-month,69.8,1,Fiber,1
+66,Month-to-month,65.11,2,Fiber,0
+47,One year,67.4,3,Fiber,1
+64,Two year,76.87,2,DSL,0
+1,Month-to-month,64.88,1,DSL,0
+5,One year,44.97,0,Fiber,1
+5,Month-to-month,31.84,2,Fiber,1
+55,Month-to-month,21.53,1,Fiber,0
+27,Month-to-month,102.66,2,Fiber,1
+19,One year,94.62,0,Fiber,0
+43,Month-to-month,35.66,1,DSL,0
+50,Two year,63.8,1,Fiber,0
+32,Month-to-month,82.43,3,Fiber,1
+27,Month-to-month,112.51,0,DSL,1
+28,Month-to-month,55.21,3,Fiber,1
+23,Month-to-month,75.47,2,DSL,1
+27,Two year,101.09,0,Fiber,0
+35,Two year,25.57,0,DSL,0
+24,Two year,51.75,2,None,0
+38,Month-to-month,69.85,0,DSL,0
+46,Two year,52.05,2,Fiber,0
+50,Month-to-month,126.01,0,Fiber,1
+1,Month-to-month,93.5,4,DSL,1
+46,One year,75.97,1,DSL,0
+23,Month-to-month,45.76,1,None,0
+49,Month-to-month,93.46,0,Fiber,0
+69,Two year,87.35,2,DSL,0
+28,Month-to-month,57.37,2,Fiber,1
+8,One year,59.46,2,None,0
+49,Month-to-month,32.61,1,None,0
+24,Month-to-month,68.77,1,Fiber,0
+25,Month-to-month,93.4,0,None,0
+44,Month-to-month,96.92,0,DSL,0
+44,Month-to-month,85.92,2,Fiber,1
+2,Month-to-month,92.3,1,Fiber,1
+33,Month-to-month,55.39,2,None,0
+27,Month-to-month,58.48,1,DSL,0
+40,Month-to-month,102.2,2,Fiber,0
+45,Two year,82.52,0,None,0
+2,Two year,49.99,4,None,1
+5,One year,83.81,1,None,1
+36,Month-to-month,92.41,2,DSL,1
+60,One year,89.19,2,DSL,0
+16,One year,73.53,0,DSL,0
+9,Month-to-month,57.24,1,Fiber,1
+28,Month-to-month,81.13,2,DSL,0
+19,Month-to-month,114.93,1,None,0
+6,Month-to-month,74.53,4,DSL,1
+66,Month-to-month,53.26,2,DSL,0
+47,Two year,79.54,2,Fiber,1
+57,Month-to-month,38.53,2,None,0
+64,One year,76.66,3,Fiber,0
+46,Two year,62.86,0,DSL,0
+26,One year,95.64,3,DSL,1
+1,Month-to-month,73.35,3,DSL,1
+8,Month-to-month,98.03,4,Fiber,1
+23,Two year,130.62,1,DSL,0
+45,Month-to-month,64.97,1,DSL,0
+47,Month-to-month,48.88,3,DSL,0
+10,One year,82.62,0,DSL,0
+19,Two year,68.34,0,DSL,0
+64,Two year,74.33,1,Fiber,0
+21,One year,54.93,0,DSL,0
+9,One year,85.1,3,DSL,0
+18,Month-to-month,72.42,3,Fiber,1
+26,Month-to-month,20.0,1,None,1
+36,One year,64.45,1,Fiber,0
+36,Month-to-month,79.29,1,None,1
+8,One year,101.27,2,Fiber,1
+9,Month-to-month,55.56,1,Fiber,0
+15,Month-to-month,49.71,1,None,1
+23,Two year,100.49,2,DSL,0
+69,Month-to-month,54.72,2,None,0
+20,One year,73.31,5,DSL,1
+26,Month-to-month,82.87,0,DSL,1
+51,Two year,89.76,1,DSL,0
+25,Month-to-month,70.78,1,None,1
+71,One year,41.64,1,None,0
+35,Two year,96.85,2,Fiber,0
+26,Month-to-month,59.27,2,Fiber,1
+55,Month-to-month,57.01,2,DSL,0
+57,Month-to-month,122.71,2,Fiber,1
+47,Month-to-month,93.39,0,DSL,0
+10,One year,42.99,4,None,1
+21,Month-to-month,58.03,3,DSL,1
+42,Two year,64.15,1,DSL,0
+27,One year,51.06,1,Fiber,1
+31,One year,20.72,2,DSL,0
+21,Month-to-month,91.37,0,DSL,0
+21,Month-to-month,90.69,2,Fiber,1
+35,Two year,76.86,2,Fiber,0
+59,Two year,60.09,2,Fiber,0
+26,Month-to-month,76.02,0,DSL,0
+53,One year,87.09,1,Fiber,0
+70,One year,43.45,3,Fiber,0
+10,Month-to-month,61.88,1,None,1
+66,Month-to-month,55.99,1,Fiber,0
+21,One year,88.58,1,DSL,0
+7,Two year,77.28,1,DSL,0
+59,Two year,36.8,0,Fiber,0
+1,Month-to-month,54.48,3,Fiber,1
+71,Month-to-month,116.32,1,DSL,0
+15,Month-to-month,45.3,2,DSL,0
+44,Month-to-month,74.39,3,DSL,1
+18,Two year,54.14,3,DSL,1
+62,Month-to-month,102.81,2,Fiber,0
+51,Two year,68.8,0,Fiber,0
+70,Month-to-month,59.13,1,Fiber,0
+57,Two year,39.98,1,Fiber,0
+53,Month-to-month,64.09,1,None,0
+68,Two year,91.91,1,Fiber,0
+46,One year,87.87,3,DSL,1
+16,One year,36.13,3,Fiber,1
+16,Month-to-month,110.84,2,Fiber,1
+47,Month-to-month,64.03,0,DSL,0
+27,Month-to-month,43.11,4,DSL,0
+54,Two year,73.71,1,DSL,0
+45,Two year,54.28,0,None,0
+3,One year,55.39,3,DSL,1
+66,One year,54.01,2,Fiber,0
+70,Month-to-month,68.03,3,None,0
+22,Two year,57.4,5,Fiber,1
+21,One year,26.07,3,Fiber,0
+29,One year,83.86,0,None,0
+58,Two year,56.84,3,DSL,0
+2,Month-to-month,101.29,2,DSL,0
+13,One year,84.18,0,DSL,1
+50,One year,86.28,2,Fiber,0
+30,One year,75.02,3,Fiber,1
+32,Month-to-month,103.84,2,DSL,0
+67,One year,61.83,1,Fiber,0
+57,Two year,44.61,4,Fiber,0
+8,One year,79.22,1,DSL,1
+17,Month-to-month,20.0,2,Fiber,1
+19,Two year,60.75,0,None,0
+47,Month-to-month,75.83,1,Fiber,1
+31,Month-to-month,59.52,2,None,0
+48,Two year,102.78,2,DSL,0
+16,One year,88.4,2,Fiber,1
+33,Month-to-month,73.19,1,Fiber,0
+26,Two year,59.91,6,DSL,0
+14,One year,98.56,0,DSL,1
+15,Month-to-month,52.71,0,None,0
+29,Month-to-month,59.5,1,Fiber,0
+49,Two year,89.54,0,Fiber,0
+53,Two year,85.63,0,Fiber,0
+55,Month-to-month,122.81,2,Fiber,0
+14,Month-to-month,64.63,2,DSL,1
+42,One year,21.64,1,DSL,0
+7,Month-to-month,87.26,2,DSL,0
+10,Month-to-month,102.69,1,None,1
+33,Month-to-month,65.95,1,DSL,0
+50,Two year,110.46,1,Fiber,0
+17,One year,116.19,7,Fiber,1
+13,Month-to-month,53.0,1,DSL,1
+57,Two year,57.77,2,DSL,0
+43,One year,37.85,0,DSL,0
+59,Month-to-month,84.2,3,Fiber,0
+7,Month-to-month,88.73,0,DSL,1
+68,Month-to-month,85.79,2,Fiber,0
+58,Month-to-month,38.32,2,Fiber,0
+60,Month-to-month,50.46,1,Fiber,1
+8,Month-to-month,33.21,4,DSL,1
+46,Two year,28.54,1,Fiber,0
+39,One year,35.39,3,Fiber,1
+14,Month-to-month,29.32,2,Fiber,1
+66,Two year,65.42,2,None,0
+59,One year,81.05,3,DSL,0
+59,Two year,86.24,2,None,0
+52,Two year,69.58,4,DSL,1
+13,One year,52.78,4,DSL,1
+54,One year,69.83,2,Fiber,0
+33,One year,84.79,1,Fiber,0
+50,One year,62.45,1,None,0
+43,Two year,71.44,1,DSL,0
+59,Month-to-month,62.18,1,DSL,0
+37,Month-to-month,56.55,5,DSL,1
+22,Month-to-month,70.94,3,Fiber,0
+48,Two year,41.28,2,DSL,0
+48,Two year,97.16,4,Fiber,0
+21,Month-to-month,29.78,2,Fiber,0
+37,Month-to-month,81.92,1,None,0
+48,Month-to-month,34.94,4,DSL,1
+24,Two year,108.95,2,Fiber,0
+13,One year,92.42,1,Fiber,0
+24,Two year,49.12,0,Fiber,0
+60,One year,58.44,2,None,0
+12,Month-to-month,40.96,2,DSL,1
+28,One year,68.52,0,DSL,0
+35,Two year,80.61,4,DSL,0
+57,Two year,135.82,1,Fiber,1
+27,Month-to-month,34.83,1,DSL,1
+71,Month-to-month,101.95,2,DSL,1
+30,Two year,55.02,0,None,0
+33,Month-to-month,77.1,1,Fiber,0
+61,Two year,92.63,1,Fiber,0
+33,Month-to-month,83.99,2,DSL,1
+49,Two year,80.88,0,DSL,0
+26,Month-to-month,64.93,0,DSL,0
+49,Month-to-month,69.79,1,DSL,0
+43,Month-to-month,73.93,0,Fiber,0
+70,Month-to-month,100.85,1,None,1
+29,Month-to-month,32.23,0,Fiber,0
+16,Two year,57.35,1,Fiber,0
+10,Two year,37.93,2,Fiber,0
+37,Month-to-month,45.21,0,Fiber,0
+36,Two year,49.47,1,Fiber,0
+7,Month-to-month,98.24,2,Fiber,1
+1,Two year,125.15,2,DSL,0
+28,Month-to-month,104.85,2,DSL,1
+3,One year,39.53,2,Fiber,0
+68,Month-to-month,71.93,4,Fiber,0
+57,Month-to-month,40.81,2,Fiber,0
+7,Month-to-month,81.45,1,Fiber,1
+56,Month-to-month,102.68,2,Fiber,0
+54,Month-to-month,85.1,2,Fiber,0
+52,Month-to-month,92.38,1,Fiber,0
+62,Month-to-month,66.21,1,Fiber,0
+51,Month-to-month,20.0,1,Fiber,0
+37,One year,20.0,1,Fiber,0
+52,Two year,67.46,2,None,0
+57,Two year,84.76,4,DSL,0
+42,One year,102.65,2,DSL,0
+32,Month-to-month,61.04,1,DSL,0
+41,One year,71.91,1,DSL,0
+26,Month-to-month,76.56,1,DSL,1
+29,Month-to-month,97.31,2,None,1
+36,Month-to-month,68.2,1,DSL,0
+54,Month-to-month,41.86,3,DSL,1
+14,Month-to-month,97.8,0,None,0
+31,Month-to-month,80.56,1,Fiber,1
+22,Month-to-month,79.82,1,None,0
+11,Month-to-month,37.32,2,None,1
+22,Month-to-month,69.8,1,DSL,0
+22,Month-to-month,25.84,0,DSL,0
+71,Two year,20.0,2,DSL,0
+28,One year,63.9,0,DSL,0
+24,Month-to-month,58.81,2,Fiber,0
+29,One year,84.57,2,DSL,0
+17,One year,107.01,3,Fiber,1
+65,Month-to-month,69.11,3,DSL,0
+67,Month-to-month,115.91,3,Fiber,0
+28,Month-to-month,54.89,2,DSL,0
+10,Month-to-month,89.58,1,None,1
+2,Two year,37.44,4,DSL,1
+69,Month-to-month,73.24,3,DSL,1
+60,Month-to-month,61.87,2,Fiber,1
+61,Month-to-month,64.62,3,DSL,0
+42,One year,85.11,1,Fiber,0
+46,Month-to-month,21.58,1,None,0
+55,Month-to-month,72.96,1,None,1
+31,Two year,49.14,2,DSL,0
+59,One year,73.0,3,Fiber,0
+15,One year,80.08,0,Fiber,0
+32,Month-to-month,60.46,3,None,0
+8,Month-to-month,60.43,1,Fiber,1
+56,Month-to-month,40.4,0,DSL,0
+8,Month-to-month,84.08,4,Fiber,1
+36,Month-to-month,52.73,1,Fiber,0
+25,Month-to-month,81.38,3,DSL,0
+71,Two year,33.4,2,DSL,0
+29,Two year,105.09,1,None,1
+11,Month-to-month,43.78,3,DSL,0
+66,Two year,99.67,0,None,0
+40,Month-to-month,58.49,1,DSL,0
+39,Month-to-month,83.99,1,Fiber,1
+45,Two year,66.31,0,None,0
+71,Two year,87.42,1,DSL,0
+2,Month-to-month,70.11,0,Fiber,1
+52,One year,102.56,0,Fiber,0
+33,Month-to-month,87.22,3,Fiber,1
+11,Two year,87.47,1,Fiber,0
+65,Month-to-month,112.82,2,None,1
+40,Month-to-month,52.1,0,Fiber,0
+65,Month-to-month,103.37,3,DSL,1
+12,One year,71.83,2,DSL,0
+48,One year,32.06,2,Fiber,0
+3,Two year,82.25,1,DSL,0
+70,Month-to-month,64.76,1,DSL,0
+68,Two year,113.27,2,None,0
+63,Two year,57.39,3,DSL,0
+24,One year,71.26,1,DSL,0
+50,Month-to-month,76.01,0,DSL,1
+14,Month-to-month,21.13,1,None,0
+60,Month-to-month,83.02,1,Fiber,0
+8,Month-to-month,44.5,1,None,1
+53,One year,106.09,3,Fiber,0
+47,Month-to-month,112.71,2,Fiber,0
+21,Month-to-month,69.78,4,DSL,1
+33,Month-to-month,29.35,4,DSL,1
+34,One year,74.65,2,DSL,0
+1,Month-to-month,74.51,2,DSL,0
+4,One year,88.47,3,Fiber,1
+51,One year,62.4,1,Fiber,0
+49,Month-to-month,39.48,4,None,0
+19,One year,66.35,2,DSL,0
+32,Month-to-month,46.26,0,Fiber,0
+56,Month-to-month,115.43,0,DSL,1
+49,One year,51.86,0,None,0
+35,Month-to-month,53.28,0,DSL,0
+62,Month-to-month,68.8,4,Fiber,1
+39,One year,38.2,3,DSL,0
+1,Two year,58.57,3,DSL,0
+33,Two year,66.53,0,DSL,0
+18,One year,57.47,0,DSL,0
+48,Two year,63.55,0,Fiber,0
+8,Month-to-month,101.82,1,Fiber,1
+71,Two year,81.11,0,DSL,0
+44,Month-to-month,35.71,1,None,0
+57,Two year,58.99,4,DSL,0
+33,One year,89.13,2,DSL,0
+5,Month-to-month,53.32,1,None,0
+31,One year,72.09,2,Fiber,1
+36,Two year,69.26,0,Fiber,0
+30,Month-to-month,83.54,1,Fiber,1
+17,One year,65.41,1,Fiber,1
+15,Month-to-month,66.38,3,DSL,1
+8,One year,47.98,0,Fiber,1
+36,Month-to-month,79.21,0,DSL,0
+14,One year,46.22,3,Fiber,1
+45,Month-to-month,114.42,0,None,1
+18,Month-to-month,69.48,2,Fiber,0
+31,Two year,64.26,2,DSL,0
+69,Month-to-month,90.19,2,Fiber,0
+38,Two year,67.82,3,Fiber,0
+53,Month-to-month,72.26,1,Fiber,1
+49,Month-to-month,68.65,4,Fiber,1
+61,Two year,51.42,2,Fiber,0
+4,Month-to-month,46.38,3,Fiber,1
+50,One year,52.08,1,Fiber,0
+17,Two year,99.0,2,DSL,0
+23,Two year,53.92,1,DSL,0
+65,One year,59.6,0,DSL,0
+28,Month-to-month,58.49,4,Fiber,1
+37,Month-to-month,87.87,1,DSL,0
+32,Month-to-month,120.74,2,DSL,1
+8,Month-to-month,46.32,2,Fiber,1
+21,Month-to-month,84.05,3,Fiber,1
+11,Month-to-month,73.06,4,Fiber,0
+30,Month-to-month,62.24,2,DSL,1
+1,One year,82.94,1,DSL,1
+55,Month-to-month,37.46,1,DSL,0
+39,One year,91.32,3,None,0
+6,Month-to-month,75.65,0,DSL,1
+71,One year,44.46,1,None,0
+20,One year,110.8,2,Fiber,0
+25,Month-to-month,91.78,0,DSL,0
+35,One year,99.76,0,None,0
+38,One year,32.76,0,Fiber,0
+49,Two year,63.05,3,Fiber,0
+38,One year,56.62,0,DSL,0
+46,Two year,86.03,1,Fiber,0
+23,Two year,104.67,2,Fiber,0
+52,One year,21.24,4,Fiber,0
+61,Month-to-month,70.52,0,Fiber,0
+8,Month-to-month,66.78,1,Fiber,0
+9,Month-to-month,95.57,4,Fiber,1
+13,One year,68.96,3,DSL,0
+24,One year,37.46,2,None,0
+22,Two year,65.03,0,Fiber,0
+56,Month-to-month,43.49,0,Fiber,1
+20,Month-to-month,50.11,0,Fiber,1
+63,One year,71.08,1,Fiber,0
+54,One year,57.7,2,Fiber,0
+67,Month-to-month,77.14,1,None,0
+71,Month-to-month,31.19,4,DSL,1
+6,Month-to-month,129.35,0,Fiber,1
+49,Month-to-month,102.25,0,None,0
+62,Month-to-month,88.35,1,DSL,0
+3,Month-to-month,36.93,2,DSL,1
+12,Month-to-month,20.0,2,None,0
+22,Month-to-month,47.93,4,None,1
+15,Month-to-month,64.06,2,Fiber,1
+58,Month-to-month,127.04,3,DSL,0
+10,Month-to-month,103.4,1,None,0
+66,One year,56.57,3,DSL,0
+26,One year,100.88,1,DSL,0
+43,One year,101.28,2,DSL,1
+29,Month-to-month,70.4,1,Fiber,0
+25,Month-to-month,101.1,3,DSL,1
+62,Month-to-month,78.44,3,DSL,1
+26,Month-to-month,53.25,2,Fiber,1
+70,Two year,39.96,4,DSL,0
+45,Two year,66.86,2,DSL,0
+26,One year,95.5,3,DSL,1
+62,One year,35.35,1,Fiber,0
+20,One year,28.82,1,Fiber,0
+25,Two year,84.05,0,Fiber,0
+64,Month-to-month,20.0,0,Fiber,0
+14,Two year,116.59,1,Fiber,0
+63,One year,58.75,3,DSL,0
+1,Month-to-month,88.73,0,DSL,1
+1,Month-to-month,117.53,0,DSL,0
+10,Month-to-month,32.91,2,Fiber,1
+44,Month-to-month,43.14,1,Fiber,1
+61,Two year,127.31,1,Fiber,0
+61,One year,62.72,1,None,0
+45,Month-to-month,66.73,4,Fiber,0
+46,Month-to-month,75.81,0,Fiber,1
+71,Month-to-month,97.01,1,DSL,0
+68,Month-to-month,103.88,1,DSL,0
+5,Month-to-month,72.81,0,DSL,0
+40,One year,61.43,0,DSL,1
+26,Month-to-month,69.07,0,DSL,0
+10,One year,77.75,0,Fiber,0
+57,Month-to-month,103.48,2,Fiber,1
+39,Two year,73.46,5,Fiber,0
+47,One year,116.53,1,Fiber,0
+37,Month-to-month,48.06,0,DSL,0
+5,One year,83.6,5,None,1
+62,Month-to-month,114.89,0,DSL,0
+29,Month-to-month,102.92,2,Fiber,0
+16,Month-to-month,78.5,1,DSL,1
+46,Month-to-month,47.43,2,Fiber,0
+22,Month-to-month,51.79,2,DSL,0
+49,Month-to-month,66.0,1,Fiber,0
+37,Month-to-month,77.94,1,Fiber,1
+33,Two year,63.63,0,None,0
+8,Month-to-month,32.78,2,DSL,1
+14,Month-to-month,51.13,4,Fiber,1
+62,Month-to-month,83.23,3,DSL,0
+69,Month-to-month,91.35,4,DSL,0
+40,Month-to-month,34.23,0,Fiber,0
+34,Month-to-month,60.69,1,DSL,0
+13,One year,27.22,2,Fiber,1
+51,Month-to-month,55.59,0,DSL,0
+47,Month-to-month,140.0,0,Fiber,0
+38,One year,71.63,4,DSL,0
+20,One year,61.17,1,Fiber,0
+6,Month-to-month,54.95,3,Fiber,1
+69,Month-to-month,39.07,3,Fiber,0
+17,One year,22.49,1,DSL,0
+47,Month-to-month,68.92,2,None,1
+5,Two year,62.94,0,DSL,0
+49,Month-to-month,107.77,2,DSL,0
+14,Month-to-month,28.17,1,DSL,1
+50,Month-to-month,81.13,0,DSL,0
+15,Month-to-month,104.29,2,None,1
+36,Two year,20.0,4,DSL,0
+30,Month-to-month,86.82,2,DSL,1
+37,One year,28.83,1,None,0
+23,Two year,83.35,3,Fiber,0
+24,Two year,107.72,1,DSL,0
+26,Month-to-month,69.9,1,Fiber,0
+46,Month-to-month,77.34,2,Fiber,1
+58,Month-to-month,52.27,1,Fiber,0
+26,Month-to-month,77.4,1,Fiber,0
+2,Two year,98.94,1,Fiber,1
+14,One year,65.33,0,Fiber,1
+8,Month-to-month,66.44,1,DSL,1
+45,Month-to-month,79.98,4,Fiber,0
+58,One year,91.04,4,Fiber,0
+16,One year,28.17,4,Fiber,1
+38,Month-to-month,71.54,1,DSL,0
+34,One year,52.5,1,Fiber,1
+32,Month-to-month,82.7,1,Fiber,1
+63,Month-to-month,96.5,1,None,0
+19,Month-to-month,77.98,0,Fiber,0
+45,Two year,103.04,3,Fiber,1
+39,Month-to-month,44.68,3,Fiber,1
+63,One year,59.56,1,DSL,0
+16,Month-to-month,44.71,1,None,1
+67,Month-to-month,71.53,1,None,0
+61,One year,72.47,0,Fiber,0
+32,One year,64.95,2,Fiber,1
+59,Two year,39.02,3,Fiber,1
+46,Month-to-month,68.06,1,DSL,1
+23,Month-to-month,58.83,3,DSL,1
+61,Month-to-month,85.48,2,DSL,0
+2,Month-to-month,63.12,1,DSL,1
+10,Two year,99.76,3,Fiber,0
+64,Month-to-month,75.93,4,Fiber,1
+57,Month-to-month,22.52,2,Fiber,0
+22,Month-to-month,65.59,1,DSL,1
+70,One year,33.46,2,Fiber,0
+47,Month-to-month,94.79,1,None,0
+18,Month-to-month,106.7,0,Fiber,1
+61,One year,69.34,1,Fiber,0
+71,Month-to-month,81.36,0,DSL,0
+57,Two year,33.05,4,Fiber,0
+45,Month-to-month,20.0,4,Fiber,0
+62,Month-to-month,55.83,1,Fiber,0
+58,Month-to-month,63.5,3,DSL,0
+35,Two year,31.32,0,DSL,0
+54,Month-to-month,72.36,2,Fiber,0
+60,Month-to-month,78.03,1,Fiber,0
+3,Month-to-month,86.49,0,Fiber,1
+33,Month-to-month,109.67,3,Fiber,1
+67,Month-to-month,90.75,0,Fiber,0
+19,Two year,60.67,5,DSL,1
+44,Two year,72.73,3,Fiber,0
+35,Month-to-month,85.42,1,DSL,1
+42,Two year,43.3,0,DSL,0
+24,Month-to-month,104.0,1,Fiber,0
+46,One year,93.11,1,Fiber,0
+55,Month-to-month,64.27,2,Fiber,0
+53,Month-to-month,53.75,2,Fiber,0
+60,Month-to-month,140.0,3,None,0
+18,Month-to-month,91.57,3,DSL,1
+11,Two year,94.11,1,Fiber,1
+39,Month-to-month,116.08,0,DSL,0
+12,Month-to-month,95.18,4,DSL,1
+45,Month-to-month,75.46,0,DSL,1
+28,One year,88.09,3,Fiber,0
+52,Month-to-month,46.73,5,Fiber,1
+33,Month-to-month,88.4,1,None,1
+40,Month-to-month,30.72,3,Fiber,0
+68,Two year,80.95,0,Fiber,0
+45,Month-to-month,84.38,0,Fiber,0
+67,Month-to-month,30.23,2,DSL,0
+18,One year,119.25,0,DSL,0
+69,Month-to-month,40.71,1,DSL,0
+16,One year,96.92,1,Fiber,0
+52,Two year,56.65,3,Fiber,0
+4,One year,78.16,0,Fiber,1
+49,Month-to-month,53.36,0,None,0
+63,Two year,134.0,2,DSL,0
+20,Month-to-month,96.64,0,DSL,1
+12,Month-to-month,116.58,2,None,0
+27,Two year,90.33,2,DSL,0
+5,Two year,88.13,0,Fiber,0
+1,One year,74.19,2,Fiber,0
+31,Month-to-month,64.25,0,DSL,1
+60,Month-to-month,85.95,0,DSL,0
+29,Month-to-month,74.5,0,DSL,0
+20,Month-to-month,66.54,3,None,1
+16,One year,35.18,3,DSL,0
+6,Month-to-month,62.59,4,Fiber,1
+28,Two year,85.94,0,DSL,0
+23,One year,58.42,1,DSL,1
+32,One year,79.39,1,DSL,0
+23,Two year,66.86,2,Fiber,0
+42,Month-to-month,44.09,0,Fiber,0
+52,One year,47.37,2,None,0
+1,Month-to-month,51.55,0,DSL,1
+1,Month-to-month,63.1,2,Fiber,1
+20,One year,63.85,1,Fiber,1
+17,Month-to-month,99.21,6,DSL,1
+7,Two year,42.75,2,DSL,0
+64,Two year,20.0,2,Fiber,0
+7,Two year,88.14,2,None,0
+61,Month-to-month,58.9,2,Fiber,0
+5,Month-to-month,67.54,2,DSL,1
+45,Month-to-month,135.94,1,Fiber,0
+28,Month-to-month,108.13,1,Fiber,1
+40,Month-to-month,85.72,3,Fiber,1
+38,One year,94.89,2,DSL,0
+16,Two year,73.71,1,DSL,1
+8,Month-to-month,95.23,1,None,1
+63,Two year,55.01,1,DSL,0
+52,Month-to-month,52.42,2,Fiber,1
+55,Two year,58.71,3,Fiber,0
+44,Two year,111.18,1,Fiber,0
+37,One year,110.61,3,None,1
+61,Two year,55.17,3,Fiber,0
+12,One year,100.49,0,Fiber,0
+44,One year,66.64,0,DSL,0
+16,Month-to-month,98.29,0,DSL,0
+47,Month-to-month,62.6,0,None,0
+27,Month-to-month,95.28,1,Fiber,0
+31,Two year,67.92,3,Fiber,0
+24,Month-to-month,63.42,2,Fiber,1
+43,One year,70.22,2,DSL,0
+5,Month-to-month,74.86,2,DSL,1
+55,One year,55.9,5,None,0
+29,Two year,35.72,1,Fiber,1
+70,One year,114.29,2,DSL,0
+32,Month-to-month,60.74,2,DSL,1
+9,One year,24.22,3,Fiber,0
+21,Month-to-month,20.0,3,Fiber,1
+33,Two year,20.0,2,DSL,0
+28,Month-to-month,55.13,1,Fiber,0
+19,Month-to-month,105.75,2,DSL,1
+24,Two year,28.96,0,Fiber,0
+53,Two year,62.64,0,Fiber,0
+27,Two year,23.72,0,None,0
+12,Month-to-month,99.22,0,None,1
+44,One year,80.29,0,Fiber,1
+53,Two year,79.2,1,DSL,1
+36,One year,105.61,2,DSL,0
+52,Month-to-month,113.2,2,DSL,0
+15,Month-to-month,97.4,1,Fiber,1
+11,Month-to-month,56.08,2,DSL,1
+57,Month-to-month,36.91,0,DSL,0
+57,Month-to-month,44.13,0,DSL,0
+37,Month-to-month,25.93,3,Fiber,1
+35,One year,117.37,2,DSL,1
+33,Two year,66.08,0,Fiber,0
+16,Month-to-month,74.29,1,DSL,0
+51,Month-to-month,76.03,2,DSL,0
+28,Two year,122.89,2,DSL,1
+54,Two year,56.53,2,DSL,1
+32,Two year,101.4,0,DSL,0
+61,Month-to-month,78.81,2,Fiber,0
+61,One year,67.1,1,Fiber,0
+58,One year,21.68,0,Fiber,0
+20,Month-to-month,94.65,3,Fiber,0
+48,Month-to-month,51.89,2,DSL,0
+54,Two year,59.22,2,DSL,0
+52,Month-to-month,76.84,0,None,0
+63,Month-to-month,73.47,1,DSL,0
+12,Month-to-month,99.95,4,None,1
+47,One year,53.79,1,None,1
+50,Month-to-month,75.27,1,None,1
+26,One year,78.21,4,None,0
+19,Month-to-month,71.72,2,Fiber,1
+41,Month-to-month,88.55,0,DSL,0
+19,Month-to-month,64.52,1,DSL,1
+42,Month-to-month,102.07,2,None,1
+9,Two year,52.8,1,Fiber,0
+29,Month-to-month,34.03,2,DSL,0
+29,One year,70.01,2,Fiber,0
+53,Two year,101.45,2,Fiber,0
+2,Month-to-month,57.79,3,DSL,0
+26,Month-to-month,54.91,1,Fiber,0
+47,Month-to-month,62.16,1,DSL,0
+36,Month-to-month,75.31,1,Fiber,1
+54,Two year,66.55,2,Fiber,0
+62,Month-to-month,79.07,2,None,0
+56,One year,26.84,0,DSL,0
+24,Month-to-month,109.64,2,Fiber,1
+10,Month-to-month,86.06,1,Fiber,1
+7,Month-to-month,48.92,1,Fiber,0
+46,Two year,106.38,0,None,0
+9,One year,82.65,0,DSL,0
+60,One year,108.94,1,Fiber,0
+42,Month-to-month,40.8,3,DSL,0
+3,Month-to-month,113.77,0,Fiber,1
+57,Two year,72.25,1,Fiber,0
+14,One year,20.0,1,DSL,0
+71,One year,90.45,3,DSL,0
+20,Month-to-month,63.3,1,None,1
+40,Month-to-month,44.99,3,None,1
+33,Two year,65.54,3,DSL,0
+25,Month-to-month,21.08,3,Fiber,1
+13,Month-to-month,86.1,2,DSL,1
+5,One year,65.51,3,DSL,0
+39,Month-to-month,64.12,2,Fiber,1
+70,One year,107.48,1,Fiber,0
+25,One year,71.97,2,Fiber,1
+22,Month-to-month,54.05,1,Fiber,1
+47,Month-to-month,46.59,2,Fiber,0
+71,Month-to-month,69.5,0,Fiber,0
+38,Month-to-month,98.48,1,None,1
+69,Month-to-month,56.1,1,DSL,0
+49,Month-to-month,44.34,1,Fiber,0
+57,Month-to-month,94.82,0,None,1
+18,Month-to-month,72.6,1,Fiber,0
+40,Month-to-month,70.41,2,DSL,1
+51,One year,124.76,0,Fiber,0
+26,Month-to-month,39.82,1,None,1
+53,Month-to-month,76.19,0,DSL,0
+28,One year,25.35,0,DSL,0
+52,One year,63.33,0,None,0
+33,One year,86.19,0,DSL,1
+5,One year,100.03,1,DSL,1
+7,Month-to-month,38.35,2,Fiber,1
+68,Two year,92.57,1,DSL,0
+46,One year,91.22,2,DSL,0
+41,Month-to-month,67.88,1,DSL,0
+55,One year,134.41,0,None,0
+20,One year,71.07,2,Fiber,1
+26,One year,48.38,3,DSL,0
+31,Month-to-month,82.01,0,Fiber,0
+47,One year,23.12,0,Fiber,0
+37,One year,111.21,4,DSL,0
+20,One year,96.49,0,Fiber,0
+37,Month-to-month,60.76,2,Fiber,0
+27,Month-to-month,86.87,2,DSL,0
+18,Two year,84.85,6,Fiber,1
+14,Month-to-month,120.85,2,None,0
+19,One year,55.2,0,Fiber,0
+39,Month-to-month,37.82,2,None,1
+26,One year,20.0,1,Fiber,0
+31,One year,63.44,0,Fiber,0
+56,One year,30.67,1,DSL,0
+50,Two year,66.58,2,DSL,0
+32,Month-to-month,81.6,0,DSL,0
+41,Month-to-month,59.66,1,None,0
+3,Month-to-month,46.73,2,Fiber,1
+30,Month-to-month,101.73,1,Fiber,1
+33,Month-to-month,65.89,0,DSL,0
+22,Two year,77.02,1,Fiber,0
+15,Month-to-month,95.54,0,Fiber,1
+53,One year,37.45,0,DSL,0
+1,One year,47.3,2,DSL,0
+70,Month-to-month,135.33,1,None,0
+70,Month-to-month,66.97,1,Fiber,0
+45,Month-to-month,44.2,2,DSL,0
+21,Month-to-month,64.47,0,DSL,0
+21,Month-to-month,56.27,1,Fiber,1
+39,One year,39.4,0,DSL,0
+48,One year,60.5,1,Fiber,0
+26,Month-to-month,70.51,1,DSL,0
+32,Month-to-month,70.67,0,DSL,0
+4,Two year,84.88,2,Fiber,0
+63,Month-to-month,26.41,3,None,0
+64,Month-to-month,32.52,1,Fiber,1
+19,One year,91.34,1,Fiber,1
+67,One year,59.63,0,Fiber,0
+61,Two year,102.34,5,Fiber,0
+14,Month-to-month,78.85,3,Fiber,1
+11,One year,34.74,1,DSL,0
+30,Month-to-month,84.84,1,DSL,0
+50,Month-to-month,44.99,2,DSL,0
+27,Month-to-month,77.72,0,DSL,1
+53,Month-to-month,102.66,0,Fiber,0
+12,Month-to-month,125.4,0,Fiber,1
+66,Month-to-month,69.24,1,Fiber,0
+47,One year,88.98,3,Fiber,0
+18,One year,78.76,0,Fiber,0
+56,Month-to-month,91.38,1,DSL,0
+30,Month-to-month,20.0,0,None,0
+54,One year,61.03,2,Fiber,0
+50,Month-to-month,78.51,4,Fiber,1
+48,Month-to-month,83.1,2,DSL,1
+9,Two year,51.65,1,DSL,1
+2,Month-to-month,92.25,0,DSL,1
+50,Month-to-month,99.41,1,DSL,0
+17,One year,72.83,3,DSL,0
+5,Month-to-month,65.2,1,Fiber,1
+37,Month-to-month,61.87,4,Fiber,0
+67,One year,74.61,0,Fiber,0
+50,One year,101.37,2,Fiber,0
+22,Two year,109.58,5,Fiber,1
+28,Month-to-month,58.96,2,DSL,0
+50,Month-to-month,47.14,1,Fiber,1
+32,Month-to-month,50.67,2,Fiber,1
+40,Month-to-month,96.34,1,Fiber,0
+60,Month-to-month,76.73,1,DSL,0
+5,Month-to-month,78.71,3,DSL,1
+2,Month-to-month,83.42,4,DSL,1
+64,Month-to-month,80.7,0,Fiber,1
+20,Month-to-month,67.89,2,Fiber,1
+59,One year,44.32,3,Fiber,0
+21,One year,55.18,2,Fiber,0
+61,Month-to-month,74.17,3,None,0
+71,One year,81.12,1,None,0
+66,Month-to-month,61.55,3,None,0
+17,Month-to-month,60.38,0,Fiber,0
+37,Month-to-month,106.15,1,DSL,0
+4,One year,59.07,2,Fiber,1
+19,Two year,76.74,3,DSL,1
+30,Two year,62.88,2,Fiber,0
+3,Month-to-month,49.01,0,Fiber,0
+47,One year,32.13,0,DSL,0
+14,Month-to-month,57.27,2,Fiber,0
+11,One year,50.0,2,Fiber,0
+47,Two year,92.78,1,DSL,0
+60,One year,41.61,1,Fiber,0
+71,Month-to-month,60.47,1,DSL,1
+14,Month-to-month,87.81,1,Fiber,1
+56,Month-to-month,68.16,1,DSL,1
+51,One year,83.72,1,Fiber,0
+58,One year,92.43,0,Fiber,0
+12,One year,28.56,0,DSL,0
+35,Month-to-month,60.5,2,DSL,0
+63,One year,46.46,2,Fiber,0
+41,Month-to-month,105.55,1,Fiber,0
+15,Two year,68.03,1,Fiber,0
+1,Two year,83.75,1,Fiber,1
+52,Month-to-month,114.48,1,DSL,0
+5,One year,61.94,1,Fiber,0
+60,One year,72.94,0,DSL,0
+47,Month-to-month,81.47,1,DSL,0
+19,Month-to-month,64.21,0,Fiber,1
+16,Month-to-month,103.1,1,Fiber,1
+7,One year,91.91,1,DSL,0
+25,Month-to-month,96.62,1,Fiber,1
+42,Month-to-month,72.27,0,DSL,0
+22,One year,62.28,1,Fiber,0
+36,Month-to-month,61.97,2,Fiber,1
+45,One year,61.72,1,Fiber,0
+35,Month-to-month,29.13,2,DSL,0
+18,Month-to-month,80.27,3,Fiber,1
+56,Month-to-month,91.75,1,Fiber,1
+51,Month-to-month,70.76,0,None,0
+33,Two year,58.38,1,Fiber,0
+13,One year,71.96,1,Fiber,0
+36,Month-to-month,76.75,3,Fiber,1
+26,Month-to-month,79.34,2,Fiber,1
+35,Month-to-month,116.79,5,DSL,1
+9,Two year,49.22,0,Fiber,0
+33,Two year,80.27,1,DSL,0
+4,Month-to-month,88.56,2,Fiber,0
+29,Month-to-month,72.98,3,DSL,1
+50,Month-to-month,65.02,0,Fiber,0
+12,Month-to-month,44.94,3,Fiber,1
+10,Month-to-month,55.89,1,DSL,0
+21,Month-to-month,88.93,1,DSL,1
+65,Month-to-month,107.9,0,Fiber,0
+19,One year,54.31,2,DSL,1
+67,One year,82.96,0,DSL,0
+18,One year,84.18,1,DSL,0
+5,One year,96.58,2,DSL,0
+56,Month-to-month,77.19,1,Fiber,0
+9,Month-to-month,82.21,4,DSL,1
+9,Month-to-month,93.67,0,Fiber,1
+38,Month-to-month,41.44,4,None,1
+15,Month-to-month,72.15,2,DSL,1
+43,Month-to-month,26.22,1,Fiber,0
+38,Month-to-month,20.99,1,DSL,1
+51,Month-to-month,50.1,2,Fiber,1
+23,Two year,31.95,1,DSL,0
+20,Two year,83.79,0,DSL,0
+18,One year,96.11,3,Fiber,1
+54,Month-to-month,63.22,2,DSL,0
+27,Month-to-month,67.44,0,DSL,0
+61,Two year,65.03,0,None,0
+36,One year,64.32,0,DSL,0
+57,One year,74.36,1,DSL,0
+48,One year,79.8,2,Fiber,0
+50,Two year,59.24,2,Fiber,0
+70,One year,51.04,0,DSL,0
+33,Month-to-month,57.77,0,None,1
+61,Month-to-month,91.16,1,DSL,1
+59,Two year,60.3,1,Fiber,0
+31,Month-to-month,107.55,1,Fiber,1
+50,Month-to-month,64.8,1,Fiber,0
+33,Month-to-month,105.43,1,Fiber,1
+48,Month-to-month,40.77,1,Fiber,0
+30,Month-to-month,53.39,0,None,1
+36,One year,82.95,2,Fiber,0
+17,One year,83.22,1,Fiber,0
+46,One year,66.93,0,DSL,0
+68,One year,122.32,0,None,0
+26,Month-to-month,72.69,3,DSL,0
+5,One year,78.17,0,DSL,0
+51,Month-to-month,56.53,1,DSL,0
+15,Month-to-month,112.61,2,None,1
+50,Month-to-month,92.46,1,DSL,1
+48,One year,81.27,3,DSL,1
+68,One year,29.65,1,DSL,0
+42,One year,80.01,0,None,1
+9,One year,59.12,2,DSL,0
+20,Month-to-month,80.75,1,None,1
+20,One year,93.85,3,Fiber,0
+67,Two year,52.01,1,DSL,0
+62,Month-to-month,76.32,5,Fiber,1
+30,One year,92.95,0,Fiber,0
+63,Month-to-month,74.94,3,None,0
+43,Month-to-month,62.58,1,DSL,1
+23,One year,44.21,2,None,0
+7,Month-to-month,54.03,2,Fiber,0
+65,Month-to-month,38.92,3,Fiber,0
+64,Month-to-month,95.66,1,Fiber,0
+54,Month-to-month,73.45,1,Fiber,0
+8,One year,40.29,1,Fiber,1
+40,One year,70.7,1,DSL,0
+28,Month-to-month,38.41,1,Fiber,1
+49,Month-to-month,20.0,1,DSL,0
+63,Month-to-month,101.16,2,None,0
+39,One year,100.23,0,Fiber,0
+68,Month-to-month,33.78,3,Fiber,1
+14,Month-to-month,52.79,0,Fiber,0
+65,Month-to-month,75.98,5,Fiber,1
+63,Two year,61.18,1,DSL,0
+59,Month-to-month,49.33,1,DSL,0
+68,Two year,57.9,2,DSL,0
+17,Month-to-month,64.75,2,Fiber,1
+14,Month-to-month,56.91,2,DSL,1
+3,One year,76.06,4,None,1
+54,Two year,64.97,2,DSL,0
+33,Month-to-month,51.69,1,DSL,0
+21,Two year,71.38,2,DSL,0
+5,One year,29.1,1,DSL,1
+19,Two year,106.99,1,Fiber,0
+69,Two year,27.15,0,None,0
+6,Month-to-month,68.67,1,Fiber,1
+1,Two year,79.27,4,Fiber,1
+18,Month-to-month,81.13,2,Fiber,1
+24,Month-to-month,77.28,2,DSL,0
+15,Month-to-month,102.4,0,DSL,1
+15,Month-to-month,42.55,3,DSL,1
+39,Month-to-month,69.0,1,DSL,0
+1,One year,74.4,3,None,0
+70,Month-to-month,58.3,1,None,0
+36,Month-to-month,55.85,0,Fiber,0
+27,Month-to-month,102.94,1,DSL,0
+6,Month-to-month,52.87,2,DSL,0
+14,One year,58.72,3,Fiber,1
+64,Month-to-month,63.79,2,None,0
+24,One year,65.37,1,Fiber,1
+49,One year,74.74,2,DSL,0
+12,One year,65.51,2,Fiber,0
+27,Two year,80.02,3,Fiber,0
+24,Two year,74.06,3,DSL,0
+60,Month-to-month,82.67,4,DSL,0
+29,Month-to-month,104.92,0,DSL,0
+57,Month-to-month,49.55,1,None,0
+66,One year,111.9,2,Fiber,0
+24,One year,59.43,1,Fiber,0
+15,One year,87.27,1,Fiber,0
+61,Two year,74.65,0,DSL,0
+66,One year,63.23,1,Fiber,0
+66,Two year,21.63,1,Fiber,0
+10,One year,110.88,0,Fiber,1
+45,One year,51.72,4,DSL,0
+9,Two year,50.95,2,DSL,0
+25,One year,97.14,2,DSL,0
+29,One year,72.49,1,None,0
+64,Two year,118.06,1,DSL,0
+53,Month-to-month,112.58,1,Fiber,1
+67,One year,88.28,2,Fiber,0
+60,Month-to-month,76.88,0,DSL,0
+25,Month-to-month,89.61,2,Fiber,1
+62,Two year,37.75,1,None,0
+7,Two year,74.87,1,None,0
+15,Two year,74.26,2,Fiber,0
+62,One year,58.83,1,None,0
+4,Two year,76.91,1,DSL,1
+48,Two year,34.18,0,Fiber,0
+64,One year,93.05,0,DSL,0
+17,Month-to-month,102.64,0,DSL,1
+50,Month-to-month,38.31,1,DSL,0
+41,One year,74.18,3,None,0
+50,One year,109.05,1,DSL,0
+22,One year,80.99,1,Fiber,1
+9,One year,44.89,4,Fiber,0
+66,One year,45.97,0,DSL,0
+8,One year,91.78,2,Fiber,0
+25,Month-to-month,116.17,1,Fiber,1
+1,One year,43.53,1,Fiber,1
+14,Month-to-month,71.47,3,DSL,1
+47,Month-to-month,51.23,0,Fiber,0
+4,One year,63.45,2,Fiber,0
+16,One year,78.2,0,None,0
+25,Month-to-month,69.49,1,Fiber,1
+24,Month-to-month,53.48,1,DSL,1
+71,One year,122.82,0,Fiber,0
+14,Month-to-month,66.58,2,None,0
+16,One year,66.0,1,Fiber,1
+54,Month-to-month,98.07,3,DSL,1
+33,One year,70.81,2,DSL,0
+36,Month-to-month,65.48,2,DSL,0
+70,Two year,94.07,4,Fiber,0
+15,Month-to-month,44.82,1,Fiber,1
+1,Month-to-month,89.08,2,Fiber,1
+63,One year,96.08,3,Fiber,0
+21,One year,86.94,1,None,0
+23,Month-to-month,66.07,1,DSL,0
+59,Month-to-month,70.3,0,DSL,0
+45,One year,27.9,0,None,0
+7,Month-to-month,67.26,2,DSL,0
+64,Month-to-month,77.67,1,DSL,1
+66,One year,92.0,2,DSL,0
+1,Month-to-month,74.01,2,Fiber,1
+60,Month-to-month,60.84,2,None,0
+13,Two year,49.7,2,DSL,0
+11,Month-to-month,69.35,3,Fiber,1
+55,Two year,73.82,1,None,0
+43,Two year,100.46,2,None,0
+32,Month-to-month,70.7,5,Fiber,1
+40,Two year,58.08,0,DSL,0
+15,Month-to-month,67.82,2,DSL,1
+50,One year,58.51,0,Fiber,0
+26,Month-to-month,64.66,4,Fiber,0
+22,Month-to-month,20.0,1,DSL,0
+40,Two year,31.04,1,DSL,0
+28,Month-to-month,40.91,4,None,1
+5,Two year,82.0,0,DSL,0
+18,Month-to-month,68.53,1,Fiber,1
+70,One year,74.1,0,DSL,0
+21,Month-to-month,99.22,1,Fiber,1
+29,Month-to-month,44.67,0,Fiber,0
+13,Two year,98.73,2,Fiber,0
+4,One year,79.97,4,DSL,1
+65,Month-to-month,52.79,1,Fiber,0
+43,Month-to-month,107.28,2,None,0
+64,Month-to-month,35.17,2,DSL,0
+60,One year,42.58,0,DSL,0
+26,Month-to-month,65.3,3,DSL,1
+35,Two year,80.46,2,Fiber,0
+50,Two year,65.71,1,Fiber,0
+56,Two year,20.0,1,DSL,0
+35,Month-to-month,63.06,3,Fiber,1
+3,Month-to-month,68.36,1,DSL,1
+20,Two year,133.32,5,DSL,0
+23,Month-to-month,104.38,3,DSL,1
+25,Month-to-month,73.47,4,Fiber,1
+42,Month-to-month,43.47,1,None,0
+69,Month-to-month,78.88,2,None,0
+11,One year,41.61,1,Fiber,0
+25,One year,75.43,2,Fiber,1
+19,Month-to-month,79.48,1,Fiber,0
+42,Two year,60.52,1,DSL,0
+58,Month-to-month,76.58,3,Fiber,1
+68,Month-to-month,62.27,1,None,0
+37,Month-to-month,56.32,3,Fiber,0
+22,Month-to-month,108.31,1,None,0
+16,Month-to-month,84.76,3,DSL,1
+58,Two year,62.83,2,Fiber,0
+4,Month-to-month,51.47,4,DSL,1
+9,Month-to-month,74.78,1,Fiber,1
+5,Month-to-month,84.4,1,None,1
+53,Two year,91.42,0,DSL,0
+61,One year,106.78,2,DSL,0
+58,Month-to-month,81.79,0,Fiber,0
+20,Month-to-month,42.77,1,DSL,0
+60,Month-to-month,120.49,0,Fiber,1
+1,Month-to-month,99.04,0,Fiber,1
+70,Two year,90.91,2,Fiber,0
+43,Two year,103.38,1,Fiber,0
+51,Month-to-month,33.65,2,DSL,0
+7,One year,61.18,2,DSL,0
+70,Month-to-month,57.76,2,Fiber,0
+28,Month-to-month,99.74,0,DSL,0
+20,Month-to-month,41.26,1,Fiber,0
+61,Month-to-month,62.43,2,Fiber,0
+38,One year,107.83,2,Fiber,0
+10,Month-to-month,86.35,3,Fiber,1
+16,One year,60.87,1,DSL,0
+26,Two year,116.75,3,Fiber,1
+6,One year,37.58,2,Fiber,0
+36,Month-to-month,81.53,0,None,0
+32,Month-to-month,64.74,1,DSL,0
+47,One year,82.95,3,Fiber,0
+52,One year,63.55,2,DSL,0
+10,One year,49.73,0,Fiber,1
+56,Month-to-month,75.6,2,Fiber,0
+59,Month-to-month,37.87,0,DSL,0
+2,Two year,83.42,0,Fiber,0
+55,One year,62.46,4,None,0
+67,Month-to-month,93.07,2,Fiber,0
+28,One year,59.29,0,Fiber,0
+18,Month-to-month,53.75,0,Fiber,0
+40,One year,80.16,2,DSL,1
+21,One year,100.75,2,Fiber,0
+15,One year,20.0,0,Fiber,0
+60,Month-to-month,73.25,4,Fiber,1
+43,Two year,85.74,3,Fiber,1
+64,Two year,35.27,0,Fiber,0
+51,Two year,48.6,2,Fiber,0
+53,One year,86.15,2,Fiber,0
+56,Month-to-month,49.92,2,DSL,0
+24,Two year,54.56,2,DSL,0
+10,One year,112.61,3,DSL,1
+33,One year,47.05,3,Fiber,0
+70,One year,49.0,2,Fiber,0
+60,Month-to-month,20.0,2,DSL,0
+52,Two year,43.29,2,Fiber,0
+26,One year,39.94,1,Fiber,0
+15,Month-to-month,112.53,1,DSL,1
+58,Month-to-month,100.25,0,Fiber,0
+32,Month-to-month,39.1,3,DSL,0
+56,Month-to-month,118.71,0,DSL,0
+15,Two year,89.24,0,Fiber,0
+34,Month-to-month,65.81,1,Fiber,0
+57,Month-to-month,90.18,1,Fiber,0
+64,Two year,79.64,2,Fiber,0
+4,Month-to-month,51.4,1,DSL,1
+28,Month-to-month,26.89,0,DSL,0
+19,One year,47.83,1,Fiber,1
+54,Month-to-month,70.1,4,DSL,1
+56,One year,61.45,4,Fiber,1
+46,Two year,52.0,1,DSL,0
+53,One year,94.25,3,Fiber,1
+24,Month-to-month,43.99,3,Fiber,1
+5,Month-to-month,92.19,1,None,1
+38,Month-to-month,58.34,0,DSL,0
+2,Two year,72.91,2,DSL,1
+44,One year,42.6,2,Fiber,0
+44,One year,70.0,2,Fiber,0
+39,One year,50.92,1,DSL,1
+61,Month-to-month,27.19,1,Fiber,1
+8,One year,69.72,1,Fiber,1
+29,Month-to-month,68.93,0,Fiber,1
+71,Month-to-month,90.63,0,DSL,0
+19,Two year,77.19,2,Fiber,0
+69,Month-to-month,45.2,0,Fiber,0
+1,One year,55.07,3,Fiber,1
+3,One year,20.0,1,Fiber,0
+16,Month-to-month,42.58,3,Fiber,1
+68,Two year,102.16,1,DSL,0
+46,Month-to-month,107.52,1,DSL,1
+38,Two year,88.97,2,DSL,0
+9,Month-to-month,77.63,1,Fiber,1
+9,One year,84.65,3,DSL,0
+61,Two year,82.17,0,Fiber,0
+59,Two year,27.42,0,DSL,0
+5,Month-to-month,48.65,4,None,0
+31,Month-to-month,99.38,4,Fiber,1
+39,One year,99.26,2,Fiber,0
+51,One year,76.08,0,DSL,0
+1,Month-to-month,62.51,2,DSL,1
+59,Month-to-month,60.66,0,Fiber,0
+38,Two year,56.75,1,DSL,0
+39,Month-to-month,47.3,2,Fiber,0
+26,Month-to-month,22.63,0,Fiber,1
+4,One year,73.82,1,None,0
+67,Month-to-month,58.99,2,DSL,0
+59,Two year,64.86,2,None,0
+59,Month-to-month,112.45,1,DSL,0
+50,Month-to-month,84.75,3,Fiber,1
+35,Month-to-month,52.81,2,DSL,1
+65,Month-to-month,84.47,3,Fiber,0
+8,Two year,33.01,3,None,0
+20,Month-to-month,96.1,2,Fiber,1
+32,Month-to-month,76.64,0,None,0
+56,Two year,65.35,2,Fiber,0
+24,Month-to-month,84.24,2,Fiber,1
+62,One year,106.09,2,Fiber,1
+23,Two year,58.67,2,None,0
+26,Two year,45.73,1,Fiber,0
+23,Month-to-month,122.36,1,None,1
+30,Month-to-month,70.52,1,Fiber,0
+58,Month-to-month,107.05,0,DSL,0
+24,One year,53.43,0,DSL,0
+35,Month-to-month,79.48,1,DSL,1
+1,Month-to-month,54.28,2,DSL,0
+40,Month-to-month,85.78,1,DSL,0
+17,Month-to-month,63.29,2,Fiber,1
+35,One year,53.56,4,Fiber,1
+24,Month-to-month,108.48,0,Fiber,1
+27,Month-to-month,78.51,3,None,1
+8,Month-to-month,20.0,2,DSL,0
+33,Month-to-month,64.29,1,Fiber,0
+55,Month-to-month,47.41,3,Fiber,1
+44,Month-to-month,39.96,2,DSL,1
+31,One year,55.66,1,DSL,0
+61,Month-to-month,58.28,0,DSL,1
+41,One year,70.92,3,DSL,0
+44,Month-to-month,50.45,1,None,0
+21,Month-to-month,23.99,4,Fiber,1
+49,Month-to-month,56.82,1,Fiber,0
+26,Two year,91.87,0,None,0
+14,Month-to-month,36.26,0,None,0
+54,Month-to-month,85.4,2,Fiber,1
+41,Two year,81.44,1,DSL,0
+34,Month-to-month,58.97,3,DSL,1
+51,Month-to-month,77.74,2,DSL,0
+43,Month-to-month,51.5,1,None,0
+54,Two year,60.15,3,DSL,0
+31,Month-to-month,44.74,3,DSL,1
+71,Two year,81.59,0,Fiber,0
+40,Month-to-month,104.04,1,DSL,0
+34,One year,53.22,1,Fiber,0
+64,One year,99.74,1,None,1
+71,One year,20.0,2,Fiber,0
+19,Month-to-month,48.08,1,Fiber,0
+17,Month-to-month,44.93,4,DSL,1
+37,Month-to-month,112.77,1,Fiber,1
+6,Two year,55.37,0,Fiber,1
+49,Month-to-month,89.39,1,Fiber,1
+49,One year,20.0,1,DSL,0
+7,One year,72.87,2,Fiber,0
+20,Two year,84.09,2,Fiber,0
+69,Month-to-month,69.11,2,Fiber,0
+13,Month-to-month,20.0,1,Fiber,0
+36,Two year,74.42,0,Fiber,0
+49,Month-to-month,90.19,5,DSL,1
+18,One year,102.87,1,DSL,1
+25,One year,79.94,2,DSL,0
+54,One year,28.02,1,DSL,0
+31,Two year,64.82,3,DSL,0
+58,One year,92.5,0,None,0
+5,Month-to-month,49.65,1,None,1
+45,Two year,84.08,1,None,0
+25,Month-to-month,58.1,1,Fiber,0
+66,Two year,72.32,4,DSL,0
+32,Month-to-month,88.89,3,DSL,1
+7,One year,52.37,2,DSL,1
+60,One year,140.0,2,DSL,0
+38,Month-to-month,73.8,3,Fiber,0
+5,One year,78.56,3,None,1
+53,One year,51.54,1,Fiber,0
+42,Month-to-month,71.56,0,Fiber,1
+66,Two year,63.33,0,DSL,0
+50,One year,33.63,4,Fiber,0
+46,Month-to-month,31.82,2,DSL,0
+16,Two year,77.16,2,Fiber,1
+43,Month-to-month,67.82,0,None,0
+13,Month-to-month,20.0,1,DSL,0
+28,Two year,20.0,0,DSL,0
+31,Month-to-month,62.3,1,None,1
+41,Two year,68.29,2,Fiber,0
+15,Month-to-month,85.18,0,Fiber,0
+40,Two year,39.06,0,DSL,0
+24,Month-to-month,84.78,2,Fiber,1
+65,One year,62.32,2,Fiber,0
+71,One year,57.33,0,DSL,0
+59,Month-to-month,66.46,2,DSL,0
+17,Month-to-month,94.63,1,DSL,1
+53,One year,83.93,2,Fiber,0
+70,Month-to-month,92.22,1,DSL,0
+66,Two year,52.81,2,None,0
+62,Two year,62.9,1,DSL,1
+5,Month-to-month,40.94,0,Fiber,0
+11,Month-to-month,56.17,2,Fiber,1
+55,Month-to-month,60.09,1,Fiber,0
+22,One year,58.36,3,None,0
+33,Month-to-month,87.83,0,Fiber,1
+35,Month-to-month,80.63,1,Fiber,0
+54,One year,88.98,3,DSL,0
+53,Month-to-month,73.21,1,Fiber,0
+22,One year,96.81,1,DSL,0
+57,One year,72.84,2,DSL,0
+34,Month-to-month,94.14,2,Fiber,1
+42,One year,82.57,1,DSL,1
+59,One year,88.38,2,Fiber,0
+21,Two year,68.33,2,None,0
+3,Month-to-month,39.03,2,None,1
+47,Month-to-month,33.88,1,Fiber,0
+21,Two year,118.93,2,Fiber,0
+19,Month-to-month,79.7,2,DSL,1
+35,Two year,81.09,1,None,0
+63,Month-to-month,65.83,0,DSL,0
+61,Month-to-month,58.54,0,Fiber,0
+52,Two year,140.0,1,DSL,1
+20,Month-to-month,42.0,5,DSL,1
+68,Month-to-month,68.43,5,DSL,0
+59,Month-to-month,68.72,2,DSL,0
+3,One year,41.73,3,Fiber,1
+18,One year,38.21,2,Fiber,0
+9,Month-to-month,52.42,1,None,1
+22,Month-to-month,61.41,0,Fiber,0
+49,Month-to-month,57.86,0,Fiber,0
+40,Two year,90.33,3,Fiber,0
+11,Month-to-month,40.53,0,None,0
+47,One year,80.12,1,Fiber,0
+43,Two year,106.72,2,Fiber,1
+63,Month-to-month,92.32,1,Fiber,0
+23,Two year,41.52,1,None,0
+63,Month-to-month,20.0,3,Fiber,1
+47,One year,91.13,0,DSL,0
+18,Month-to-month,82.42,3,DSL,1
+23,One year,55.36,1,Fiber,1
+53,One year,102.02,2,DSL,0
+50,One year,59.89,0,None,0
+46,Two year,72.7,0,None,0
+29,Month-to-month,44.05,3,None,1
+28,Month-to-month,77.98,3,Fiber,1
+40,Two year,59.24,3,Fiber,0
+56,One year,57.41,0,Fiber,0
+18,One year,97.0,2,None,0
+64,One year,75.36,1,Fiber,0
+15,Month-to-month,32.61,1,Fiber,1
+35,Month-to-month,87.29,3,Fiber,1
+22,Month-to-month,90.91,2,Fiber,1
+66,One year,49.2,3,DSL,0
+13,Two year,60.18,2,DSL,0
+10,One year,71.35,1,DSL,0
+49,Two year,63.77,0,Fiber,0
+12,Month-to-month,73.1,1,DSL,0
+71,Month-to-month,86.25,1,None,0
+55,Month-to-month,57.71,3,Fiber,1
+63,Month-to-month,122.02,0,DSL,1
+22,Month-to-month,52.2,0,DSL,1
+54,Month-to-month,56.53,1,Fiber,0
+42,Month-to-month,119.22,3,DSL,1
+31,One year,129.61,1,Fiber,1
+36,One year,70.94,0,Fiber,0
+2,Two year,65.32,1,DSL,0
+11,Two year,43.18,2,DSL,0
+9,Month-to-month,98.57,1,DSL,1
+54,Two year,74.33,0,Fiber,0
+20,One year,48.85,2,Fiber,0
+53,One year,80.15,2,None,1
+51,Two year,104.26,2,Fiber,0
+11,Month-to-month,87.14,5,DSL,1
+24,Month-to-month,125.2,1,Fiber,1
+19,Month-to-month,98.99,0,Fiber,1
+9,Month-to-month,81.01,2,DSL,1
+57,One year,69.18,0,DSL,0
+27,One year,83.75,0,DSL,0
+65,One year,100.43,1,DSL,1
+60,Month-to-month,91.47,2,DSL,0
+62,Month-to-month,96.37,1,None,0
+53,One year,75.57,0,DSL,0
+36,One year,89.16,2,DSL,1
+31,Month-to-month,100.38,2,DSL,1
+27,Month-to-month,65.86,2,DSL,0
+45,Month-to-month,37.6,3,None,0
+32,One year,113.16,1,Fiber,1
+61,One year,84.58,1,DSL,0
+13,Month-to-month,59.01,0,DSL,0
+26,Two year,75.85,3,Fiber,0
+36,Month-to-month,63.82,1,Fiber,0
+20,Month-to-month,27.37,1,DSL,0
+17,Month-to-month,65.41,2,Fiber,1
+40,Two year,34.4,0,None,0
+12,One year,75.07,2,None,0
+56,One year,67.27,2,Fiber,0
+28,Two year,98.34,1,Fiber,0
+54,Month-to-month,67.0,1,DSL,0
+5,Month-to-month,79.35,1,None,0
+56,Month-to-month,62.53,3,DSL,1
+34,One year,60.5,2,DSL,0
+61,Month-to-month,35.07,1,DSL,0
+50,Month-to-month,94.76,1,Fiber,1
+58,One year,74.27,2,DSL,0
+47,Two year,55.43,1,Fiber,0
+8,Two year,75.21,1,Fiber,1
+70,Month-to-month,59.63,1,None,0
+28,Month-to-month,51.9,2,Fiber,0
+63,Two year,76.23,2,DSL,0
+37,Two year,100.38,2,Fiber,1
+45,Month-to-month,63.26,0,Fiber,0
+13,Two year,34.38,1,Fiber,0
+64,One year,54.63,0,DSL,0
+57,Month-to-month,114.93,0,None,0
+32,Month-to-month,49.72,0,None,0
+30,Month-to-month,99.7,3,Fiber,1
+57,Month-to-month,64.03,3,Fiber,0
+12,Month-to-month,88.5,0,DSL,0
+21,One year,67.35,2,DSL,0
+10,Month-to-month,30.57,1,DSL,1
+38,One year,59.7,3,Fiber,1
+27,One year,122.8,2,DSL,1
+70,Month-to-month,66.71,4,DSL,0
+64,One year,84.12,1,Fiber,0
+43,Month-to-month,61.59,4,Fiber,1
+55,One year,66.71,2,DSL,0
+36,Month-to-month,78.06,2,None,0
+31,Two year,81.85,0,Fiber,0
+56,Month-to-month,125.49,1,DSL,0
+26,Two year,69.62,4,Fiber,0
+23,One year,65.51,0,DSL,0
+11,Month-to-month,53.47,2,None,0
+60,One year,37.2,2,DSL,0
+57,Month-to-month,29.78,3,Fiber,0
+2,Month-to-month,86.61,5,Fiber,1
+60,Month-to-month,23.49,1,DSL,0
+17,One year,105.19,4,DSL,1
+64,Month-to-month,91.51,2,None,0
+13,One year,62.66,1,None,0
+12,Month-to-month,41.19,2,Fiber,1
+19,Month-to-month,70.75,1,DSL,0
+67,One year,70.6,3,None,0
+68,Two year,98.23,2,DSL,0
+47,Month-to-month,51.51,1,Fiber,0
+2,Two year,60.62,6,Fiber,1
+44,Month-to-month,68.75,2,DSL,1
+22,One year,63.14,0,None,0
+52,Month-to-month,54.46,2,DSL,0
+41,One year,27.21,1,DSL,0
+63,Month-to-month,29.08,1,DSL,0
+50,One year,53.18,0,Fiber,0
+23,Month-to-month,64.46,2,Fiber,1
+55,Month-to-month,95.04,2,Fiber,1
+18,One year,127.81,1,None,0
+28,Month-to-month,112.93,0,Fiber,1
+17,Two year,79.96,1,Fiber,0
+16,One year,117.04,2,DSL,1
+29,Two year,67.18,0,None,0
+61,Month-to-month,56.92,2,DSL,0
+32,One year,127.91,0,DSL,0
+9,Month-to-month,43.42,0,DSL,1
+54,Month-to-month,59.73,2,DSL,0
+5,Month-to-month,63.52,1,Fiber,0
+40,Month-to-month,106.57,1,Fiber,1
+17,One year,55.23,3,DSL,1
+65,Month-to-month,89.62,1,Fiber,0
+35,Month-to-month,59.92,0,DSL,0
+30,One year,39.52,1,DSL,0
+67,Month-to-month,75.99,2,DSL,0
+33,Month-to-month,74.3,1,Fiber,1
+52,One year,41.21,2,Fiber,0
+31,One year,48.47,0,Fiber,0
+41,One year,50.28,0,None,0
+36,Two year,94.19,0,DSL,0
+38,Two year,81.65,0,Fiber,0
+31,Month-to-month,76.07,0,Fiber,0
+50,Two year,82.37,0,DSL,0
+34,Month-to-month,58.21,3,DSL,1
+45,One year,82.05,0,Fiber,0
+52,Month-to-month,55.0,4,Fiber,1
+24,Month-to-month,36.83,3,Fiber,0
+13,One year,52.56,1,DSL,1
+7,Month-to-month,75.4,4,DSL,1
+43,One year,72.38,1,None,0
+15,Month-to-month,96.57,1,DSL,1
+26,One year,27.94,0,Fiber,0
+56,One year,64.65,1,DSL,0
+33,One year,80.01,0,DSL,0
+46,Month-to-month,46.09,2,None,0
+11,One year,76.38,3,Fiber,0
+57,Month-to-month,59.93,0,None,1
+43,One year,41.92,3,DSL,0
+4,One year,98.18,0,Fiber,1
+34,Month-to-month,35.45,1,DSL,0
+64,One year,95.16,0,None,0
+34,Month-to-month,59.82,3,None,0
+28,Two year,46.67,2,None,0
+2,Two year,48.06,1,DSL,1
+66,Two year,51.74,3,DSL,0
+16,Two year,48.99,4,Fiber,0
+43,Month-to-month,76.9,0,DSL,0
+31,Two year,23.49,4,DSL,0
+39,One year,101.17,0,Fiber,0
+9,Month-to-month,91.05,4,None,1
+59,Month-to-month,104.86,4,Fiber,0
+12,Two year,45.63,2,Fiber,1
+45,One year,20.0,2,DSL,0
+19,Two year,54.6,2,Fiber,0
+48,Month-to-month,66.0,2,DSL,0
+7,Two year,77.77,4,Fiber,1
+12,Two year,57.25,1,Fiber,0
+65,Month-to-month,68.11,2,None,0
+43,Two year,73.94,1,DSL,0
+58,Month-to-month,31.51,2,Fiber,0
+26,Month-to-month,115.34,2,DSL,1
+55,Month-to-month,42.17,0,Fiber,0
+6,One year,76.8,4,Fiber,1
+51,Two year,97.18,3,Fiber,1
+10,Two year,50.68,1,DSL,0
+46,Month-to-month,70.32,1,Fiber,1
+35,One year,111.04,1,DSL,0
+45,One year,63.21,0,Fiber,0
+19,Month-to-month,96.38,3,Fiber,0
+8,Two year,77.54,0,Fiber,0
+55,Month-to-month,75.98,1,Fiber,0
+33,Month-to-month,88.21,1,Fiber,0
+9,Month-to-month,64.49,1,DSL,1
+30,One year,65.04,1,None,0
+1,Two year,94.32,0,Fiber,0
+63,Month-to-month,76.82,2,Fiber,0
+71,One year,82.73,0,Fiber,0
+29,Month-to-month,40.42,3,DSL,1
+23,Two year,70.73,1,None,0
+45,Month-to-month,100.62,1,None,0
+37,Two year,92.8,1,DSL,0
+54,One year,78.93,3,DSL,0
+15,One year,57.41,2,Fiber,1
+27,One year,55.04,1,Fiber,0
+15,Month-to-month,81.3,2,Fiber,1
+68,Month-to-month,105.8,0,DSL,0
+29,Month-to-month,71.44,0,None,0
+46,Month-to-month,102.96,3,DSL,1
+57,Month-to-month,62.89,2,Fiber,0
+44,Month-to-month,100.38,1,Fiber,0
+3,One year,45.41,1,None,0
+71,One year,75.05,4,DSL,0
+60,One year,43.72,3,Fiber,0
+22,Month-to-month,86.87,2,DSL,1
+71,Two year,84.69,2,Fiber,0
+64,Two year,46.67,1,Fiber,0
+40,Month-to-month,51.78,0,Fiber,1
+31,One year,59.32,3,None,0
+26,Two year,33.2,0,DSL,0
+19,Month-to-month,47.25,2,DSL,0
+17,One year,48.79,0,Fiber,1
+9,One year,89.92,1,DSL,1
+13,One year,104.94,1,DSL,0
+70,One year,59.29,3,DSL,0
+23,One year,63.19,2,Fiber,0
+16,Month-to-month,75.72,1,DSL,0
+61,Two year,57.35,2,Fiber,0
+43,One year,63.43,1,Fiber,0
+1,Month-to-month,91.29,1,DSL,1
+18,One year,76.13,0,Fiber,0
+56,One year,68.26,1,DSL,0
+20,Two year,56.08,1,None,0
+48,One year,107.12,1,Fiber,0
+42,Month-to-month,55.05,4,DSL,0
+2,Month-to-month,73.41,1,Fiber,1
+10,Month-to-month,44.59,0,DSL,0
+5,Month-to-month,55.53,0,DSL,0
+59,One year,72.74,0,DSL,0
+53,Two year,60.52,2,DSL,0
+10,One year,83.7,1,DSL,0
+48,Month-to-month,72.08,0,Fiber,0
+12,Month-to-month,35.84,2,Fiber,1
+23,Two year,20.0,1,DSL,0
+49,Month-to-month,95.23,2,Fiber,0
+62,One year,55.8,0,DSL,0
+22,Two year,107.31,2,Fiber,1
+15,Two year,70.72,2,DSL,0
+2,One year,51.28,4,None,0
+31,Two year,84.3,0,None,0
+41,Month-to-month,63.59,2,None,1
+9,Two year,70.67,0,Fiber,0
+48,One year,47.16,2,None,0
+46,Month-to-month,86.29,1,DSL,1
+12,Two year,97.7,1,Fiber,0
+7,Month-to-month,57.24,0,Fiber,0
+14,Two year,114.89,4,None,0
+13,Month-to-month,56.15,0,None,0
+13,One year,76.57,1,DSL,0
+55,Month-to-month,29.51,1,DSL,0
+17,Month-to-month,22.33,1,Fiber,1
+36,Month-to-month,122.82,1,DSL,0
+55,Two year,105.91,0,Fiber,0
+47,Month-to-month,99.01,2,Fiber,1
+30,One year,27.95,1,Fiber,1
+53,Two year,75.99,0,Fiber,0
+2,Month-to-month,80.82,0,DSL,1
+44,One year,72.32,0,Fiber,0
+25,Month-to-month,77.76,2,DSL,1
+15,One year,47.39,3,Fiber,1
+13,Two year,66.33,1,DSL,0
+50,Month-to-month,41.87,2,Fiber,0
+69,Two year,61.6,0,Fiber,0
+9,Month-to-month,79.6,2,DSL,1
+22,Month-to-month,50.79,1,DSL,0
+20,Two year,63.4,4,DSL,0
+35,Month-to-month,59.55,1,DSL,0
+32,Month-to-month,70.68,2,DSL,1
+48,Month-to-month,93.29,0,DSL,0
+9,Two year,76.2,3,DSL,0
+36,Two year,80.16,0,Fiber,0
+8,Month-to-month,34.34,3,Fiber,1
+58,Month-to-month,61.23,0,Fiber,0
+47,One year,90.71,4,DSL,1
+63,Two year,48.79,2,DSL,0
+53,Month-to-month,59.46,1,DSL,0
+49,One year,46.08,0,DSL,0
+27,Two year,103.58,2,Fiber,0
+60,Month-to-month,58.98,1,None,0
+28,Month-to-month,52.06,4,Fiber,1
+18,Two year,85.68,4,DSL,1
+15,Month-to-month,97.71,4,None,1
+37,Month-to-month,82.6,3,DSL,0
+38,Two year,94.77,1,DSL,0
+18,Month-to-month,75.52,0,None,0
+42,One year,67.03,1,DSL,1
+15,Month-to-month,59.24,0,DSL,0
+67,One year,57.55,5,DSL,1
+3,Month-to-month,55.33,1,DSL,0
+3,One year,79.41,2,Fiber,0
+24,Month-to-month,67.4,1,DSL,0
+65,Two year,72.4,0,Fiber,0
+15,Month-to-month,85.33,2,DSL,0
+71,Two year,68.86,3,DSL,0
+24,Month-to-month,36.02,1,Fiber,0
+25,One year,50.45,1,None,0
+8,Month-to-month,42.26,0,Fiber,0
+52,One year,22.59,2,Fiber,0
+62,One year,72.81,0,Fiber,0
+59,Month-to-month,40.26,4,Fiber,0
+11,Month-to-month,38.16,2,Fiber,1
+47,Two year,43.29,0,Fiber,0
+32,Month-to-month,91.98,3,DSL,0
+21,Month-to-month,62.42,2,DSL,1
+55,Two year,95.13,4,DSL,0
+45,Month-to-month,67.93,2,DSL,1
+62,Month-to-month,59.28,2,DSL,0
+63,Month-to-month,84.28,1,DSL,0
+61,Month-to-month,85.06,1,DSL,0
+8,Two year,73.03,4,DSL,0
+44,One year,44.26,2,Fiber,0
+35,One year,58.74,1,None,0
+13,Month-to-month,40.64,0,Fiber,1
+2,Two year,63.7,2,DSL,1
+15,Two year,72.47,1,DSL,0
+60,Month-to-month,107.17,1,DSL,1
+49,One year,105.41,1,DSL,0
+56,Two year,87.03,0,None,1
+64,One year,93.96,1,DSL,0
+4,Two year,75.87,2,None,0
+29,Month-to-month,139.34,0,DSL,1
+53,One year,108.26,1,Fiber,0
+53,Month-to-month,136.19,2,DSL,1
+50,Month-to-month,79.63,0,None,0
+10,One year,80.41,2,Fiber,1
+9,Month-to-month,96.38,2,None,1
+31,One year,74.8,2,Fiber,0
+38,One year,77.85,2,Fiber,1
+23,One year,45.41,1,Fiber,0
+49,Month-to-month,93.56,2,None,0
+16,Month-to-month,73.45,0,DSL,0
+24,Two year,90.29,2,Fiber,0
+8,One year,64.55,1,Fiber,0
+36,Month-to-month,25.68,4,None,0
+53,Month-to-month,82.58,0,Fiber,0
+70,Month-to-month,99.16,2,DSL,0
+18,Month-to-month,38.07,0,DSL,0
+46,Two year,45.79,2,DSL,0
+4,Month-to-month,62.52,1,Fiber,1
+36,Two year,63.86,2,Fiber,0
+63,One year,27.55,3,DSL,0
+5,One year,113.92,3,Fiber,0
+28,One year,95.29,1,None,0
+9,One year,54.62,0,Fiber,1
+38,Month-to-month,24.74,1,Fiber,1
+61,Month-to-month,79.08,1,Fiber,1
+34,Month-to-month,119.6,2,Fiber,0
+53,Month-to-month,90.72,0,None,0
+22,Two year,98.87,5,Fiber,1
+60,Two year,46.48,0,Fiber,0
+17,One year,75.82,0,DSL,1
+42,Month-to-month,32.52,0,Fiber,0
+26,One year,119.47,0,DSL,1
+41,One year,84.24,0,DSL,0
+20,Month-to-month,20.0,3,Fiber,1
+38,Month-to-month,23.81,0,DSL,0
+20,One year,81.99,3,None,0
+53,Month-to-month,73.44,1,Fiber,0
+17,Month-to-month,62.23,1,DSL,1
+24,Month-to-month,85.39,1,Fiber,0
+2,Month-to-month,120.18,2,DSL,1
+36,One year,79.14,1,Fiber,1
+1,Month-to-month,24.89,2,DSL,1
+34,Two year,66.01,2,Fiber,0
+61,Two year,37.21,0,DSL,0
+47,One year,49.87,0,Fiber,0
+38,One year,78.1,0,Fiber,0
+16,Month-to-month,65.69,1,Fiber,1
+62,Month-to-month,43.32,2,DSL,0
+2,Two year,69.25,3,Fiber,0
+14,Month-to-month,49.5,1,Fiber,1
+7,One year,83.13,2,Fiber,1
+26,One year,63.81,2,None,0
+13,Month-to-month,79.63,0,Fiber,0
+11,Month-to-month,63.16,1,DSL,1
+61,One year,88.54,1,Fiber,0
+39,Two year,66.43,2,Fiber,1
+51,Month-to-month,69.5,4,DSL,0
+38,Month-to-month,55.68,2,Fiber,0
+54,One year,73.35,2,DSL,0
+54,One year,25.46,1,None,0
+32,Month-to-month,136.45,1,DSL,1
+60,One year,52.76,1,None,0
+8,One year,72.24,0,Fiber,0
+67,Two year,57.9,1,DSL,1
+34,One year,57.55,2,Fiber,0
+12,One year,79.8,0,Fiber,0
+62,Month-to-month,56.97,3,Fiber,0
+48,Month-to-month,59.02,0,DSL,0
+37,Two year,35.27,2,DSL,0
+20,Month-to-month,46.62,0,Fiber,0
+45,Month-to-month,40.48,2,DSL,0
+58,Two year,114.74,0,None,0
+27,Month-to-month,36.34,1,None,1
+11,One year,42.85,2,Fiber,1
+11,Month-to-month,74.5,2,Fiber,1
+57,One year,105.37,0,Fiber,0
+45,Two year,27.33,1,Fiber,0
+18,Two year,30.94,3,DSL,0
+35,One year,72.77,0,None,0
+12,Month-to-month,78.08,3,Fiber,1
+25,Month-to-month,34.25,0,DSL,1
+58,Month-to-month,24.61,2,None,0
+19,Month-to-month,45.6,1,None,0
+69,One year,88.29,0,DSL,0
+50,Month-to-month,68.52,2,Fiber,0
+4,Two year,88.22,2,DSL,0
+23,Month-to-month,66.91,2,DSL,1
+23,One year,68.75,1,Fiber,0
+41,Month-to-month,84.92,2,Fiber,0
+71,One year,66.6,4,None,0
+19,One year,75.45,1,DSL,0
+13,Month-to-month,46.76,0,Fiber,0
+54,Two year,54.54,1,None,0
+45,One year,81.25,0,DSL,0
+27,One year,63.53,1,DSL,0
+50,One year,50.84,2,DSL,0
+34,Month-to-month,85.96,0,Fiber,0
+63,Two year,83.18,2,Fiber,0
+66,Month-to-month,69.33,1,Fiber,0
+23,Month-to-month,50.53,1,DSL,1
+52,One year,91.92,1,DSL,0
+36,Two year,131.92,1,DSL,1
+53,Two year,48.94,1,DSL,0
+27,One year,30.96,1,Fiber,1
+25,Month-to-month,49.99,3,DSL,1
+2,One year,46.15,1,None,1
+60,One year,37.86,2,Fiber,0
+37,Two year,39.9,0,DSL,0
+28,Two year,90.65,2,Fiber,0
+39,One year,90.94,3,Fiber,1
+71,Two year,106.45,0,Fiber,0
+59,One year,88.1,0,Fiber,0
+64,Two year,57.5,4,Fiber,0
+27,One year,96.54,0,DSL,0
+47,Month-to-month,54.13,2,Fiber,0
+38,One year,60.73,1,DSL,0
+60,One year,40.09,1,None,0
+52,Month-to-month,100.07,3,Fiber,1
+39,Month-to-month,94.66,3,Fiber,0
+35,Month-to-month,57.8,1,None,0
+53,One year,61.62,0,DSL,0
+36,Month-to-month,70.26,4,Fiber,1
+9,Month-to-month,74.39,1,Fiber,0
+4,Two year,90.48,1,Fiber,1
+71,Two year,71.02,1,Fiber,0
+19,Two year,79.36,2,Fiber,0
+57,Two year,31.85,1,DSL,0
+9,One year,61.8,3,DSL,0
+11,One year,24.51,2,Fiber,1
+3,One year,113.89,1,DSL,1
+18,One year,104.19,2,DSL,0
+70,Month-to-month,87.2,1,Fiber,0
+41,Month-to-month,97.08,2,None,0
+1,One year,119.4,1,DSL,1
+55,One year,92.78,1,Fiber,0
+67,Two year,29.49,1,DSL,0
+11,Month-to-month,64.12,1,Fiber,1
+40,Month-to-month,20.0,1,Fiber,0
+69,Month-to-month,48.91,1,DSL,0
+24,Month-to-month,38.17,2,Fiber,1
+25,Month-to-month,69.04,2,Fiber,1
+44,One year,78.98,2,DSL,0
+71,Two year,46.04,2,DSL,0
+66,Month-to-month,62.15,1,None,0
+54,Month-to-month,76.2,3,DSL,1
+21,One year,65.28,2,Fiber,1
+35,Month-to-month,64.73,1,Fiber,0
+13,Month-to-month,20.0,1,Fiber,0
+26,Two year,58.16,0,Fiber,0
+68,Month-to-month,88.98,3,Fiber,1
+7,Month-to-month,75.62,4,Fiber,1
+10,One year,32.1,1,DSL,1
+7,One year,62.33,2,DSL,0
+15,Two year,75.79,1,Fiber,1
+45,One year,44.79,2,Fiber,0
+27,Month-to-month,85.99,1,DSL,1
+55,Month-to-month,49.09,1,Fiber,0
+43,One year,60.85,0,Fiber,0
+65,Month-to-month,66.39,0,DSL,0
+23,Month-to-month,124.77,2,DSL,1
+26,Month-to-month,61.09,2,None,0
+3,Month-to-month,54.83,0,Fiber,1
+67,Month-to-month,86.99,2,DSL,1
+60,Month-to-month,57.32,2,None,0
+22,Month-to-month,73.92,0,Fiber,1
+17,One year,20.0,2,Fiber,0
+67,Month-to-month,76.54,2,Fiber,0
+37,Two year,68.6,1,DSL,0
+66,Month-to-month,36.83,1,None,0
+23,Month-to-month,103.0,1,DSL,0
+12,Two year,63.12,2,DSL,0
+42,One year,64.18,3,DSL,1
+62,Two year,36.23,0,DSL,0
+8,Month-to-month,28.44,0,Fiber,1
+50,Two year,54.87,1,None,1
+3,One year,31.0,1,Fiber,1
+50,Month-to-month,81.33,1,Fiber,0
+63,Month-to-month,90.79,3,DSL,0
+60,Month-to-month,53.19,2,DSL,0
+44,Month-to-month,28.83,3,DSL,0
+39,Month-to-month,59.2,3,Fiber,0
+10,Month-to-month,42.54,1,DSL,0
+36,Month-to-month,73.21,3,Fiber,1
+66,Month-to-month,73.53,0,Fiber,0
+27,Month-to-month,58.38,3,DSL,1
+20,Month-to-month,70.86,0,Fiber,0
+62,Month-to-month,95.04,0,Fiber,0
+38,Month-to-month,111.61,2,Fiber,1
+64,Month-to-month,55.97,4,Fiber,0
+3,One year,87.07,2,None,0
+12,Month-to-month,63.07,2,Fiber,1
+49,Two year,42.57,1,Fiber,0
+55,Two year,101.04,0,None,0
+70,One year,78.81,0,Fiber,0
+20,Month-to-month,72.51,1,DSL,1
+19,Month-to-month,77.85,2,DSL,1
+14,Month-to-month,64.92,0,None,0
+53,Two year,42.66,4,DSL,0
+15,Two year,113.36,0,Fiber,0
+65,One year,91.47,1,DSL,0
+41,Two year,75.56,0,Fiber,0
+48,Month-to-month,93.11,0,DSL,0
+20,Month-to-month,101.11,2,None,0
+52,Month-to-month,63.98,0,DSL,0
+18,Month-to-month,83.65,1,DSL,1
+13,One year,60.86,0,DSL,0
+7,One year,85.08,3,DSL,0
+11,Two year,62.61,0,None,1
+24,Month-to-month,129.82,0,Fiber,1
+8,Month-to-month,60.04,2,Fiber,1
+55,Month-to-month,81.86,1,None,0
+25,Month-to-month,80.54,0,Fiber,0
+2,Month-to-month,60.59,0,Fiber,1
+64,Month-to-month,92.37,1,Fiber,0
+35,Two year,66.87,2,DSL,1
+47,Month-to-month,58.66,2,DSL,0
+43,Month-to-month,69.0,3,Fiber,0
+57,Month-to-month,50.19,2,Fiber,0
+4,Month-to-month,98.87,1,Fiber,1
+26,Month-to-month,84.59,1,DSL,0
+21,One year,93.51,1,Fiber,1
+41,Month-to-month,35.19,3,DSL,0
+65,Month-to-month,75.73,3,DSL,0
+1,Month-to-month,49.74,0,DSL,0
+71,Month-to-month,71.12,0,Fiber,0
+34,Two year,100.81,4,Fiber,0
+61,Month-to-month,75.38,3,Fiber,1
+68,Month-to-month,64.57,3,Fiber,0
+13,Two year,96.96,0,None,0
+17,Month-to-month,94.23,0,None,1
+55,Month-to-month,115.17,1,DSL,0
+30,Month-to-month,22.45,0,DSL,1
+33,One year,77.15,2,DSL,0
+23,Month-to-month,58.55,1,Fiber,0
+13,Month-to-month,47.1,2,Fiber,1
+60,One year,71.84,2,Fiber,0
+35,One year,39.9,3,DSL,0
+1,Month-to-month,20.0,1,Fiber,1
+66,One year,46.4,0,DSL,0
+9,Two year,62.43,1,Fiber,0
+63,Month-to-month,115.63,0,Fiber,1
+51,Month-to-month,50.93,1,Fiber,0
+28,One year,39.75,2,None,0
+29,Month-to-month,20.0,0,DSL,1
+5,Month-to-month,60.18,1,Fiber,1
+28,Two year,62.96,1,Fiber,0
+64,Month-to-month,72.67,0,Fiber,0
+63,One year,32.82,1,None,0
+71,Month-to-month,49.91,1,DSL,0
+48,One year,20.0,0,Fiber,0
+37,Month-to-month,73.17,0,Fiber,0
+58,Two year,29.74,3,Fiber,0
+16,Month-to-month,20.0,3,DSL,1
+64,Month-to-month,97.97,1,Fiber,0
+39,One year,81.6,4,None,0
+32,Two year,77.75,1,DSL,0
+50,Month-to-month,77.73,0,Fiber,1
+42,Two year,43.09,0,DSL,0
+35,One year,95.81,1,None,0
+64,Two year,42.77,1,None,0
+26,Month-to-month,116.76,3,Fiber,1
+61,Two year,74.62,2,Fiber,0
+18,One year,22.87,1,DSL,0
+30,Two year,90.7,1,Fiber,0
+22,Month-to-month,118.31,3,Fiber,0
+14,One year,62.62,1,None,0
+4,Two year,95.64,1,DSL,0
+41,One year,63.69,2,Fiber,0
+19,Month-to-month,53.29,6,Fiber,1
+71,Month-to-month,20.0,3,None,0
+68,Two year,99.9,1,Fiber,0
+23,One year,57.87,2,Fiber,1
+1,Month-to-month,78.5,1,None,1
+53,Month-to-month,40.66,5,Fiber,1
+52,One year,46.28,0,Fiber,0
+26,Month-to-month,96.95,3,Fiber,1
+57,Month-to-month,59.35,2,Fiber,0
+9,One year,58.98,2,DSL,0
+29,Month-to-month,37.5,1,None,0
+15,Month-to-month,74.27,1,Fiber,0
+43,Two year,88.5,2,Fiber,0
+5,Month-to-month,57.51,1,None,0
+16,Month-to-month,64.34,4,Fiber,1
+12,Two year,38.5,0,Fiber,0
+48,One year,104.13,0,Fiber,0
+30,Month-to-month,53.57,5,None,1
+51,Two year,65.16,3,DSL,0
+10,Month-to-month,111.21,1,None,1
+53,Month-to-month,63.39,2,Fiber,1
+42,Two year,30.21,1,Fiber,0
+35,One year,45.88,3,None,0
+28,Month-to-month,60.1,6,Fiber,1
+69,One year,113.74,1,Fiber,0
+46,Month-to-month,74.7,0,Fiber,0
+62,Month-to-month,63.47,3,DSL,0
+18,One year,89.9,2,Fiber,1
+41,Two year,101.83,2,Fiber,1
+50,Month-to-month,50.12,1,Fiber,0
+49,Month-to-month,105.11,2,DSL,0
+32,Month-to-month,90.7,1,None,0
+20,Month-to-month,80.44,2,Fiber,1
+24,One year,20.0,1,Fiber,1
+67,One year,74.11,0,Fiber,0
+18,One year,104.2,1,None,0
+46,Two year,62.33,2,Fiber,0
+49,One year,127.23,1,Fiber,0
+64,One year,71.08,0,Fiber,0
+30,One year,43.69,4,DSL,0
+21,One year,84.16,2,Fiber,1
+6,One year,76.65,1,DSL,0
+70,Two year,90.21,0,Fiber,0
+32,Month-to-month,63.69,3,DSL,1
+8,One year,102.04,2,DSL,0
+5,Month-to-month,55.31,1,DSL,0
+38,Month-to-month,72.62,1,None,0
+34,Two year,37.93,2,Fiber,0
+8,Month-to-month,49.19,2,DSL,1
+63,One year,74.44,3,Fiber,0
+14,Month-to-month,52.8,1,None,1
+27,Month-to-month,58.01,2,Fiber,1
+55,Month-to-month,64.14,4,Fiber,0
+32,One year,75.73,3,Fiber,0
+5,Two year,88.66,3,None,0
+48,One year,88.72,1,DSL,0
+28,One year,95.17,1,DSL,0
+53,One year,74.54,1,DSL,0
+14,Month-to-month,55.64,0,None,0
+43,One year,29.39,2,DSL,0
+61,Month-to-month,60.63,1,Fiber,0
+17,Month-to-month,49.32,1,Fiber,0
+6,Month-to-month,23.59,0,Fiber,0
+35,Two year,111.0,3,Fiber,1
+24,One year,22.98,0,DSL,0
+45,One year,78.4,3,Fiber,0
+61,Month-to-month,83.45,1,Fiber,0
+66,Two year,63.51,1,Fiber,0
+49,Month-to-month,134.77,2,DSL,1
+67,One year,69.95,0,DSL,0
+50,One year,50.07,1,DSL,0
+67,One year,113.94,1,DSL,0
+71,Month-to-month,49.21,1,DSL,0
+14,Month-to-month,33.15,4,Fiber,1
+2,Month-to-month,44.01,4,None,1
+1,Month-to-month,53.2,2,DSL,1
+48,One year,70.59,0,Fiber,0
+26,Month-to-month,77.98,0,DSL,0
+53,Month-to-month,30.94,2,Fiber,0
+62,Month-to-month,78.3,2,DSL,1
+54,Month-to-month,125.96,0,Fiber,1
+29,One year,51.36,2,Fiber,0
+51,Month-to-month,66.1,0,Fiber,0
+50,Month-to-month,87.06,2,DSL,0
+6,One year,99.96,0,Fiber,0
+4,Two year,52.52,1,Fiber,0
+6,Month-to-month,45.06,3,Fiber,1
+38,Month-to-month,43.88,2,Fiber,1
+55,Month-to-month,97.23,2,Fiber,1
+59,One year,92.26,1,None,0
+44,Two year,20.0,1,DSL,0
+68,Month-to-month,20.0,1,DSL,0
+19,Month-to-month,38.07,1,DSL,1
+18,Month-to-month,31.4,2,Fiber,1
+1,Month-to-month,79.82,0,Fiber,0
+10,One year,75.01,2,DSL,0
+38,One year,119.13,0,DSL,0
+56,One year,89.59,5,Fiber,0
+7,Month-to-month,72.54,0,Fiber,1
+60,Month-to-month,99.38,1,None,0
+54,Two year,46.81,4,DSL,0
+10,Month-to-month,33.99,3,Fiber,0
+25,Month-to-month,70.28,0,Fiber,0
+46,Month-to-month,93.27,2,None,0
+58,Two year,28.36,5,Fiber,0
+59,Month-to-month,92.15,2,Fiber,0
+7,One year,91.26,2,DSL,0
+5,One year,56.74,2,DSL,0
+36,Two year,73.74,1,Fiber,1
+17,Month-to-month,62.5,3,DSL,1
+8,Month-to-month,71.51,0,Fiber,1
+33,Month-to-month,89.94,1,Fiber,0
+56,Month-to-month,49.06,0,DSL,0
+39,Month-to-month,95.85,0,Fiber,0
+40,Two year,91.54,1,DSL,1
+44,One year,92.48,0,Fiber,0
+17,Month-to-month,20.0,0,Fiber,0
+47,Month-to-month,22.18,2,None,0
+69,Month-to-month,87.02,2,DSL,1
+7,One year,54.56,2,Fiber,1
+49,Two year,51.91,1,None,0
+30,Month-to-month,50.03,1,Fiber,1
+24,One year,35.36,0,Fiber,1
+11,Month-to-month,62.16,1,DSL,0
+61,Two year,51.09,4,Fiber,0
+32,Month-to-month,52.79,3,Fiber,1
+27,One year,81.6,0,DSL,0
+69,Month-to-month,39.41,0,Fiber,0
+67,Month-to-month,98.0,3,DSL,0
+7,Two year,20.0,2,Fiber,0
+22,One year,133.13,1,DSL,1
+21,Month-to-month,34.88,2,Fiber,1
+70,Two year,84.25,2,Fiber,0
+2,Month-to-month,92.63,5,Fiber,1
+5,One year,69.33,2,Fiber,1
+60,Two year,88.35,1,DSL,0
+53,One year,66.68,2,Fiber,0
+30,Month-to-month,24.65,3,DSL,0
+21,Month-to-month,78.2,0,Fiber,0
+1,One year,98.52,2,Fiber,0
+31,Month-to-month,55.4,0,DSL,0
+40,Month-to-month,26.26,2,DSL,0
+46,Month-to-month,54.11,1,DSL,1
+25,Month-to-month,77.7,2,DSL,1
+4,Month-to-month,77.11,2,DSL,0
+19,Month-to-month,97.54,2,DSL,1
+16,Month-to-month,83.62,1,Fiber,0
+69,Month-to-month,82.33,3,DSL,1
+8,Month-to-month,20.0,1,Fiber,1
+59,One year,126.13,2,None,0
+53,One year,70.68,3,Fiber,0
+34,Two year,91.39,1,None,0
+16,Month-to-month,60.62,0,Fiber,0
+8,One year,65.57,2,None,0
+36,Month-to-month,70.96,2,DSL,1
+56,Month-to-month,109.55,1,DSL,0
+24,Month-to-month,108.07,1,Fiber,1
+56,One year,85.2,1,None,0
+17,One year,120.03,1,Fiber,0
+22,Two year,59.42,2,Fiber,0
+67,One year,82.69,0,Fiber,0
+42,Month-to-month,57.89,1,None,0
+37,One year,102.52,0,None,0
+40,Month-to-month,70.46,2,Fiber,0
+47,One year,94.47,0,DSL,0
+41,One year,113.49,1,DSL,1
+51,Month-to-month,20.0,1,DSL,0
+17,One year,124.92,1,Fiber,1
+59,Month-to-month,77.71,2,Fiber,0
+1,Month-to-month,61.45,1,DSL,1
+19,Month-to-month,20.72,0,Fiber,0
+23,Month-to-month,61.89,1,Fiber,1
+6,One year,20.0,0,DSL,0
+58,Month-to-month,71.87,1,Fiber,0
+34,One year,65.29,0,Fiber,1
+52,Two year,116.19,2,Fiber,0
+13,Two year,61.29,2,DSL,1
+71,One year,97.04,0,Fiber,0
+2,Month-to-month,99.45,1,None,0
+46,Month-to-month,122.39,1,Fiber,1
+66,Two year,63.34,1,DSL,0
+62,Two year,89.13,0,Fiber,0
+45,Two year,30.85,3,Fiber,0
+70,Month-to-month,41.34,1,DSL,0
+30,Month-to-month,62.71,0,DSL,1
+26,Month-to-month,69.12,3,None,1
+10,One year,38.64,1,Fiber,0
+50,Two year,59.18,1,None,0
+55,One year,87.67,4,Fiber,0
+5,Month-to-month,58.06,1,DSL,1
+38,One year,65.79,2,Fiber,1
+45,Month-to-month,46.97,0,None,0
+13,One year,105.14,1,DSL,1
+37,Month-to-month,115.33,2,Fiber,1
+70,Month-to-month,75.03,1,DSL,0
+57,Month-to-month,66.86,0,None,0
+68,Month-to-month,112.44,3,DSL,0
+38,Month-to-month,82.06,1,DSL,1
+66,Two year,52.65,3,DSL,0
+69,One year,35.26,2,Fiber,0
+59,Month-to-month,54.72,3,Fiber,0
+32,Two year,126.06,2,Fiber,0
+38,Month-to-month,54.63,0,Fiber,1
+33,Month-to-month,140.0,0,None,0
+22,Two year,69.79,2,DSL,0
+41,Two year,64.3,5,None,0
+47,One year,103.76,4,Fiber,0
+60,Month-to-month,63.57,2,DSL,0
+11,One year,79.57,2,DSL,1
+37,Month-to-month,43.21,0,None,1
+44,Month-to-month,37.96,2,DSL,0
+44,Two year,50.95,3,Fiber,0
+5,Month-to-month,75.58,2,DSL,1
+53,Month-to-month,52.84,4,DSL,0
+1,Month-to-month,20.0,1,DSL,1
+46,One year,82.1,0,DSL,0
+51,One year,65.67,1,DSL,0
+22,Month-to-month,62.73,0,Fiber,1
+25,Month-to-month,54.17,4,Fiber,1
+20,Two year,20.0,1,Fiber,0
+50,Month-to-month,110.67,4,None,1
+15,Month-to-month,57.59,1,Fiber,0
+56,One year,83.43,3,DSL,0
+22,Month-to-month,105.64,2,DSL,1
+60,One year,98.88,0,None,0
+69,Month-to-month,75.12,1,Fiber,1
+44,Month-to-month,70.17,3,None,1
+2,One year,77.79,1,Fiber,0
+61,One year,93.2,4,Fiber,1
+54,Month-to-month,84.79,0,DSL,0
+47,Month-to-month,58.47,4,Fiber,0
+65,Two year,81.49,0,Fiber,0
+66,Month-to-month,79.64,2,DSL,0
+32,Month-to-month,87.77,2,DSL,1
+64,Month-to-month,75.21,1,DSL,0
+37,Month-to-month,105.1,4,None,1
+4,Month-to-month,75.12,1,Fiber,1
+37,Two year,92.75,0,DSL,0
+20,Month-to-month,71.08,0,Fiber,0
+53,Two year,55.22,0,Fiber,0
+28,Month-to-month,45.69,0,Fiber,0
+53,Month-to-month,65.88,0,Fiber,0
+18,Month-to-month,83.71,1,DSL,1
+60,One year,102.49,1,Fiber,0
+13,One year,67.66,2,Fiber,1
+15,Month-to-month,56.63,1,Fiber,1
+63,Month-to-month,56.93,3,Fiber,0
+53,Two year,103.07,0,DSL,0
+2,One year,72.69,1,DSL,1
+32,One year,57.13,1,Fiber,0
+13,Two year,88.96,1,Fiber,1
+63,Month-to-month,36.09,1,Fiber,0
+54,Month-to-month,72.96,1,DSL,0
+55,Two year,68.87,1,Fiber,0
+16,Month-to-month,66.53,2,None,0
+52,Month-to-month,40.38,2,DSL,1
+19,Two year,95.15,0,Fiber,0
+44,Two year,113.12,1,DSL,0
+69,Two year,36.02,1,DSL,0
+57,One year,73.06,0,Fiber,0
+55,Month-to-month,86.52,1,None,0
+12,One year,127.87,3,DSL,1
+32,Month-to-month,59.31,1,DSL,0
+41,Month-to-month,45.66,1,Fiber,0
+10,Month-to-month,69.87,1,None,0
+45,One year,121.62,3,Fiber,1
+20,Two year,71.77,0,Fiber,0
+71,One year,76.77,1,Fiber,0
+70,Month-to-month,115.5,1,Fiber,0
+38,One year,20.0,2,Fiber,0
+57,Month-to-month,20.0,2,DSL,0
+68,Two year,93.25,2,Fiber,0
+5,Month-to-month,89.85,4,Fiber,1
+14,Month-to-month,34.45,1,DSL,1
+51,Month-to-month,83.26,2,DSL,1
+14,Month-to-month,71.05,1,DSL,1
+27,Month-to-month,75.56,2,DSL,0
+64,Month-to-month,49.37,1,Fiber,0
+52,Month-to-month,58.38,1,DSL,0
+33,One year,47.51,0,Fiber,0
+21,Two year,71.3,1,DSL,0
+30,Two year,64.07,5,DSL,0
+10,One year,113.13,0,Fiber,0
+61,Month-to-month,86.09,2,DSL,0
+2,Month-to-month,29.65,0,Fiber,1
+10,One year,80.65,1,Fiber,1
+21,Month-to-month,106.71,0,None,0
+29,Month-to-month,77.21,1,Fiber,0
+62,One year,97.84,2,Fiber,0
+54,Month-to-month,69.12,0,Fiber,0
+64,Two year,88.06,3,Fiber,0
+49,One year,46.03,2,DSL,0
+49,Month-to-month,90.16,1,DSL,0
+16,Two year,34.66,1,Fiber,0
+54,Month-to-month,103.12,1,DSL,0
+31,Month-to-month,31.2,1,None,0
+14,Month-to-month,20.0,1,None,1
+60,Two year,83.6,0,Fiber,0
+26,Month-to-month,65.57,4,None,1
+69,One year,72.92,2,DSL,1
+64,Two year,80.96,1,Fiber,0
+59,Month-to-month,69.3,1,Fiber,0
+71,One year,47.31,2,Fiber,0
+21,One year,75.41,4,Fiber,1
+32,Month-to-month,78.91,4,Fiber,1
+14,Month-to-month,82.63,2,Fiber,1
+56,Two year,120.92,1,Fiber,0
+29,Month-to-month,51.16,3,DSL,0
+67,Month-to-month,71.72,4,Fiber,1
+12,One year,84.35,3,DSL,1
+71,Month-to-month,58.54,3,DSL,1
+14,Two year,39.27,2,None,0
+21,Month-to-month,55.45,2,None,1
+69,Two year,97.29,3,DSL,0
+47,Two year,63.09,2,Fiber,0
+34,Two year,85.69,0,DSL,0
+28,Two year,51.17,4,DSL,1
+21,One year,81.44,0,None,0
+34,Month-to-month,52.68,0,DSL,1
+16,One year,48.4,1,None,1
+33,One year,72.88,1,Fiber,0
+41,Month-to-month,71.33,0,None,0
+20,One year,107.78,1,Fiber,0
+26,Month-to-month,28.34,0,Fiber,0
+2,Month-to-month,83.05,1,Fiber,0
+64,Month-to-month,111.32,1,DSL,0
+55,Month-to-month,104.92,1,DSL,0
+71,Two year,60.16,1,Fiber,0
+50,One year,52.52,2,DSL,0
+71,Month-to-month,57.31,1,None,0
+60,One year,77.71,2,DSL,0
+14,Two year,74.85,2,Fiber,0
+11,One year,78.96,2,Fiber,1
+47,One year,85.35,2,Fiber,0
+17,Month-to-month,42.56,1,DSL,1
+54,One year,41.07,2,DSL,0
+43,Month-to-month,38.55,3,DSL,0
+70,Two year,35.58,1,Fiber,0
+67,One year,67.45,0,DSL,0
+60,Month-to-month,77.98,1,DSL,1
+34,Two year,134.93,1,Fiber,0
+50,One year,83.68,2,DSL,0
+15,Month-to-month,70.44,0,Fiber,0
+66,Month-to-month,106.39,2,None,1
+43,Month-to-month,51.17,1,Fiber,0
+44,One year,78.7,0,Fiber,1
+68,Month-to-month,94.97,1,DSL,0
+33,Month-to-month,90.17,1,None,0
+62,One year,80.36,2,None,0
+53,Month-to-month,61.06,1,DSL,0
+64,Month-to-month,38.16,1,DSL,0
+10,Month-to-month,66.07,5,Fiber,1
+30,Month-to-month,54.73,1,Fiber,0
+43,One year,87.66,3,Fiber,0
+19,Month-to-month,66.5,0,Fiber,1
+27,Two year,84.4,0,Fiber,0
+62,Month-to-month,28.74,1,DSL,0
+63,Month-to-month,94.95,1,Fiber,0
+56,Month-to-month,48.14,0,DSL,0
+17,Two year,29.95,0,DSL,0
+61,One year,34.72,1,None,0
+7,Month-to-month,53.9,4,DSL,1
+28,Month-to-month,98.8,3,DSL,0
+7,Month-to-month,88.28,3,DSL,1
+21,One year,39.92,1,DSL,0
+56,One year,72.22,0,DSL,0
+18,One year,67.31,3,DSL,1
+35,Month-to-month,29.81,2,Fiber,1
+62,Month-to-month,44.6,1,DSL,0
+20,One year,20.0,3,Fiber,0
+66,Month-to-month,47.7,2,Fiber,0
+41,One year,20.0,0,None,0
+27,One year,49.61,2,DSL,0
+45,One year,46.01,1,DSL,0
+63,Month-to-month,49.57,0,None,0
+24,Month-to-month,48.9,0,Fiber,0
+28,Two year,99.63,0,Fiber,0
+6,Two year,61.07,2,Fiber,0
+32,One year,76.18,2,DSL,0
+24,One year,89.34,3,DSL,1
+41,Month-to-month,93.07,1,Fiber,0
+45,Two year,87.42,2,Fiber,0
+16,One year,55.82,1,DSL,0
+25,Month-to-month,41.89,4,DSL,1
+19,One year,50.07,1,Fiber,0
+6,Month-to-month,57.9,1,DSL,0
+19,Month-to-month,70.12,0,DSL,0
+49,Two year,67.8,2,Fiber,0
+19,Month-to-month,98.06,0,DSL,1
+30,One year,67.36,2,None,0
+37,One year,115.89,4,Fiber,0
+1,Two year,96.36,0,None,0
+8,Month-to-month,57.66,2,Fiber,1
+4,One year,92.02,1,DSL,0
+56,Month-to-month,20.0,1,DSL,1
+21,Month-to-month,105.25,2,Fiber,1
+13,Month-to-month,80.53,1,DSL,1
+12,One year,80.16,1,Fiber,1
+32,Month-to-month,26.91,1,DSL,0
+8,One year,134.49,1,DSL,1
+46,Month-to-month,63.48,1,None,0
+51,Month-to-month,66.33,2,Fiber,0
+10,Two year,98.79,2,Fiber,1
+70,Month-to-month,65.04,2,DSL,0
+30,One year,48.23,2,Fiber,1
+60,Month-to-month,86.84,2,Fiber,1
+40,Month-to-month,44.06,0,DSL,0
+62,Month-to-month,88.99,2,None,0
+40,Two year,73.51,2,DSL,0
+23,Month-to-month,98.82,0,None,1
+64,One year,39.02,2,DSL,1
+64,Month-to-month,101.85,3,DSL,1
+56,Month-to-month,77.51,0,Fiber,0
+48,One year,120.48,2,DSL,1
+9,Month-to-month,53.34,3,DSL,1
+55,Two year,117.48,1,None,1
+60,Month-to-month,87.99,2,DSL,0
+47,Month-to-month,90.17,1,Fiber,1
+40,Month-to-month,51.4,1,DSL,1
+47,Two year,84.27,3,Fiber,0
+49,Two year,87.13,2,None,0
+8,Month-to-month,48.75,1,DSL,1
+12,Month-to-month,40.41,1,Fiber,0
+20,One year,50.23,1,None,0
+34,Month-to-month,107.39,0,Fiber,0
+28,Two year,74.0,2,None,0
+50,Month-to-month,93.95,0,Fiber,0
+44,Month-to-month,77.39,1,Fiber,1
+57,Month-to-month,72.97,1,Fiber,1
+15,Month-to-month,75.67,0,Fiber,0
+58,Month-to-month,59.49,1,DSL,0
+16,Month-to-month,101.21,0,Fiber,1
+16,Two year,74.42,1,DSL,0
+65,One year,75.74,2,Fiber,0
+60,Month-to-month,34.61,1,Fiber,0
+8,Two year,77.89,0,DSL,0
+41,Month-to-month,52.74,0,None,0
+68,Two year,57.19,0,Fiber,0
+48,Month-to-month,96.5,0,Fiber,0
+40,Month-to-month,42.08,4,DSL,0
+61,One year,64.88,4,DSL,0
+43,Month-to-month,86.07,2,None,0
+29,Month-to-month,99.44,2,DSL,1
+65,Month-to-month,56.74,4,None,0
+66,One year,78.16,3,DSL,0
+66,Month-to-month,77.3,2,DSL,1
+63,Two year,41.14,3,DSL,0
+19,One year,20.0,1,DSL,0
+58,One year,20.72,4,DSL,0
+23,One year,85.32,2,DSL,1
+27,Month-to-month,72.61,0,DSL,0
+42,One year,35.74,3,None,0
+38,Month-to-month,53.63,0,DSL,0
+63,Month-to-month,59.77,2,Fiber,0
+13,Month-to-month,60.84,2,Fiber,1
+43,Month-to-month,69.21,4,DSL,1
+54,Month-to-month,126.38,2,None,1
+32,One year,50.01,3,Fiber,0
+64,Two year,73.64,0,None,0
+54,Month-to-month,50.31,1,DSL,1
+12,Month-to-month,53.92,2,Fiber,1
+11,Month-to-month,47.49,2,DSL,0
+53,Month-to-month,64.09,4,None,0
+27,One year,55.86,2,Fiber,1
+50,Month-to-month,78.9,1,None,1
+55,Month-to-month,75.42,0,DSL,1
+3,One year,47.16,0,DSL,0
+51,Month-to-month,118.97,3,DSL,0
+66,One year,40.1,2,DSL,0
+59,One year,79.06,2,Fiber,0
+35,Two year,125.38,1,Fiber,0
+34,Month-to-month,51.76,1,None,0
+20,Two year,103.85,2,DSL,0
+36,Month-to-month,106.24,4,DSL,1
+3,Month-to-month,78.63,1,Fiber,0
+14,Month-to-month,22.76,4,None,1
+56,Month-to-month,106.26,2,DSL,1
+23,Two year,72.34,1,Fiber,0
+24,Two year,56.01,2,Fiber,1
+50,Month-to-month,102.58,1,None,0
+37,Month-to-month,51.47,1,Fiber,0
+32,Month-to-month,97.17,2,None,1
+14,Two year,55.97,2,Fiber,0
+25,Month-to-month,83.67,3,Fiber,1
+44,Month-to-month,42.49,1,DSL,0
+44,Two year,59.86,0,None,0
+29,Month-to-month,46.59,0,None,1
+49,Month-to-month,51.8,1,Fiber,0
+58,Two year,74.75,1,DSL,1
+7,One year,65.61,1,DSL,0
+48,Month-to-month,74.78,0,Fiber,0
+51,Two year,102.74,1,None,0
+52,Month-to-month,67.05,0,Fiber,0
+21,Month-to-month,22.48,2,DSL,1
+18,Two year,62.62,1,DSL,1
+32,Month-to-month,72.02,4,Fiber,1
+5,One year,95.99,1,None,1
+22,One year,96.37,1,Fiber,1
+63,Month-to-month,94.24,2,Fiber,0
+60,Two year,64.17,1,DSL,0
+67,One year,86.46,0,DSL,0
+2,Month-to-month,33.15,1,DSL,0
+46,Month-to-month,102.98,1,None,1
+4,Month-to-month,81.17,4,Fiber,1
+66,Two year,82.94,0,None,0
+37,One year,60.3,1,DSL,0
+51,Month-to-month,71.4,0,DSL,0
+17,One year,52.9,3,DSL,0
+44,One year,84.44,0,Fiber,0
+60,One year,36.07,2,Fiber,0
+30,Month-to-month,94.79,3,Fiber,0
+57,Month-to-month,83.87,3,Fiber,0
+26,Two year,121.69,2,DSL,1
+17,Two year,69.0,1,Fiber,1
+35,Month-to-month,67.61,2,Fiber,1
+49,Month-to-month,74.92,1,Fiber,0
+16,Month-to-month,70.92,1,None,1
+38,Month-to-month,67.25,1,Fiber,1
+31,Two year,41.83,2,DSL,0
+61,Month-to-month,41.75,3,DSL,0
+37,One year,55.52,1,DSL,0
+2,One year,62.57,0,DSL,0
+3,Month-to-month,39.69,3,Fiber,0
+37,Month-to-month,40.34,2,DSL,0
+28,Month-to-month,62.74,1,DSL,0
+5,Month-to-month,88.92,1,Fiber,1
+21,One year,65.11,2,Fiber,0
+25,Two year,87.3,2,DSL,0
+46,Two year,94.81,0,DSL,0
+15,One year,89.6,3,DSL,1
+58,Month-to-month,59.23,0,DSL,0
