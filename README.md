@@ -8,6 +8,8 @@ and ranks the main churn drivers.
 
 **Live view:** https://customer-churn-prediction-ashen-eight.vercel.app
 
+**Power BI:** open `powerbi/ChurnPrediction.pbip` in Power BI Desktop and press Refresh. The query reads `churn_data.csv` in this repository. On another computer, set that file path under Transform data. Full file: 5,000 customers, 1,660 churned, 33.2% churn rate. Held-out ROC-AUC is 0.807 and 0.800. Those scores are not a production result.
+
 ## Run
 ```bash
 pip install pandas numpy matplotlib scikit-learn

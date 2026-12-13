@@ -146,6 +146,7 @@ export default function App() {
       pinLabel={pin ? 'Clear pin' : 'Pin this slice'}
       onPin={() => setPin(pin ? null : { name: pills.map((item) => item.label).join(', ') || 'Full file', rate, count: filtered.length })}
       onReset={reset}
+      powerBi="https://github.com/CHITRANGrai/customer-churn-prediction/tree/main/powerbi"
     >
       <Pills items={pills} />
       <Kpis items={[

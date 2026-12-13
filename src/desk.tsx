@@ -32,6 +32,7 @@ export function Shell({
   onReset,
   onPin,
   pinLabel,
+  powerBi,
   children,
 }: {
   mark: string
@@ -43,6 +44,7 @@ export function Shell({
   onReset: () => void
   onPin: () => void
   pinLabel: string
+  powerBi: string
   children: ReactNode
 }) {
   return (
@@ -58,6 +60,7 @@ export function Shell({
         {pinText && <p className="pin">{pinText}</p>}
         <button className="solid" type="button" onClick={onPin}>{pinLabel}</button>
         <button type="button" onClick={onReset}>Reset view</button>
+        <a className="powerbi" href={powerBi} target="_blank" rel="noreferrer">Power BI project</a>
       </aside>
       <div className="stage">{children}</div>
     </div>

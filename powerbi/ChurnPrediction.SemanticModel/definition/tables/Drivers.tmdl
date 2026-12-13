@@ -1,0 +1,32 @@
+table Drivers
+	lineageTag: c89282d5-58fb-40bf-925e-cdc7a2f91ab6
+
+	column Driver
+		dataType: string
+		lineageTag: 0e9d40b3-63d2-46c8-8b7b-c77c899c1321
+		summarizeBy: none
+		sourceColumn: Driver
+
+		annotation SummarizationSetBy = Automatic
+
+	column Importance
+		dataType: double
+		lineageTag: 537958ff-f0f7-4a5d-9f6b-8a5c5466c291
+		formatString: "0.000"
+		summarizeBy: none
+		sourceColumn: Importance
+
+		annotation SummarizationSetBy = Automatic
+
+	measure 'Importance value' = AVERAGE ( Drivers[Importance] )
+		formatString: "0.000"
+		lineageTag: 09661521-8bc7-438c-9ba1-66099cbce13d
+
+	partition Drivers = m
+		mode: import
+		source =
+			let
+			    Source = #table({"Driver", "Importance"}, {{"Tenure", 0.43}, {"Monthly charges", 0.24}, {"Support tickets", 0.141}, {"Two-year contract", 0.092}, {"One-year contract", 0.064}, {"Fiber", 0.033}})
+			in
+			    Source
+

@@ -1,0 +1,40 @@
+table ModelScores
+	lineageTag: f15087d9-89b4-476c-b205-016ae73c3d6b
+
+	column Model
+		dataType: string
+		lineageTag: 5da0273a-7f84-49ae-974d-7711c61a82af
+		summarizeBy: none
+		sourceColumn: Model
+
+		annotation SummarizationSetBy = Automatic
+
+	column Metric
+		dataType: string
+		lineageTag: b8411477-5cf8-4742-8812-8f54de1fd92f
+		summarizeBy: none
+		sourceColumn: Metric
+
+		annotation SummarizationSetBy = Automatic
+
+	column Score
+		dataType: double
+		lineageTag: 4e05e02a-2a97-42b2-b3b5-a460568b5188
+		formatString: "0.000"
+		summarizeBy: none
+		sourceColumn: Score
+
+		annotation SummarizationSetBy = Automatic
+
+	measure 'Score value' = AVERAGE ( ModelScores[Score] )
+		formatString: "0.000"
+		lineageTag: c185675b-e176-4642-b18f-e3d27a6dd974
+
+	partition ModelScores = m
+		mode: import
+		source =
+			let
+			    Source = #table({"Model", "Metric", "Score"}, {{"Logistic regression", "ROC-AUC", 0.807}, {"Logistic regression", "F1", 0.604}, {"Logistic regression", "Recall", 0.53}, {"Random forest", "ROC-AUC", 0.8}, {"Random forest", "F1", 0.571}, {"Random forest", "Recall", 0.487}})
+			in
+			    Source
+

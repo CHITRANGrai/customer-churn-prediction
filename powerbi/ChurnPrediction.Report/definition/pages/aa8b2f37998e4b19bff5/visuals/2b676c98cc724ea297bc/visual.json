@@ -1,0 +1,114 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "2b676c98cc724ea297bc",
+  "position": {
+    "x": 652,
+    "y": 384,
+    "z": 1,
+    "height": 300,
+    "width": 610,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Customers"
+                    }
+                  },
+                  "Property": "tenure"
+                }
+              },
+              "queryRef": "Customers.tenure",
+              "nativeQueryRef": "tenure",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Customers"
+                    }
+                  },
+                  "Property": "contract"
+                }
+              },
+              "queryRef": "Customers.contract",
+              "nativeQueryRef": "contract",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Customers"
+                    }
+                  },
+                  "Property": "monthly_charges"
+                }
+              },
+              "queryRef": "Customers.monthly_charges",
+              "nativeQueryRef": "monthly_charges",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Customers"
+                    }
+                  },
+                  "Property": "support_tickets"
+                }
+              },
+              "queryRef": "Customers.support_tickets",
+              "nativeQueryRef": "support_tickets",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Customers"
+                    }
+                  },
+                  "Property": "internet"
+                }
+              },
+              "queryRef": "Customers.internet",
+              "nativeQueryRef": "internet",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Customers"
+                    }
+                  },
+                  "Property": "churn"
+                }
+              },
+              "queryRef": "Customers.churn",
+              "nativeQueryRef": "churn",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

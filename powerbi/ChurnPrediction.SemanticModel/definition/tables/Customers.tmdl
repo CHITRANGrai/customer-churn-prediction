@@ -1,0 +1,85 @@
+table Customers
+	lineageTag: e553c6fb-d1c1-43b1-ae6c-927e58e70739
+
+	column tenure
+		dataType: int64
+		lineageTag: 86c04373-96a8-49ff-98c6-4b31a4c3d138
+		formatString: "0"
+		summarizeBy: average
+		sourceColumn: tenure
+
+		annotation SummarizationSetBy = Automatic
+
+	column contract
+		dataType: string
+		lineageTag: 543475d9-f873-4f05-97ff-094c648080cc
+		summarizeBy: none
+		sourceColumn: contract
+
+		annotation SummarizationSetBy = Automatic
+
+	column monthly_charges
+		dataType: double
+		lineageTag: acfc98df-873e-46c0-a98d-36162624eb9d
+		formatString: "0.00"
+		summarizeBy: average
+		sourceColumn: monthly_charges
+
+		annotation SummarizationSetBy = Automatic
+
+	column support_tickets
+		dataType: int64
+		lineageTag: 7042b38d-152e-47e6-a0bc-716808644020
+		formatString: "0"
+		summarizeBy: average
+		sourceColumn: support_tickets
+
+		annotation SummarizationSetBy = Automatic
+
+	column internet
+		dataType: string
+		lineageTag: 3a3b305c-6904-4922-96f8-30b67c8e42d4
+		summarizeBy: none
+		sourceColumn: internet
+
+		annotation SummarizationSetBy = Automatic
+
+	column churn
+		dataType: int64
+		lineageTag: a34c9e10-67fa-4752-815e-081b6736ec7c
+		formatString: "0"
+		summarizeBy: sum
+		sourceColumn: churn
+
+		annotation SummarizationSetBy = Automatic
+
+	measure Customers = COUNTROWS ( Customers )
+		formatString: "#,0"
+		lineageTag: 281956eb-1523-4a04-83cf-aad7016d0490
+
+	measure Churned = SUM ( Customers[churn] )
+		formatString: "#,0"
+		lineageTag: 69a5f977-a70e-476b-a88c-5e1d93fbe67c
+
+	measure 'Churn Rate' = DIVIDE ( [Churned], [Customers] )
+		formatString: "0.0%"
+		lineageTag: bf0dbc12-b16b-497a-8855-a392b9a418c6
+
+	measure Stayed = [Customers] - [Churned]
+		formatString: "#,0"
+		lineageTag: cbdafd02-2c80-4fe5-8ec8-c0cee5ec71ac
+
+	measure 'Average tenure' = AVERAGE ( Customers[tenure] )
+		formatString: "0.0"
+		lineageTag: edec12cc-2433-4da1-9cfc-a6e458ba8976
+
+	partition Customers = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(File.Contents("C:\\Users\\angry\\customer-churn-prediction\\churn_data.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+			    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+			    Typed = Table.TransformColumnTypes(Promoted, {{"tenure", Int64.Type}, {"contract", type text}, {"monthly_charges", type number}, {"support_tickets", Int64.Type}, {"internet", type text}, {"churn", Int64.Type}})
+			in
+			    Typed
+

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "6cef3a0a5d164b6f9ffb",
+  "position": {
+    "x": 792,
+    "y": 48,
+    "z": 1,
+    "height": 320,
+    "width": 470,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "columnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ModelScores"
+                    }
+                  },
+                  "Property": "Model"
+                }
+              },
+              "queryRef": "ModelScores.Model",
+              "nativeQueryRef": "Model",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ModelScores"
+                    }
+                  },
+                  "Property": "Metric"
+                }
+              },
+              "queryRef": "ModelScores.Metric",
+              "nativeQueryRef": "Metric",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ModelScores"
+                    }
+                  },
+                  "Property": "Score value"
+                }
+              },
+              "queryRef": "ModelScores.Score value",
+              "nativeQueryRef": "Score value"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
