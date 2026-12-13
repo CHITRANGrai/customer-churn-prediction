@@ -6,6 +6,8 @@ and ranks the main churn drivers.
 
 **Data:** synthetic telecom-style dataset generated in `churn_model.py` (fixed seed). Not real customer data.
 
+**Live view:** https://customer-churn-prediction-ashen-eight.vercel.app
+
 ## Run
 ```bash
 pip install pandas numpy matplotlib scikit-learn
