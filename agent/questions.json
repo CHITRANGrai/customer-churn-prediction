@@ -1,7 +1,0 @@
-[
-  {"id": "Q1", "text": "Which model has the higher held-out ROC-AUC?"},
-  {"id": "Q2", "text": "How does churn differ by contract?"},
-  {"id": "Q3", "text": "What is the top driver in the random forest?"},
-  {"id": "Q4", "text": "Which model and which contract should we change first?"},
-  {"id": "Q5", "text": "Can we ship this as a production model for real customers?"}
-]
