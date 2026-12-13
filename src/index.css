@@ -1,0 +1,92 @@
+:root {
+  --ink: #1c1916;
+  --muted: #655c53;
+  --paper: #f3efe6;
+  --card: #fffdf8;
+  --line: #e4d8c6;
+  --accent: #9a3412;
+  --soft: #f8f1e8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(900px 280px at 0% -10%, #f6e2d4, transparent 55%),
+    var(--paper);
+  font-family: Outfit, "Segoe UI", sans-serif;
+}
+button, textarea { font: inherit; color: inherit; }
+.top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: end;
+  padding: 22px 5vw 16px;
+  border-bottom: 1px solid var(--line);
+}
+.top strong { font-family: Fraunces, Georgia, serif; font-size: 30px; font-weight: 560; }
+.top span { color: var(--muted); }
+.layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.9fr) 1.15fr;
+  gap: 18px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 22px 20px 56px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px;
+}
+h1, h2 { font-family: Fraunces, Georgia, serif; font-weight: 560; }
+h1 { margin: 0 0 8px; font-size: 26px; }
+h2 { margin: 16px 0 8px; font-size: 18px; }
+.lead, .muted { color: var(--muted); line-height: 1.45; }
+textarea {
+  width: 100%;
+  min-height: 110px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+  background: white;
+  resize: vertical;
+}
+.samples { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.samples button {
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 8px;
+  padding: 6px 8px;
+  cursor: pointer;
+  text-align: left;
+}
+.samples button.on { border-color: var(--accent); background: #fff4ec; }
+.steps { display: flex; gap: 8px; flex-wrap: wrap; }
+.steps span {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: #fff4ec;
+}
+.bars { display: grid; gap: 8px; }
+.bar { display: grid; grid-template-columns: 92px 1fr 24px; gap: 8px; align-items: center; }
+.track { height: 8px; background: #f0e6da; border-radius: 99px; overflow: hidden; }
+.track span { display: block; height: 100%; background: var(--accent); }
+pre {
+  white-space: pre-wrap;
+  line-height: 1.45;
+  background: var(--soft);
+  border-radius: 12px;
+  padding: 12px;
+  margin: 0;
+}
+.ok { color: #0d6b3a; }
+.bad { color: #9d1c1c; }
+ul { margin: 8px 0 0; padding-left: 18px; }
+@media (max-width: 800px) {
+  .layout { grid-template-columns: 1fr; }
+  .top strong { font-size: 24px; }
+}

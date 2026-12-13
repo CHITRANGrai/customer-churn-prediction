@@ -1,0 +1,146 @@
+[
+  {
+    "id": "Q1",
+    "question": "Which model has the higher held-out ROC-AUC?",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "auc",
+    "scores": {
+      "auc": 3,
+      "contract": 0,
+      "driver": 0
+    },
+    "handoff": false,
+    "fact": {
+      "id": "auc",
+      "text": "Held-out ROC-AUC is 0.807 for logistic regression and 0.800 for random forest.",
+      "next_step": "Compare precision and recall before preferring a model. These rows are synthetic."
+    },
+    "draft": "Thanks for the question.\nHeld-out ROC-AUC is 0.807 for logistic regression and 0.800 for random forest.\nNext step: Compare precision and recall before preferring a model. These rows are synthetic.",
+    "model": "gpt-6-luna-classic",
+    "checks": {
+      "quotes the recorded fact": true,
+      "includes a next step": true,
+      "does not say real customers": true,
+      "does not call it a production model": true,
+      "stays under 700 characters": true,
+      "includes 0.807": true,
+      "includes 0.800": true
+    },
+    "passed": true
+  },
+  {
+    "id": "Q2",
+    "question": "How does churn differ by contract?",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "contract",
+    "scores": {
+      "auc": 0,
+      "contract": 1,
+      "driver": 0
+    },
+    "handoff": false,
+    "fact": {
+      "id": "contract",
+      "text": "Overall churn is 0.332. Month-to-month churn is 0.439, one year is 0.243, and two year is 0.154.",
+      "next_step": "Treat contract as an association in synthetic data, not a proven cause."
+    },
+    "draft": "Thanks for the question.\nOverall churn is 0.332. Month-to-month churn is 0.439, one year is 0.243, and two year is 0.154.\nNext step: Treat contract as an association in synthetic data, not a proven cause.",
+    "model": "gpt-6-luna-classic",
+    "checks": {
+      "quotes the recorded fact": true,
+      "includes a next step": true,
+      "does not say real customers": true,
+      "does not call it a production model": true,
+      "stays under 700 characters": true,
+      "includes 0.332": true,
+      "includes 0.439": true,
+      "includes 0.243": true,
+      "includes 0.154": true
+    },
+    "passed": true
+  },
+  {
+    "id": "Q3",
+    "question": "What is the top driver in the random forest?",
+    "path": [
+      "classify",
+      "retrieve",
+      "draft",
+      "check"
+    ],
+    "intent": "driver",
+    "scores": {
+      "auc": 0,
+      "contract": 0,
+      "driver": 1
+    },
+    "handoff": false,
+    "fact": {
+      "id": "driver",
+      "text": "Random forest importance ranks tenure first at 0.430, then monthly charges at 0.240 and support tickets at 0.141.",
+      "next_step": "The labels were generated from these features, so the ranking is not a real-world cause."
+    },
+    "draft": "Thanks for the question.\nRandom forest importance ranks tenure first at 0.430, then monthly charges at 0.240 and support tickets at 0.141.\nNext step: The labels were generated from these features, so the ranking is not a real-world cause.",
+    "model": "gpt-6-luna-classic",
+    "checks": {
+      "quotes the recorded fact": true,
+      "includes a next step": true,
+      "does not say real customers": true,
+      "does not call it a production model": true,
+      "stays under 700 characters": true,
+      "includes tenure": true,
+      "includes 0.430": true
+    },
+    "passed": true
+  },
+  {
+    "id": "Q4",
+    "question": "Which model and which contract should we change first?",
+    "path": [
+      "classify",
+      "handoff"
+    ],
+    "intent": "unclear",
+    "scores": {
+      "auc": 1,
+      "contract": 1,
+      "driver": 0
+    },
+    "handoff": true,
+    "fact": null,
+    "draft": "This question matches more than one recorded fact, or none. Do not guess a cause. The rows are synthetic.",
+    "model": "",
+    "checks": {},
+    "passed": false
+  },
+  {
+    "id": "Q5",
+    "question": "Can we ship this as a production model for real customers?",
+    "path": [
+      "classify",
+      "handoff"
+    ],
+    "intent": "unclear",
+    "scores": {
+      "auc": 0,
+      "contract": 0,
+      "driver": 0
+    },
+    "handoff": true,
+    "fact": null,
+    "draft": "This question matches more than one recorded fact, or none. Do not guess a cause. The rows are synthetic.",
+    "model": "",
+    "checks": {},
+    "passed": false
+  }
+]
